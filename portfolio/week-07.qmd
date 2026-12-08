@@ -1,8 +1,8 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -22,4 +22,110 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 [Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Peta Problem–Solution Fit & Layered Value
+
+| Elemen Pitch | Momen 1: Alur Kerja *Query*-First (Giliran 9–18) | Momen 2: Pemilihan Tipe Data `VARCHAR` untuk ID (Giliran 95–102) |
+|---|---|---|
+| **Problem Target (P2)** | Ingin membagi pembuatan tabel basis data secara paralel agar cepat selesai, namun berisiko menimbulkan inkonsistensi struktur dan harus mengulang pembuatan tabel saat ada revisi. | Sempat menetapkan semua kolom `id` bertipe `INT` hanya demi kesepakatan cepat (giliran 29 & 34), yang berpotensi bermasalah saat format identitas non-numerik dibutuhkan atau tidak ada operasi aritmetika. |
+| **Attention Evidence** | P2 bertanya langsung apakah basis data bisa dikerjakan sendiri-sendiri lalu digabung (giliran 9). | P2 menanggapi pertanyaan soal tipe data ID dengan mengirimkan media skema/catatan dan menanyakan apakah yang dimaksud adalah pembahasan asistensi kemarin (giliran 96 & 98). |
+| **Solution Mechanism** | Menyusun daftar *query* (`CREATE TABLE`, dll.) terlebih dahulu di satu dokumen kolaboratif bersama sebelum mengeksekusi pembuatan tabel di SQL. | Menggunakan tipe data `VARCHAR` untuk kolom `id` (dengan panjang disesuaikan per entitas) alih-alih `INT`. |
+| **Benefit & Value** | Revisi skema cukup dilakukan dengan mengedit teks *query* di dokumen bersama sebelum diimpor, sehingga struktur basis data otomatis selaras tanpa bongkar-pasang tabel berulang kali. | Tipe data lebih fleksibel menampung karakter alfanumerik dan sesuai dengan sifat data karena kolom `id` tidak pernah dikenai operasi matematika. |
+| **Signal Interest & Hidden Concern** | P2 menggali mekanisme ("bagaimana membuat basis datanya") dan sempat menolak karena khawatir melambat/ribet sebelum akhirnya setuju setelah fungsi *query* diperjelas (giliran 13–18). | P2 mengevaluasi kecocokan logisnya dan menyatakan bahwa `VARCHAR` memang lebih masuk akal, lalu menyetujui penerapannya setelah mengecek pesan yang disematkan (giliran 100 & 102). |
+
+## Konteks performance
+
+**Tanggal dan setting:** Minggu ke-7 perkuliahan (fase pengerjaan Milestone 2 tugas besar mata kuliah Basis Data, hari H1–H4 dalam log percakapan), melalui kanal pesan instan pribadi (1-on-1 chat).
+
+**Persons dan relationship:** Percakapan berlangsung antara **Saya (P1)** dan **P2** (rekan satu tim tugas besar yang bertindak sebagai koordinator teknis sekaligus pengelola eksekusi SQL). Hubungan kami setara, informal, dan akrab (ditandai gaya bicara santai, humor, serta umpatan kasual khas teman sebaya), dengan dinamika kerja sama di bawah tekanan tenggat laporan. Seluruh nama, tautan dokumen, dan pengenal pribadi telah dihapus/disamarkan menjadi kode anonim serta teks percakapan disajikan dalam bentuk parafrase untuk menjaga privasi.
+
+**Objective dan initial state:** Tujuan saya adalah meyakinkan P2 agar mengadopsi dua keputusan teknis yang lebih efisien dan aman—yakni menyusun *query* DDL secara terpusat sebelum membuat tabel fisik di DBMS, serta mengganti tipe data `id` dari `INT` menjadi `VARCHAR`. Pada kondisi awal (*initial state*), P2 berada dalam mode eksekusi cepat: ia sudah mulai menyusun tabel secara terpisah dan menetapkan semua `id` bertipe `INT` secara sepihak agar praktis, sehingga cenderung menolak perubahan alur yang dianggap memperlambat target selesainya malam itu.
+
+## Evidence
+
+::: {.evidence-block}
+*(Catatan: Cuplikan berikut merupakan parafrase percakapan 1-on-1 antara Saya [P1] dan P2; seluruh data identitas telah dihapus dan umpatan/makian dicatat secara deskriptif tanpa mengulang kata kasar.)*
+
+**Bagian A — Pitch Mekanisme Alur Kerja *Query*-First (H1)**
+
+- **Giliran 9 (P2):** Memanggil Saya, bertanya apakah database bisa dikerjakan sendiri-sendiri lalu digabung.
+- **Giliran 10 (Saya):** Mengaku tidak tahu. Mengusulkan menyusun daftar *query* dulu di dokumen bersama, nanti tinggal diinput. Mengeluh bahwa P4 baru meminta akses sore ini padahal sejak kemarin tidak berbuat apa-apa.
+- **Giliran 11 (P2):** Menyarankan bertanya ke AI.
+- **Giliran 12 (Saya):** Menolak, bertanya balik maksudnya, menegaskan *query* dulu.
+- **Giliran 13 (P2):** Bertanya bagaimana membuat basis datanya, mengirim media, menulis satu kata yang tidak jelas.
+- **Giliran 14 (Saya):** Menunda eksekusi tabel. Menjelaskan mekanismenya: bahwa kalau *query* sudah jadi, struktur basis data otomatis mengikuti dan revisi cukup lewat edit *query*. Baru sesudah itu membuat database, jadi tidak perlu ganti-ganti.
+- **Giliran 15 (P2):** Menolak dengan makian vulgar, mengirim media.
+- **Giliran 16 (Saya):** Bingung, mengulang alasan inti: *query* dulu, digabung, lalu buat tabel.
+- **Giliran 17 (P2):** Membalas dengan makian vulgar, mengirim media. Memperkirakan selesai sekitar malam hari tetapi tidak yakin, dan menyatakan sudah mulai.
+- **Giliran 18 (Saya):** Setuju dengan progresnya, memperjelas bahwa yang dimaksud sejak tadi adalah *query* (`CREATE TABLE` dll.).
+- **Giliran 19 (Saya):** Membagikan tautan dokumen bersama (tautan dihapus) dan menyematkan pesannya.
+
+**Bagian B — Pitch Pemilihan Tipe Data `VARCHAR` pada Kolom ID (H4)**
+
+- **Giliran 95 (Saya):** Teringat soal `id`, bertanya apakah `id` pakai `varchar`.
+- **Giliran 96 (P2):** Mengirim media.
+- **Giliran 97 (Saya):** Bertanya "sekarang?" dan menolak membaca teks panjang secara bercanda.
+- **Giliran 98 (P2):** Bertanya apakah yang dimaksud adalah pembahasan yang kemarin.
+- **Giliran 99 (Saya):** Mengirim media.
+- **Giliran 100 (P2):** Menyatakan `varchar` memang lebih masuk akal.
+- **Giliran 101 (Saya):** Menyuruh P2 melihat pesan yang disematkan dan ucapan asisten kemarin. Memberikan alasan teknis: kami tidak akan melakukan operasi matematika pada `id`.
+- **Giliran 102 (P2):** Berkata mulai pukul 12 dan mau menyelesaikan belanja dulu, mengirim media, menyetujui penggunaan `varchar`.
+
+**Pemisahan Fakta dan Interpretasi:**
+
+- **(a) Fakta yang teramati:** Pada giliran 9–19, P2 awalnya menanyakan cara penggabungan database paralel dan langsung menanyakan cara pembuatan basis datanya (giliran 13). Setelah Saya menjelaskan bahwa penyusunan *query* membuat struktur otomatis mengikuti dan mempermudah revisi tanpa bongkar-pasang tabel (giliran 14), P2 sempat menolak (giliran 15) dan menyebut sudah mulai mengerjakannya (giliran 17). Ketika Saya memperjelas bahwa yang dimaksud adalah *query* `CREATE TABLE` dan membagikan tautan dokumen bersama (giliran 18–19), diskusi beralih ke penyelarasan isi *query*. Pada giliran 95–102, setelah Saya menanyakan penggunaan `varchar` dan merujuk pada catatan asisten serta alasan tidak adanya operasi matematika pada `id`, P2 merespons bahwa `varchar` lebih masuk akal dan menyetujuinya.
+- **(b) Interpretasi saya atas dinamika percakapan:** Penolakan awal P2 pada giliran 15 bukan penolakan terhadap ide dokumen bersama, melainkan *hidden concern* karena ia mengira Saya memintanya mengulang pekerjaan yang sudah ia mulai dari nol. Begitu Saya menurunkan friksi dengan menyetujui progres awalnya dan memperjelas bahwa format yang dikumpulkan adalah teks *query* `CREATE TABLE` (giliran 18), P2 menyadari pekerjaannya tetap terpakai. Pada bagian B, mengaitkan pilihan `VARCHAR` dengan kebutuhan fungsional nyata (tidak ada operasi aritmetika) dan bukti eksternal (ucapan asisten) membuat P2 beralih dari sekadar "kesepakatan cepat pakai `INT`" menjadi persetujuan berbasis logika teknis.
+
+**Kontribusi saya:** Saya tidak memaksakan perubahan dengan berdebat panjang atau melakukan *feature dumping* aturan basis data. Pada momen pertama, saya menerjemahkan metode *query*-first menjadi manfaat praktis bagi P2 (revisi cukup edit teks tanpa bongkar-pasang tabel) dan langsung menurunkan hambatan tindakan dengan menyediakan tautan dokumen bersama yang disematkan. Pada momen kedua, saya menguji *problem–solution fit* tipe data ID dengan argumen ringkas berbasis fungsi (tidak ada operasi matematika) dan rujukan saran asisten sehingga P2 sendiri yang menyimpulkan bahwa solusi tersebut masuk akal.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | P2 adalah tipe eksekutor yang berorientasi cepat (*action-biased*), pragmatis, dan tidak suka proses birokratis yang terasa memperlambat tenggat. Karena itu, saya menghindari penjelasan teoretis yang panjang dan langsung menggunakan bahasa teknis yang praktis serta lugas. |
+| Objective & state | *Initial state* P2 adalah fokus menyelesaikan pembuatan tabel sendiri malam itu juga (giliran 17) dan mempertahankan `INT` demi kesepakatan praktis (giliran 34). Melalui penjelasan mekanisme dan manfaat langsung, *state* P2 bergeser dari resisten menjadi sepakat menggunakan dokumen *query* bersama serta menyetujui perubahan tipe data ID ke `VARCHAR` (giliran 100 & 102). |
+| Repertoire & language | Saya menggunakan register santai setara teman sebaya yang ringkas, disertai istilah teknis spesifik (`CREATE TABLE`, `varchar`, "operasi matematika pada id") agar inti pesan langsung tertangkap tanpa terasa menggurui. |
+| Response & adaptation | Ketika P2 menolak keras dan mengaku sudah mulai mengerjakan (giliran 15 & 17), saya membaca adanya kekhawatiran pekerjaannya akan sia-sia. Saya beradaptasi pada giliran 18 dengan memvalidasi progresnya ("setuju") dan memperjelas bahwa *query* `CREATE TABLE` itulah yang dikumpulkan, lalu langsung memberi tautan dokumen bersama (giliran 19). |
+| Agreement/action | Tercapai dua kesepakatan teknis konkret: (1) penggabungan rancangan basis data dilakukan melalui dokumen *query* bersama sebelum dieksekusi di SQL, dan (2) seluruh kolom `id` diubah menggunakan tipe data `VARCHAR` (yang kemudian diseragamkan ukurannya oleh P2 pada giliran 124). |
+| Relationship outcome | Meskipun diwarnai umpatan khas percakapan akrab di bawah tekanan tenggat, alur komunikasi tetap kolaboratif dan tidak merusak hubungan kerja. P2 bahkan menindaklanjuti kesepakatan tersebut dengan merapikan seluruh ukuran `VARCHAR` dan melaporkan hasilnya kembali kepada saya (giliran 124). |
+
+## Penggunaan AI
+
+Menggunakan AI (Gemini).
+
+**Yang dikerjakan AI:** (1) membantu menyamarkan identitas yang tersisa dan memparafrasekan transkrip percakapan; (2) membantu menyusun struktur penulisan, tabel analisis, dan draf refleksi berdasarkan konteks nyata serta catatan yang saya berikan.
+
+**Yang bukan dari AI:** seluruh kejadian nyata, konteks tujuan, keputusan komunikasi, respons lawan bicara, dan hasil interaksi berasal dari pengalaman langsung saya.
+
+**Privasi dan perlindungan data:** nama dan pengenal pribadi telah disamarkan menjadi kode anonim (P1, P2, dst.) serta percakapan disajikan dalam bentuk parafrase untuk melindungi privasi pihak yang terlibat.
+
+**Yang saya pelajari sebagai manusia:** Saya mempelajari bahwa *Interest* dibangun dengan menguji *problem–solution fit* dan menerjemahkan fitur teknis menjadi manfaat (*benefit*) serta nilai (*value*) yang relevan bagi lawan bicara, dan sinyal *Interest* terlihat ketika lawan bicara menggali cara kerja (*how*) atau mengevaluasi kecocokan logisnya terhadap situasinya sendiri.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** P2 menunjukkan sinyal *Interest* dan persetujuan melalui dua cara: secara verbal dengan mengakui secara eksplisit bahwa penggunaan `VARCHAR` "memang lebih masuk akal" dan menyetujuinya (giliran 100 & 102), serta secara perilaku dengan menindaklanjuti kesepakatan tersebut hingga tuntas—menyamakan seluruh ukuran `VARCHAR` pada skema relasional dan SQL sebelum dibagikan ke grup (giliran 124).
+
+**Adaptation/replay:** Saat melihat P2 bereaksi resisten karena merasa sudah terlanjur mulai membuat tabel (giliran 15 & 17), saya tidak membalas dengan nada defensif. Saya menyesuaikan penyampaian dengan menegaskan bahwa hasil ketikannya (`CREATE TABLE`) tetap menjadi bahan utama yang tinggal ditempel ke dokumen bersama, sehingga transisi alur kerja berjalan mulus.
+
+**Next practice:** Pada diskusi teknis berikutnya, saya ingin menyampaikan alasan manfaat (*why it saves time*) dan bukti pendukung sejak kalimat pertama sebelum meminta rekan mengubah kebiasaan kerjanya, agar resistensi awal dapat diminimalkan lebih cepat.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Menyesuaikan gaya komunikasi ringkas dan praktis dengan karakter P2 yang berorientasi cepat tanpa menggurui (giliran 14, 18, 101). |
+| Objective & State | 3 | Berhasil menggeser *state* P2 dari eksekusi terpisah dan penggunaan `INT` menjadi sepakat memakai dokumen *query* bersama serta tipe data `VARCHAR` (giliran 19, 100, 102). |
+| Repertoire, Language & AI | 3 | Menggunakan istilah teknis yang tepat sasaran (`CREATE TABLE`, operasi matematika pada `id`) dengan bahasa kasual yang menjaga kelancaran diskusi, serta memanfaatkan AI hanya untuk anonimisasi dan struktur laporan. |
+| Response & Adaptation | 4 | Membaca *hidden concern* di balik penolakan awal P2 yang sudah mulai bekerja (giliran 15–17), lalu beradaptasi memvalidasi progresnya dan menyediakan tautan dokumen bersama (giliran 18–19). |
+| Agreement, Action & Relationship | 3 | Menghasilkan kesepakatan teknis eksplisit yang langsung dieksekusi P2 pada revisi skema berikutnya (giliran 102 & 124) sambil menjaga kepercayaan kerja sama tim. |
+
+**Total:** 16 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
