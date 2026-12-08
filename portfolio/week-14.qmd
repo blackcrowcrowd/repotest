@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -22,4 +22,110 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Desain peran AI dan batas penggunaan
+
+| Komponen | Keputusan dan alasan |
+|---|---|
+| **Peran AI yang dipilih** | **Coach & Copilot (terbatas pada penyuntingan struktur polling)** — Saya tidak menggunakan AI sebagai *Delegate* untuk menulis atau membalas interaksi atas nama saya, melainkan hanya sebagai lawan diskusi untuk menguji potensi bias kalimat (*leading framing*) pada draf Instagram Story saya sebelum dipublikasikan. |
+| **Alasan pembatasan AI** | Hubungan dengan *mutuals* Instagram bersifat personal dan santai. Menggunakan gaya bahasa buatan AI secara mentah akan terasa kaku dan tidak autentik. Selain itu, seluruh balasan DM setelah Story tayang ditangani 100% oleh saya sendiri tanpa bantuan AI agar kepemilikan relasi (*relationship ownership*) dan kejujuran konteks tetap berada pada manusia. |
+| **Audit risiko & etika** | **Privacy:** Tidak ada data pribadi *mutuals* atau identitas pihak ketiga yang dimasukkan ke dalam prompt AI.<br>**Manipulation & Framing:** Draf awal saya mengandung bias subjektif yang kuat (*"way kinder and better"*). AI membantu menyoroti risiko penggiringan opini, namun saya tetap memegang kendali akhir atas nada bahasa.<br>**Dependency & Authority:** Saya menolak saran bahasa AI yang terlalu formal dan menambahkan sendiri ajakan transparan (*"pls jawab ini buat tugas"*), serta membalas DM secara manual. |
+
+## Konteks performance
+
+**Tanggal dan setting:** Minggu ke-14 perkuliahan (Desember 2026), melalui fitur Instagram Story (dengan stiker polling dua opsi) dan Direct Message (DM) Instagram untuk tindak lanjut.
+
+**Persons dan relationship:**
+- **Saya (P1):** Mahasiswa yang ingin menguji persepsi rekan sebaya mengenai gaya komunikasi dua model AI (Gemini vs. Claude) sekaligus memenuhi tugas komunikasi bermediasi AI secara jujur.
+- **Mutuals Instagram (audiens Story):** Teman kampus dan kenalan sebaya yang terbiasa berkomunikasi dengan bahasa campuran Indonesia–Inggris (*code-switching*) yang santai dan akrab.
+- **Teman 1 (responden DM):** Salah satu *mutual* akrab yang menanggapi Story melalui pesan pribadi dengan nada bercanda. Identitas akun disamarkan demi privasi.
+
+**Objective dan initial state:**
+- **Objective:** Mendapatkan partisipasi nyata dari *mutuals* melalui polling satu ketukan (*low-friction*) tentang preferensi gaya komunikasi AI (hangat/santai vs. serius/kritis), sambil menjaga keaslian suara pribadi dan transparansi tujuan.
+- **Initial state:** Draf awal yang saya tulis masih bersifat menggiring opini (*leading*) dan berpotensi membuat audiens enggan berpartisipasi karena tidak tahu konteks mengapa saya menanyakan hal tersebut.
+
+## Evidence
+
+::: {.evidence-block}
+**1. Perbandingan Prompt, Output AI, dan Revisi Manusia (parafrase & kutipan terverifikasi)**
+
+- **Draf awal manusia (Saya):**
+  > *"Gang why is gemini way kinder and better at talking to people but like claude is way more critical? thoughts? A: agreed B: nope"*
+- **Prompt ke AI (Gemini sebagai Coach/Copilot):**
+  Meminta masukan agar perbandingan gaya komunikasi Gemini dan Claude bisa dibuat menjadi polling A vs. B di Instagram Story tanpa terdengar terlalu teknis, sekaligus menguji draf awal di atas.
+- **Output AI (ringkasan kritik & opsi yang ditawarkan):**
+  AI mengkritik bahwa draf awal mengandung *leading framing* (*"way kinder and better"*) dan opsi *"nope"* yang ambigu. AI lalu menawarkan tiga opsi berimbang, salah satunya (*Option 1*):
+  > *"Gang, real talk: Gemini feels way more human/chill to talk to, while Claude feels way more serious & critical. Which vibe do you actually prefer? Poll: A: Chill & human (Gemini) | B: Serious & critical (Claude)"*
+- **Revisi akhir manusia yang dipublikasikan (Saya):**
+  > *"bro kenapa gemini rasanya way more human/chill to talk to while Claude feels way more serious & critical? wdylike?"*
+  > **Stiker Polling:** `A: Gemini way` | `B: Claude way`
+  > **Teks tambahan murni dari manusia (tidak ada di saran AI):** *"pls jawab ini buat tugas"*
+
+**2. Keputusan Penerimaan, Penolakan, dan Penambahan Manusia**
+
+- **Diterima dari AI:** Struktur perbandingan dua arah yang lebih seimbang dan label opsi polling yang eksplisit (`Gemini way` vs. `Claude way`) menggantikan opsi ambigu `agreed / nope`.
+- **Ditolak dari AI:** Gaya bahasa AI pada *Option 1* (*"Gang, real talk... Which vibe do you actually prefer?"*) karena terdengar terlalu kaku/profesional untuk karakter akun pribadi saya. Saya menggantinya dengan sapaan yang natural bagi *circle* saya (*"bro kenapa... wdylike?"*).
+- **Ditambahkan oleh manusia:** Kalimat *"pls jawab ini buat tugas"* sebagai insentif kejujuran dan permintaan tolong langsung kepada teman-teman, yang sama sekali tidak diusulkan oleh AI.
+
+**3. Hasil Polling dan Tindak Lanjut Interaksi Manusia (tanpa AI)**
+
+- **Hasil polling nyata (total 13 suara):**
+  - `A: Gemini way` = **4 suara** (30,8%)
+  - `B: Claude way` = **9 suara** (69,2%)
+- **Interaksi DM nyata (identitas dihapus):**
+  - **Teman 1:** *"mana mukanya wok"* (mengomentari visual Story dengan candaan akrab).
+  - **Saya (balasan murni manusia tanpa AI):** *"sensor wkwkwk"*
+
+**Kontribusi saya:** Saya menggunakan AI secara proporsional hanya untuk mengaudit bias *framing* pada draf, menolak gaya bahasa AI yang tidak autentik, menambahkan transparansi tujuan (*"pls jawab ini buat tugas"*), serta menjaga agar seluruh interaksi lanjutan dengan responden tetap dilakukan murni oleh manusia.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya menyesuaikan register bahasa dengan karakter *mutuals* Instagram saya yang akrab dengan *code-switching* santai (*"bro kenapa... wdylike?"*), menolak saran kalimat AI yang terasa seperti narasi profesional (*"real talk / Which vibe do you actually prefer?"*). |
+| Objective & state | Kondisi awal berupa draf yang menggiring opini bergeser menjadi pertanyaan perbandingan yang adil dan transparan. Hasilnya, 13 orang berpartisipasi dalam polling, dengan mayoritas (9 dari 13 suara) justru memilih `B: Claude way`—membuktikan bahwa audiens tidak tergiring oleh preferensi awal saya. |
+| Repertoire & language | Penambahan kalimat manusiawi *"pls jawab ini buat tugas"* menurunkan hambatan psikologis audiens untuk berpartisipasi karena niat pengirim jelas dan tidak manipulatif (*clickbait*). |
+| Response & adaptation | Ketika **Teman 1** merespons Story lewat DM dengan candaan non-substantif (*"mana mukanya wok"*), saya membaca bahwa situasi tersebut membutuhkan kehangatan pertemanan, bukan diskusi teknis. Saya langsung membalas secara singkat dan santai (*"sensor wkwkwk"*) tanpa memakai AI. |
+| Agreement/action | Tujuan partisipasi tercapai secara terukur melalui 13 suara valid pada polling serta 1 interaksi DM yang hangat tanpa mengorbankan keaslian diri. |
+| Relationship outcome | Kepercayaan dan keakraban dengan *mutuals* tetap terjaga karena audiens merasakan kehadiran manusia yang jujur (mengakui ini untuk tugas dan merespons candaan secara natural), bukan teks kaku hasil salin-tempel AI. |
+
+## Penggunaan AI
+
+Menggunakan AI (Gemini).
+
+**Yang dikerjakan AI:** (1) berperan sebagai *Coach* untuk mengidentifikasi *leading framing* dan ambiguitas opsi pada draf awal Story saya; (2) memberikan opsi struktur kalimat yang lebih berimbang; dan (3) membantu menyusun kerangka dokumen portofolio `.qmd` berdasarkan catatan dan bukti nyata yang saya berikan.
+
+**Yang bukan dari AI:** ide awal topik, penolakan atas gaya bahasa AI yang terlalu formal, penyusunan kalimat akhir Story dan tambahan ajakan jujur (*"pls jawab ini buat tugas"*), publikasi polling, seluruh suara responden (4 Gemini vs. 9 Claude), serta balasan DM langsung kepada Teman 1 berasal sepenuhnya dari saya dan responden nyata.
+
+**Privasi dan perlindungan data:** identitas akun responden disamarkan menjadi kode anonim (`Teman 1`), tangkapan layar identitas tidak dipublikasikan, dan tidak ada data pribadi audiens yang dibagikan ke dalam prompt AI.
+
+**Yang saya pelajari sebagai manusia:** Saya mempelajari enam peran AI dalam komunikasi dan bahwa AI mendukung kecerdasan dalam mengaudit bias *framing*, sementara manusia tetap memegang kendali atas keaslian suara, transparansi niat, relationship, dan accountability—sehingga membatasi AI justru membuat komunikasi terasa lebih jujur dan efektif.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Sebanyak 13 *mutuals* memberikan suara pada polling dengan distribusi 9 suara untuk `B: Claude way` dan 4 suara untuk `A: Gemini way`, disertai 1 balasan DM santai dari Teman 1 (*"mana mukanya wok"*).
+
+**Adaptation/replay:** Sebelum memublikasikan Story, saya merevisi draf awal berdasarkan evaluasi bias dari AI, tetapi saya juga mengadaptasi ulang *output* AI agar sesuai dengan suara alami saya dan menambahkan konteks jujur (*"pls jawab ini buat tugas"*). Saat menerima candaan di DM, saya berhenti menggunakan AI sepenuhnya dan merespons langsung sebagai teman.
+
+**Next practice:** Mempertahankan prinsip *human-in-the-loop* saat memakai AI untuk komunikasi publik atau sosial: gunakan AI sebatas untuk memeriksa kejelasan dan keadilan *framing*, tetapi selalu tulis ulang dengan suara sendiri dan tangani seluruh balasan personal secara langsung tanpa delegasi ke AI.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Menyesuaikan gaya bahasa campuran santai (*"bro kenapa... wdylike?"*) dengan karakter *mutuals* sebaya dan menolak gaya bahasa formal saran AI. |
+| Objective & State | 3 | Berhasil menggeser draf awal yang bias menjadi polling netral dan transparan (*"pls jawab ini buat tugas"*), menghasilkan 13 respons nyata. |
+| Repertoire, Language & AI | 4 | Mendokumentasikan perbandingan eksplisit antara draf awal, kritik/output AI (peran *Coach*), bagian yang diterima/ditolak, serta penambahan manusia. |
+| Response & Adaptation | 3 | Membaca hasil polling yang berlawanan dengan asumsi awal (9 Claude vs. 4 Gemini) serta merespons candaan DM Teman 1 (*"sensor wkwkwk"*) secara alami. |
+| Agreement, Action & Relationship | 4 | Menjaga batas etis dan kepemilikan relasi dengan tidak memasukkan data pribadi audiens ke AI dan tidak memakai AI untuk membalas DM personal. |
+
+**Total:** 18 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
