@@ -1,11 +1,4 @@
 ---
-
-### 2. `portfolio/UAS/slides.qmd` (5-Minute, 5-Slide Revealjs Deck)
-
-Save this file as `portfolio/UAS/slides.qmd`:
-
-```markdown
----
 title: "Studi Kasus Analisis Data Akademik (C-C01)"
 subtitle: "Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End"
 author: "Muhammad Faisal Ramadhan (18225085) · Wakil Ketua Tim 08"
