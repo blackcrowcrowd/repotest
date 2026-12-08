@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -22,4 +22,99 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 [Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Target map dan pemilihan target
+
+Sebelum mengirim pesan untuk mengecek kesesuaian desain tipe data pada proyek basis data tim (5 anggota: P1 [Saya], P2, P3, P4, dan P5), saya memetakan seluruh anggota tim berdasarkan posisi peran, pengaruh terhadap skema relasional dan *query* DDL, serta kondisi lapangan saat pengerjaan *milestone*:
+
+| Target | Peran & Character | Situasi Saat Itu | Pengaruh & Kemampuan Bertindak | Keputusan |
+|---|---|---|---|---|
+| **P2** | Rekan pelaksana utama skema relasional & eksekusi SQL DDL; responsif, berorientasi penyelesaian cepat, namun cenderung terburu-buru menyamakan semua tipe data (`INT`) agar praktis. | Sedang menyusun serta menguji *query* pembuatan tabel dan skema relasional secara langsung di SQL. | **Tinggi** — memegang kendali langsung atas file DDL gabungan dan eksekusi tabel di basis data tim. | **Dipilih sebagai target utama** |
+| **P3** | Anggota tim pada subbagian relasi terpisah; komunikatif namun pasif jika di luar bagiannya. | Fokus pada bagian dokumentasi dan relasi yang ditugaskan kepadanya. | **Rendah–Sedang** — tidak memegang penyusunan skema inti maupun penulisan DDL utama. | Tidak dipilih |
+| **P4** | Anggota tim pada bagian deskripsi sistem dan sebagian relasi; sering terkendala ketersediaan waktu di luar jam kuliah. | Sedang mengejar bagian deskripsi dan revisi dasar di luar lingkungan SQL. | **Rendah** — tidak memiliki otoritas maupun akses langsung untuk mengubah struktur DDL inti. | Tidak dipilih |
+| **P5** | Anggota tim pada subbagian relasi tertentu; respons cenderung lambat. | Belum aktif mengerjakan integrasi skema relasional secara menyeluruh. | **Rendah** — tidak terlibat dalam penetapan standar tipe data lintas tabel. | Tidak dipilih |
+
+**Alasan memilih satu target (P2):** Saya memilih P2 secara khusus karena P2 adalah pemegang kendali teknis langsung atas eksekusi DDL dan skema relasional (memiliki pengaruh dan kemampuan bertindak paling tinggi), sekaligus pihak yang sebelumnya menetapkan asumsi bahwa semua atribut `ID` bertipe `INT`. Menyampaikan isu ini ke grup umum akan tenggelam di antara koordinasi lain, sedangkan menyampaikannya langsung kepada P2 pada momen yang tepat membuat keputusan perubahan tipe data dapat langsung dieksekusi.
+
+## Konteks performance
+
+**Tanggal dan setting:** Minggu ke-6 perkuliahan, koordinasi proyek tugas besar mata kuliah berbasis tim melalui pesan instan pribadi (*one-to-one chat*).
+
+**Persons dan relationship:** Melibatkan P1 (Saya) dan P2 (rekan satu tim proyek kelompok). Hubungan keduanya adalah rekan sebaya (*peer*) dengan gaya komunikasi santai, lugas, dan langsung pada inti teknis. Untuk menjaga privasi, seluruh identitas, nama kota, tautan, serta makian akrab/kasar disamarkan menjadi kode anonim dan percakapan disajikan dalam bentuk parafrase.
+
+**Objective dan initial state:** 
+- **Objective:** Membuat P2 menyadari bahwa penggunaan tipe data `INT` untuk seluruh atribut `ID` tidak tepat, sehingga P2 mengakui relevansi isu tersebut dan bersedia beralih ke `VARCHAR` sebelum skema dikunci ke dalam SQL.
+- **Initial state:** Pada sesi sebelumnya, P2 berpegang teguh bahwa semua `ID` menggunakan `INT` demi keseragaman cepat, sementara saya sempat menolak tanpa rincian argumen teknis yang cukup kuat. Sebelum percakapan ini dimulai, P2 berada pada *state* siap mengeksekusi DDL dengan struktur `INT` yang berisiko memicu revisi berulang di tahap *milestone* berikutnya.
+
+## Evidence
+
+::: {.evidence-block}
+**Catatan:** Percakapan di bawah ini berasal dari komunikasi pribadi P1 (Saya) dan P2 pada fase penyelarasan akhir skema relasional dan *query* DDL (*parafrase, identitas dihapus*).
+
+1. **P1 (Saya):** Membuka kembali topik standar tipe data pengenal dengan bertanya secara langsung apakah atribut `ID` sebaiknya menggunakan tipe data `VARCHAR`.
+2. **P2:** Mengirim media tanpa teks (belum langsung mengiyakan perubahan).
+3. **P1 (Saya):** Menanyakan kesiapan P2 membahas hal itu saat itu juga sambil mencairkan suasana dengan candaan singkat agar tidak terkesan menggurui.
+4. **P2:** Bertanya memastikan apakah topik yang dimaksud berkaitan dengan pembahasan tipe data dari hari sebelumnya.
+5. **P1 (Saya):** Mengirim media pendukung yang merujuk pada catatan pembahasan sebelumnya.
+6. **P2:** Mulai mengakui secara eksplisit bahwa penggunaan `VARCHAR` memang lebih masuk akal dibandingkan `INT`.
+7. **P1 (Saya):** Memperkuat relevansi isu dengan menyajikan bukti konkret: mengarahkan P2 melihat pesan yang disematkan dari masukan asisten sebelumnya serta menjelaskan alasan logis bahwa atribut `ID` tidak akan pernah dikenai operasi matematika.
+8. **P2:** Menyatakan akan mulai mengerjakan bagian tersebut pada pukul 12, menyetujui penggunaan `VARCHAR` secara penuh, lalu pada giliran berikutnya langsung menyelaraskan ukuran `VARCHAR` di seluruh skema relasional dan *query* SQL tim.
+
+**Pemisahan Fakta Teramati dan Interpretasi:**
+
+- **(a) Fakta yang teramati:** Pada giliran 1, P1 mengajukan pertanyaan terarah mengenai penggunaan `VARCHAR` untuk `ID`. Pada giliran 6, P2 secara verbal menyatakan bahwa `VARCHAR` memang lebih masuk akal. Pada giliran 7, P1 menyertakan rujukan pesan asisten yang disematkan dan argumen fungsional (tidak ada operasi matematika pada `ID`). Pada giliran 8 dan tindak lanjutnya, P2 menyetujui `VARCHAR` dan menerapkannya pada penyeragaman ukuran `VARCHAR` di skema relasional serta SQL tim.
+- **(b) Interpretasi saya atas dinamika percakapan:** P2 awalnya sempat bertahan pada `INT` karena mengutamakan kecepatan eksekusi. Ketika saya membuka kembali isu ini dengan pertanyaan singkat (bukan koreksi konfrontatif) lalu menguncinya dengan dua bukti objektif—masukan asisten dan sifat non-aritmetis `ID`—P2 tidak merasa disalahkan, melainkan melihat relevansi praktisnya terhadap kelancaran *query* dan penilaian asisten.
+
+**Kontribusi saya:** Saya memilih momen intervensi tepat sebelum P2 mengunci DDL final, mengajukan *attention pitch* yang ringkas melalui pertanyaan langsung (giliran 1), lalu menopangnya dengan bukti proporsional berupa rujukan catatan asisten yang disematkan dan alasan fungsional ketiadaan operasi matematika (giliran 7) hingga target mengakui relevansi masalah dan mengeksekusi perbaikannya.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya menyesuaikan pendekatan dengan karakter P2 yang praktis, cepat mengambil keputusan, dan tidak menyukai penjelasan bertele-tele. Alih-alih mengirim paragraf panjang, saya membuka isu dengan pertanyaan singkat satu baris dan langsung menunjuk bukti yang sudah tersedia di ruang obrolan. |
+| Objective & state | Kondisi awal P2 adalah *unaware/resistant* terhadap risiko penggunaan `INT` pada `ID` (sempat bersikeras memakai `INT` sebelumnya). Melalui *pitch* bertahap pada giliran 1–7, *state* P2 bergeser dari sekadar merespons pertanyaan (giliran 4) menjadi mengakui relevansi isu (giliran 6) dan berkomitmen menerapkan `VARCHAR` (giliran 8). |
+| Repertoire & language | Saya menggunakan register santai setara rekan tim (*peer-to-peer*), menyisipkan humor ringan saat menanyakan kesiapan membaca (giliran 3), serta memakai istilah teknis yang presisi (`VARCHAR`, `ID`, operasi matematika) tanpa nada menggurui. |
+| Response & adaptation | Ketika P2 merespons dengan media tanpa teks pada giliran 2 dan meminta konfirmasi konteks pada giliran 4, saya tidak mengulang argumen lama secara defensif. Saya beradaptasi dengan merujuk pesan yang disematkan dan menambahkan alasan logis baru pada giliran 7 agar P2 memiliki dasar kuat untuk berubah pikiran. |
+| Agreement/action | Tercapai kesepakatan eksplisit untuk mengganti tipe data `ID` menjadi `VARCHAR`, diikuti tindakan nyata oleh P2 yang menyeragamkan ukuran `VARCHAR` di seluruh skema relasional dan berkas SQL sebelum dibagikan ke grup. |
+| Relationship outcome | Perubahan keputusan teknis terjadi tanpa gesekan atau konflik ego; P2 justru proaktif merapikan skema relasional dan mengonfirmasinya kembali kepada saya sebelum dikirim ke grup tim. |
+
+## Penggunaan AI
+
+Menggunakan AI (Gemini).
+
+**Yang dikerjakan AI:** (1) membantu menyamarkan identitas yang tersisa dan memparafrasekan transkrip percakapan; (2) membantu menyusun struktur penulisan, tabel analisis, dan draf refleksi berdasarkan konteks nyata serta catatan yang saya berikan.
+
+**Yang bukan dari AI:** seluruh kejadian nyata, konteks tujuan, keputusan komunikasi, respons lawan bicara, dan hasil interaksi berasal dari pengalaman langsung saya.
+
+**Privasi dan perlindungan data:** nama dan pengenal pribadi telah disamarkan menjadi kode anonim (P1, P2, dst.) serta percakapan disajikan dalam bentuk parafrase untuk melindungi privasi pihak yang terlibat.
+
+**Yang saya pelajari sebagai manusia:** Saya mempelajari cara memilih target berdasarkan person, character, dan situation—dalam hal ini memusatkan komunikasi kepada P2 sebagai pemegang kendali langsung skema relasional dan DDL—bahwa Attention tercapai ketika target mengakui secara eksplisit bahwa issue tipe data `ID` relevan baginya, dan bahwa response bertahap (dari sekadar bertanya balik hingga mengakui masuk akal) dapat dibaca sebagai indikator pergeseran state menuju tindakan nyata.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** P2 memberikan umpan balik verbal secara langsung dengan mengakui bahwa penggunaan `VARCHAR` memang lebih masuk akal (giliran 6), menyetujui penerapannya saat mulai bekerja (giliran 8), dan membuktikannya melalui pembaruan ukuran `VARCHAR` yang seragam pada skema relasional tim.
+
+**Adaptation/replay:** Penyesuaian strategi dari sekadar menyatakan penolakan singkat pada hari sebelumnya menjadi penyampaian pertanyaan pembuka yang ringkas diikuti bukti konkret (rujukan saran asisten + argumen ketiadaan operasi matematika) terbukti efektif menggeser pendirian P2 tanpa memicu resistensi.
+
+**Next practice:** Pada interaksi teknis berikutnya, saya akan langsung menyertakan bukti ringkas atau rujukan kesepakatan sejak pesan pembuka pertama agar target dapat menangkap relevansi isu dalam satu kali baca tanpa perlu klarifikasi ulang.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Memetakan 4 rekan tim dan memilih P2 secara tepat sebagai pemegang kendali DDL serta menyesuaikan gaya bahasa ringkas sesuai karakternya. |
+| Objective & State | 3 | Berhasil menggeser *state* P2 dari bertahan pada `INT` menjadi mengakui relevansi `VARCHAR` secara eksplisit (giliran 6 dan 8). |
+| Repertoire, Language & AI | 3 | Menggunakan bahasa rekan sebaya yang lugas, humor ringan pencair suasana (giliran 3), dan istilah teknis presisi tanpa nada konfrontatif. |
+| Response & Adaptation | 4 | Membaca sinyal keraguan P2 pada giliran 2 dan 4, lalu beradaptasi dengan merujuk pesan tersemat asisten dan alasan non-aritmetis pada giliran 7. |
+| Agreement, Action & Relationship | 3 | Menghasilkan persetujuan eksplisit penggunaan `VARCHAR` yang langsung ditindaklanjuti P2 pada skema relasional sambil menjaga kerja sama tim tetap solid. |
+
+**Total:** 16 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
