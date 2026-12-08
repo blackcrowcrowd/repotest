@@ -2544,14 +2544,14 @@
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
     "section": "",
-    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+    "text": "Indeks · Paper TAIDA · Slide 5 Menit"
   },
   {
-    "objectID": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
-    "href": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#muhammad-faisal-ramadhan-18225085",
+    "href": "portfolio/UAS/04-refleksi-individual.html#muhammad-faisal-ramadhan-18225085",
     "title": "Refleksi Individual",
-    "section": "[Nama — NIM]",
-    "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+    "section": "Muhammad Faisal Ramadhan — 18225085",
+    "text": "Muhammad Faisal Ramadhan — 18225085\n\nKontribusi: Sebagai Wakil Ketua Tim 08, saya memimpin integrasi studi kasus C-C01 (04-04-01-c-c01.qmd) dengan menambahkan bagian Ruang Integrasi Kontribusi Tim 08 yang menghubungkan modul K-C02, S-C02, dan P-C02 secara end-to-end, melaksanakan wawancara responden R02, serta mengelola 8 commit hingga PR #21 resmi di-merge ke repositori utama.\nKomunikasi dan kolaborasi: Koordinasi dengan Tim 07 (pemilik struktur dasar 04-04-01-c-c01.qmd) dan peer review lintas tim dari Tim 09 mengajarkan pentingnya komunikasi teknis yang menghormati struktur kerja tim lain—yakni menyisipkan ruang integrasi yang kompatibel tanpa merombak bagian inti yang sudah berjalan.\nIntegritas AI: AI digunakan untuk membantu merapikan format penulisan Quarto Markdown dan menyusun struktur penyajian TAIDA, sementara perancangan alur integrasi, analisis temuan wawancara, penyusunan materi studi kasus, dan verifikasi akhir PR #21 dilakukan secara mandiri serta diperiksa ulang sebelum merge.\nPembelajaran: Saya menyadari bahwa masalah terbesar mahasiswa saat memakai AI untuk analisis data bukanlah sekadar syntax error, melainkan kode yang tampak berjalan mulus tetapi keliru secara logika. Ke depan, saya membiasakan penerapan pemeriksaan asersi data (.shape, .isna(), dan validasi grafik) di setiap tahapan analisis."
   },
   {
     "objectID": "portfolio/UAS/02-review-dan-uji.html",
@@ -6554,7 +6554,28 @@
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
     "section": "",
-    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Paper TAIDA · Slide 5 Menit"
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#tautan-artefak-bukti-showcase",
+    "href": "portfolio/UAS/03-showcase.html#tautan-artefak-bukti-showcase",
+    "title": "Showcase dan Hasil",
+    "section": "Tautan Artefak & Bukti Showcase",
+    "text": "Tautan Artefak & Bukti Showcase\n\nBerkas Artefak di Repositori Utama: topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd\nBukti Pull Request & Review (Merged): PR #21 — feat(coding-data): tambah 04-04-01-c-c01.qmd\nMateri Penyajian TAIDA: Paper TAIDA (2 Halaman) · Slide Presentasi 5 Menit (5 Slide)"
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#penyajian-artefak-dengan-kerangka-taida",
+    "href": "portfolio/UAS/03-showcase.html#penyajian-artefak-dengan-kerangka-taida",
+    "title": "Showcase dan Hasil",
+    "section": "Penyajian Artefak dengan Kerangka TAIDA",
+    "text": "Penyajian Artefak dengan Kerangka TAIDA\n\n\n\n\n\n\n\nTahap TAIDA\nImplementasi dalam Showcase C-C01 (04.04.01)\n\n\n\n\nTarget\nModul studi kasus terpadu pada Topik 04 (Coding & Data) yang menghubungkan alur kerja K-C02 (Knowledge), S-C02 (Skill), dan P-C02 (Prompt) milik Tim 08 secara end-to-end di atas struktur dasar Tim 07.\n\n\nAudience\nMahasiswa rumpun sains dan teknik pengguna Python, Pandas, dan Matplotlib di Google Colab yang sering mengalami kebingungan pembersihan data dan terjebak no-error fallacy saat memakai kode AI (berdasarkan temuan wawancara R01–R05).\n\n\nIntent\nMengubah kebiasaan pengguna dari sekadar menyalin kode AI yang berjalan tanpa pesan merah menjadi menjalankan alur analisis data akademik yang terstruktur, teraudit, dan dapat direproduksi (reproducible).\n\n\nDesign\nIntegrasi non-destruktif melalui bagian Ruang Integrasi Kontribusi Tim 08 di dalam 04-04-01-c-c01.qmd, memadukan panduan pembersihan Pandas langkah-demi-langkah, template prompt berpagar asersi, serta daftar periksa verifikasi data.\n\n\nAction\nMengajak pembaca membuka berkas 04-04-01-c-c01.qmd di portal Triune, menyalin pola prompt terverifikasi ke notebook mereka, dan menerapkan Aturan 3 Cek Wajib (cek dimensi .shape, cek nilai kosong .isna(), dan audit visual grafik) sebelum menarik kesimpulan."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#hasil-uji-perubahan-peran-triune-iiciai-dan-keterbatasan",
+    "href": "portfolio/UAS/03-showcase.html#hasil-uji-perubahan-peran-triune-iiciai-dan-keterbatasan",
+    "title": "Showcase dan Hasil",
+    "section": "Hasil Uji, Perubahan, Peran Triune (II–CI–AI), dan Keterbatasan",
+    "text": "Hasil Uji, Perubahan, Peran Triune (II–CI–AI), dan Keterbatasan\n\nHasil Uji & Revisi: Melalui wawancara eksploratif (R01–R05), ditemukan bahwa responden membutuhkan contoh studi kasus interaktif disertai langkah troubleshooting dan verifikasi logika. Setelah melalui 8 commit dan peer review lintas tim oleh Tim 09, revisi integrasi berhasil di-merge ke azral1962:main lewat PR #21.\nPeran Triune (II – CI – AI):\n\nII (Intrapersonal Intelligence): Disiplin melakukan audit mandiri terhadap keluaran kode sebelum mengambil keputusan analisis.\nCI (Collective Intelligence): Kolaborasi lintas tim (menjaga keutuhan struktur Tim 07 serta menindaklanjuti masukan review Tim 09).\nAI (Artificial Intelligence): Akselerasi penulisan kode analisis data dan penyusunan dokumentasi Quarto dengan pagar verifikasi manusia.\n\nKeterbatasan: Studi kasus berfokus pada alur pengolahan data tabular standar (CSV/Pandas/Matplotlib) di lingkungan notebook sehingga memerlukan penyesuaian tambahan untuk data tidak terstruktur atau pemodelan statistik kompleks."
   },
   {
     "objectID": "portfolio/UAS/index.html",

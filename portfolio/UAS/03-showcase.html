@@ -269,8 +269,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#tautan-artefak-bukti-showcase" id="toc-tautan-artefak-bukti-showcase" class="nav-link active" data-scroll-target="#tautan-artefak-bukti-showcase">Tautan Artefak &amp; Bukti Showcase</a></li>
+  <li><a href="#penyajian-artefak-dengan-kerangka-taida" id="toc-penyajian-artefak-dengan-kerangka-taida" class="nav-link" data-scroll-target="#penyajian-artefak-dengan-kerangka-taida">Penyajian Artefak dengan Kerangka TAIDA</a></li>
+  <li><a href="#hasil-uji-perubahan-peran-triune-iiciai-dan-keterbatasan" id="toc-hasil-uji-perubahan-peran-triune-iiciai-dan-keterbatasan" class="nav-link" data-scroll-target="#hasil-uji-perubahan-peran-triune-iiciai-dan-keterbatasan">Hasil Uji, Perubahan, Peran Triune (II–CI–AI), dan Keterbatasan</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -294,11 +302,69 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/03-showcase.html">Contoh</a></p>
-<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> [Isi].</p>
-<p>Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.</p>
+<p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../portfolio/UAS/paper.html">Paper TAIDA</a> · <a href="../../portfolio/UAS/slides.html">Slide 5 Menit</a></p>
+<section id="tautan-artefak-bukti-showcase" class="level2">
+<h2 class="anchored" data-anchor-id="tautan-artefak-bukti-showcase">Tautan Artefak &amp; Bukti Showcase</h2>
+<ul>
+<li><strong>Berkas Artefak di Repositori Utama:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd"><code>topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd</code></a></li>
+<li><strong>Bukti Pull Request &amp; Review (Merged):</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/21">PR #21 — <code>feat(coding-data): tambah 04-04-01-c-c01.qmd</code></a></li>
+<li><strong>Materi Penyajian TAIDA:</strong> <a href="../../portfolio/UAS/paper.html">Paper TAIDA (2 Halaman)</a> · <a href="../../portfolio/UAS/slides.html">Slide Presentasi 5 Menit (5 Slide)</a></li>
+</ul>
+<hr>
+</section>
+<section id="penyajian-artefak-dengan-kerangka-taida" class="level2">
+<h2 class="anchored" data-anchor-id="penyajian-artefak-dengan-kerangka-taida">Penyajian Artefak dengan Kerangka TAIDA</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tahap TAIDA</th>
+<th>Implementasi dalam Showcase <code>C-C01</code> (<code>04.04.01</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Target</strong></td>
+<td>Modul studi kasus terpadu pada Topik 04 (<em>Coding &amp; Data</em>) yang menghubungkan alur kerja <code>K-C02</code> (<em>Knowledge</em>), <code>S-C02</code> (<em>Skill</em>), dan <code>P-C02</code> (<em>Prompt</em>) milik Tim 08 secara <em>end-to-end</em> di atas struktur dasar Tim 07.</td>
+</tr>
+<tr class="even">
+<td><strong>Audience</strong></td>
+<td>Mahasiswa rumpun sains dan teknik pengguna Python, Pandas, dan Matplotlib di Google Colab yang sering mengalami kebingungan pembersihan data dan terjebak <em>no-error fallacy</em> saat memakai kode AI (berdasarkan temuan wawancara <code>R01</code>–<code>R05</code>).</td>
+</tr>
+<tr class="odd">
+<td><strong>Intent</strong></td>
+<td>Mengubah kebiasaan pengguna dari sekadar menyalin kode AI yang berjalan tanpa pesan merah menjadi menjalankan alur analisis data akademik yang terstruktur, teraudit, dan dapat direproduksi (<em>reproducible</em>).</td>
+</tr>
+<tr class="even">
+<td><strong>Design</strong></td>
+<td>Integrasi non-destruktif melalui bagian <em>Ruang Integrasi Kontribusi Tim 08</em> di dalam <code>04-04-01-c-c01.qmd</code>, memadukan panduan pembersihan Pandas langkah-demi-langkah, template <em>prompt</em> berpagar asersi, serta daftar periksa verifikasi data.</td>
+</tr>
+<tr class="odd">
+<td><strong>Action</strong></td>
+<td>Mengajak pembaca membuka berkas <code>04-04-01-c-c01.qmd</code> di portal Triune, menyalin pola <em>prompt</em> terverifikasi ke notebook mereka, dan menerapkan <strong>Aturan 3 Cek Wajib</strong> (cek dimensi <code>.shape</code>, cek nilai kosong <code>.isna()</code>, dan audit visual grafik) sebelum menarik kesimpulan.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+<section id="hasil-uji-perubahan-peran-triune-iiciai-dan-keterbatasan" class="level2">
+<h2 class="anchored" data-anchor-id="hasil-uji-perubahan-peran-triune-iiciai-dan-keterbatasan">Hasil Uji, Perubahan, Peran Triune (II–CI–AI), dan Keterbatasan</h2>
+<ul>
+<li><strong>Hasil Uji &amp; Revisi:</strong> Melalui wawancara eksploratif (<code>R01</code>–<code>R05</code>), ditemukan bahwa responden membutuhkan contoh studi kasus interaktif disertai langkah <em>troubleshooting</em> dan verifikasi logika. Setelah melalui 8 <em>commit</em> dan <em>peer review</em> lintas tim oleh <strong>Tim 09</strong>, revisi integrasi berhasil di-<em>merge</em> ke <code>azral1962:main</code> lewat <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/21">PR #21</a>.</li>
+<li><strong>Peran Triune (II – CI – AI):</strong>
+<ul>
+<li><strong>II (<em>Intrapersonal Intelligence</em>):</strong> Disiplin melakukan audit mandiri terhadap keluaran kode sebelum mengambil keputusan analisis.</li>
+<li><strong>CI (<em>Collective Intelligence</em>):</strong> Kolaborasi lintas tim (menjaga keutuhan struktur Tim 07 serta menindaklanjuti masukan <em>review</em> Tim 09).</li>
+<li><strong>AI (<em>Artificial Intelligence</em>):</strong> Akselerasi penulisan kode analisis data dan penyusunan dokumentasi Quarto dengan pagar verifikasi manusia.</li>
+</ul></li>
+<li><strong>Keterbatasan:</strong> Studi kasus berfokus pada alur pengolahan data tabular standar (CSV/Pandas/Matplotlib) di lingkungan notebook sehingga memerlukan penyesuaian tambahan untuk data tidak terstruktur atau pemodelan statistik kompleks.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
