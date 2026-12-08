@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -22,4 +22,134 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Community person map, frames, dan options
+
+### Peta person komunitas (Fact, Story, Value, Position)
+
+| Person | Peran & Akses Power | Fact (Fakta Teramati) | Story & Value (Narasi & Nilai) | Position (Tuntutan Awal) |
+|---|---|---|---|---|
+| **Saya (P1)** | Fasilitator diskusi; tidak memaksakan otoritas sepihak, mengarahkan alur deliberasi. | Terjadi ketegangan di grup komunitas setelah pintu ruang sekretariat lupa dikunci 2 kali dan barang berantakan minggu lalu. | **Story:** Konflik muncul karena peserta mencampuradukkan fakta dengan asumsi negatif.<br>**Value:** Objektivitas, inklusivitas, dan eksperimen yang aman. | Memisahkan fakta dari perasaan, menguji beberapa bingkai solusi, serta memulai uji coba 2 minggu dengan pengaman yang disepakati bersama. |
+| **P2** (Simulasi Gemini) | Anggota senior aktif / operasional; memiliki pengaruh sosial tinggi sebagai pengguna rutin ruang sekretariat. | Pintu ruang sekretariat 2 kali tidak terkunci pada minggu lalu dan peralatan inventaris berpindah tempat tanpa dibereskan. | **Story:** Menganggap anggota baru kurang peduli pada aturan dan keamanan ruang bersama (kesal dan khawatir aset hilang).<br>**Value:** Akuntabilitas, ketertiban, dan keamanan inventaris. | Memberlakukan sistem *booking* ketat dan sanksi denda bagi pihak yang meninggalkan ruangan dalam keadaan berantakan. |
+| **P3** (Simulasi Gemini) | Anggota baru / komuter kreatif; tidak memegang kunci fisik dan bergantung pada akses terbuka. | Rumah jauh dari kampus dan hanya memiliki jeda waktu kosong 1–2 jam di sela jadwal kuliah untuk mampir berdiskusi. | **Story:** Merasa terpinggirkan dan khawatir ruang sekretariat menjadi eksklusif jika aturan dibuat terlalu kaku.<br>**Value:** Inklusivitas, fleksibilitas, dan kolaborasi spontan. | Menolak sistem *booking* kaku serta denda; menginginkan akses *drop-in* bebas kapan saja. |
+| **P4** (Simulasi Gemini) | Sekretaris / penengah moderat; memahami kendala administratif dan kapasitas pengurus harian. | Hanya ada 2 pengurus yang memegang kunci fisik ruangan, dan belum ada mekanisme pengawasan rutin. | **Story:** Cemas konflik aturan akan memecah komunitas dan pengurus kewalahan jika harus bertindak seperti "polisi" bagi teman sendiri.<br>**Value:** Harmoni komunitas dan beban kerja pengurus yang realistis. | Menghindari denda yang sulit ditegakkan serta mencari solusi ringan yang bisa diuji coba terlebih dahulu. |
+
+### Tiga frames dan lima options yang diuji
+
+**Tiga frames deliberasi yang saya perkenalkan:**
+
+1. **Frame Pemisahan Fakta vs. Perasaan/Asumsi (Giliran 2 & 4):** Menggeser diskusi dari saling menyalahkan berbasis prasangka menjadi pemetaan fakta objektif dan pengujian validitas asumsi di balik emosi masing-masing peserta.
+2. **Frame Eksperimen Berbatas Waktu / *Low-Risk Pilot* (Giliran 4 & 8):** Membingkai kebijakan baru bukan sebagai aturan permanen yang mengikat selamanya, melainkan uji coba 2 minggu yang dapat dievaluasi dan diperbaiki bersama.
+3. **Frame Edukasi & Desain Sistem Pencegahan vs. Penghukuman (Giliran 6 & 8):** Mengubah cara pandang terhadap kelalaian anggota baru dari "ketidakpedulian yang harus didenda" menjadi "ketidaktahuan terhadap SOP yang perlu dibantu dengan panduan visual dan penanda status fisik di pintu".
+
+**Lima (plus) options konkret yang dieksplorasi selama deliberasi:**
+
+1. **Sistem *booking* ketat + sanksi denda** *(diusulkan P2; ditolak kelompok karena membebani komuter dan tidak realistis ditegakkan oleh 2 pemegang kunci)*.
+2. **Logbook digital QR saat masuk/keluar + foto kondisi ruangan sebelum pulang** *(diusulkan P2 berdasarkan fakta kebutuhan jejak akuntabilitas; diterima)*.
+3. **Akses *drop-in* bebas untuk durasi singkat (<2 jam) dan *booking* khusus rapat besar (>2 jam)** *(diusulkan P3 berdasarkan fakta jadwal jeda kuliah; diterima)*.
+4. **Poster *checklist* SOP penutup di pintu + *lockbox* kode kunci** *(diusulkan P4 berdasarkan fakta keterbatasan 2 pemegang kunci; diterima)*.
+5. **Penanda status ketenangan di grup *chat* / QR logbook** *(diusulkan P3 untuk merespons kekhawatiran kebisingan P2; dinilai kurang terlihat langsung)*.
+6. **Kartu status fisik *Do Not Disturb* yang dapat diganti di dekat pintu masuk** *(diusulkan oleh Saya sebagai penyempurnaan opsi ke-5 agar sinyal ruang tenang langsung terlihat tanpa perlu mengecek grup; diterima)*.
+
+## Konteks performance
+
+**Tanggal dan setting:** Minggu perkuliahan W12; dilakukan dalam format simulasi diskusi grup berbasis teks (*group chat* komunitas mahasiswa) dengan topik pengelolaan akses, kebisingan, dan kebersihan ruang sekretariat.
+
+**Persons dan relationship:** Diskusi melibatkan empat kode penutur: **Saya (P1)** sebagai fasilitator, serta **P2**, **P3**, dan **P4** yang seluruhnya disimulasikan oleh **Gemini** di bawah batasan persona dan resistensi yang terstruktur (*structured persona and resistance constraints*) agar saya dapat melatih serta menguji kompetensi komunikasi deliberatif dalam skenario latihan yang realistis. P2, P3, dan P4 bukanlah rekan mahasiswa atau pemangku kepentingan manusia yang sebenarnya. Seluruh percakapan disajikan dalam bentuk parafrase dengan kode anonim untuk menjaga privasi dan konsistensi dokumentasi.
+
+**Objective dan initial state:** Tujuan saya adalah memfasilitasi deliberasi melintasi perbedaan kepentingan dan ketimpangan akses (pemegang kunci/senior vs. anggota baru komuter) menuju kesepakatan kolektif (*sufficient agreement*) yang layak diterapkan tanpa memecah komunitas. Pada kondisi awal (*initial state*), P2 dan P3 saling berhadapan dalam posisi diametral (tuntutan denda dan *booking* ketat melawan penolakan total terhadap aturan kaku), sementara P4 khawatir pengurus tidak memiliki kapasitas penegakan aturan.
+
+## Evidence
+
+::: {.evidence-block}
+*Catatan: Seluruh kutipan di bawah ini merupakan parafrase, identitas dihapus dari transkrip simulasi deliberasi dengan Gemini.*
+
+**Giliran 1 — P2, P3, dan P4 (Eskalasi awal dan pemetaan kendala):**
+- **(a) Fakta teramati:** P2 menyampaikan keluhan bahwa ruang sekretariat minggu lalu dua kali ditinggal tidak terkunci dan peralatan berantakan, lalu menuntut sistem *booking* ketat serta denda. P3 langsung menolak usulan tersebut karena rumahnya jauh dari kampus dan hanya memiliki jeda kuliah 1–2 jam untuk diskusi spontan. P4 menyela dengan menyampaikan fakta bahwa hanya 2 pengurus yang memegang kunci fisik dan tidak ada yang sanggup menagih denda ke teman sendiri.
+- **(b) Interpretasi saya:** P2 dan P3 berbicara saling melewati satu sama lain (*talking past each other*) karena P2 fokus pada keamanan aset sementara P3 fokus pada ketakutan dikucilkan. Intervensi P4 membuka celah penting mengenai keterbatasan otoritas dan kapasitas penegakan aturan.
+
+**Giliran 2 — Saya (Intervensi Frame 1: Pemisahan fakta dan perasaan):**
+- **(a) Fakta teramati:** Saya meminta semua peserta berhenti berdebat sejenak, mengakui bahwa masalah ini kompleks dengan sudut pandang berbeda, dan meminta P2, P3, serta P4 menuliskan secara terpisah apa fakta objektif yang mereka lihat dan apa perasaan yang mereka alami tanpa menggabungkan keduanya.
+- **(b) Interpretasi saya:** Dengan memaksa pemisahan antara fakta dan perasaan sejak awal, peserta tidak lagi bisa mengemas asumsi emosional mereka seolah-olah sebagai kebenaran mutlak.
+
+**Giliran 3 — P2, P3, dan P4 (Respons pemisahan fakta dan perasaan):**
+- **(a) Fakta teramati:** P2 memisahkan fakta (pintu tidak terkunci 2 kali, barang berpindah tempat) dari perasaannya (kesal dan khawatir barang hilang karena mengira anggota baru kurang peduli). P3 memisahkan fakta (rumah jauh, jeda kuliah 1–2 jam) dari perasaannya (merasa tersingkir dan takut ruang menjadi eksklusif). P4 memisahkan fakta (hanya 2 pemegang kunci, belum ada pengawasan rutin) dari perasaannya (cemas komunitas pecah dan pengurus kewalahan menjadi "polisi").
+- **(b) Interpretasi saya:** Semua peserta mematuhi struktur yang saya tetapkan. Pemisahan ini membuat akar kekhawatiran masing-masing terlihat transparan dan setara di depan grup.
+
+**Giliran 4 — Saya (Intervensi Frame 2 & dorongan solusi berbasis fakta):**
+- **(a) Fakta teramati:** Saya mengusulkan dua kerangka kerja sebelum meminta solusi: pertama, kebijakan apa pun akan dijalankan sebagai uji coba 2 minggu terlebih dahulu untuk dievaluasi bersama; kedua, meminta peserta mengumpulkan fakta tersebut, menguji apakah asumsi di balik perasaan mereka benar-benar valid, lalu mengajukan usulan solusi yang murni berangkat dari fakta.
+- **(b) Interpretasi saya:** Kerangka uji coba 2 minggu menurunkan risiko psikologis sehingga peserta lebih berani berkompromi, sementara pengujian asumsi mendorong refleksi diri sebelum mengajukan tuntutan.
+
+**Giliran 5 — P2, P3, dan P4 (Koreksi asumsi dan pengajuan opsi awal):**
+- **(a) Fakta teramati:** P2 mengakui anggapannya bahwa anggota baru sengaja cuek hanyalah asumsi karena kesal (bisa jadi mereka tidak tahu SOP), lalu mengusulkan *logbook* digital QR saat masuk/keluar serta foto kondisi ruangan sebelum pulang. P3 mengakui tidak semua senior berniat eksklusif, lalu mengusulkan akses *drop-in* bebas di bawah 2 jam dan *booking* khusus rapat besar di atas 2 jam. P4 setuju pada uji coba 2 minggu, mengakui kekhawatirannya soal perpecahan komunitas agak berlebihan, dan mengusulkan poster *checklist* penutup di pintu serta *lockbox* kode kunci sebagai pengganti denda.
+- **(b) Interpretasi saya:** Titik balik deliberasi terjadi di sini; ketiga pihak melepaskan tuntutan ekstrem mereka dan menghasilkan opsi-opsi operasional yang saling melengkapi.
+
+**Giliran 6 — Saya (Intervensi Frame 3 & pengintegrasian alur):**
+- **(a) Fakta teramati:** Saya menegaskan perlunya edukasi SOP terlebih dahulu karena anggota baru mungkin tidak tahu aturan alih-alih tidak peduli, sehingga penghukuman langsung tidak adil. Kemudian saya meminta P4 selaku sekretaris merancang cara mengintegrasikan ketiga usulan tersebut ke dalam satu alur yang padu.
+- **(b) Interpretasi saya:** Membingkai masalah sebagai kebutuhan edukasi SOP melegitimasi pembatalan denda secara rasional, dan melibatkan P4 memberikan kepemilikan operasional (*operational ownership*) pada sekretaris.
+
+**Giliran 7 — P4, P2, dan P3 (Integrasi awal dan munculnya resistensi baru):**
+- **(a) Fakta teramati:** P4 menyusun alur gabungan untuk uji coba 2 minggu (akses *drop-in* <2 jam, *booking* kegiatan besar, poster SOP + QR *logbook* foto keluar, serta *lockbox* kode kunci). P2 menyukai alur tersebut tetapi mengajukan keraguan baru: bagaimana mencegah bentrok kebisingan saat ada anggota yang perlu fokus bekerja di tengah akses *drop-in* bebas. P3 menawarkan penanda status tenang di QR *logbook* atau grup *chat* agar ia tetap tidak perlu izin berjam-jam sebelumnya.
+- **(b) Interpretasi saya:** Meskipun struktur utama sudah diterima, kekhawatiran spesifik P2 terkait kebisingan harus diselesaikan agar kesepakatan tidak rapuh saat dijalankan. Ide P3 menaruh status di grup *chat* masih memiliki kelemahan karena berpotensi tidak terbaca oleh orang yang langsung masuk ruangan.
+
+**Giliran 8 — Saya (Penyempurnaan mekanisme fisik & permintaan persetujuan):**
+- **(a) Fakta teramati:** Saya mengapresiasi usulan status P3 tetapi mengusulkan mekanisme yang lebih terlihat langsung: kartu status fisik *Do Not Disturb* yang dapat dipasang di dekat pintu saat ada anggota di dalam yang membutuhkan suasana tenang. Setelah itu, saya menanyakan apakah semua pihak menyetujui paket uji coba 2 minggu tersebut dengan meminta pernyataan *"Seconded"*.
+- **(b) Interpretasi saya:** Kartu status fisik di titik masuk menyelesaikan kekhawatiran P2 secara konkret tanpa menambah birokrasi atau membatasi akses *drop-in* P3.
+
+**Giliran 9 — P2, P3, dan P4 (Sufficient agreement, metrik hasil, dan jadwal review):**
+- **(a) Fakta teramati:** P2 menyatakan *"Seconded"* dengan syarat indikator keberhasilan konkret selama 2 minggu: **0 kejadian pintu tidak terkunci** dan **minimal 90% foto penutupan ruangan terkirim**. P3 menyatakan *"Seconded"* dan meminta evaluasi bersama setelah 2 minggu untuk memastikan aturan tetap ramah bagi mahasiswa komuter tanpa menambah beban pengurus. P4 menyatakan *"Seconded"*, merangkum seluruh paket uji coba 2 minggu (akses *drop-in* <2 jam, poster SOP + QR *logbook* foto penutupan, *lockbox* kode kunci, dan kartu status *Do Not Disturb*), serta menetapkan pengingat otomatis untuk **evaluasi pada hari ke-14**.
+- **(b) Interpretasi saya:** Kelompok mencapai *sufficient agreement* yang memenuhi kepentingan semua pihak, dilengkapi pengaman beban kerja, ukuran keberhasilan yang terukur, dan jadwal peninjauan ulang yang jelas.
+
+**Kontribusi saya:** Saya menjaga netralitas fasilitator dengan tidak memihak senior maupun anggota baru, berhasil memutus spiral debat melalui pemisahan fakta dan perasaan (Giliran 2), menguji validitas asumsi sebelum perumusan opsi (Giliran 4), membingkai ulang masalah dari penghukuman ke edukasi SOP dan eksperimen 2 minggu (Giliran 4 & 6), serta merancang solusi taktis berupa kartu status fisik *Do Not Disturb* di pintu (Giliran 8) untuk menutup celah kebisingan tanpa mengorbankan akses *drop-in*.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya memperlakukan P2, P3, dan P4 sebagai individu dengan kebutuhan dan keterbatasan nyata, bukan kubu yang saling bermusuhan. Kepada P2 yang mengutamakan ketertiban, saya mengakomodasi kebutuhan jejak akuntabilitas (QR *logbook* + foto); kepada P3 yang komuter, saya melindungi akses fleksibel (<2 jam); dan kepada P4 yang memikirkan beban pengurus, saya menyerahkan peran perancang alur ringan tanpa sanksi denda. |
+| Objective & state | Kondisi awal berupa kebuntuan antara tuntutan denda/booking ketat dan penolakan aturan berhasil digeser melalui tiga *frame* (pemisahan fakta–perasaan, uji coba 2 minggu, dan edukasi SOP) menuju *sufficient agreement* yang praktis dan terukur pada Giliran 9. |
+| Repertoire & language | Saya menggunakan bahasa yang tenang, inklusif, dan non-menghakimi (*"mari berpikir santai dulu"*, *"coba kita saling memahami"*, *"jangan digabung"*), serta menghindari label menyalahkan. Penggunaan istilah eksplisit seperti *"Seconded"* pada Giliran 8 memperjelas momen pengambilan keputusan kolektif. |
+| Response & adaptation | Ketika P2 menyetujui alur terpadu pada Giliran 7 namun memunculkan resistensi baru soal kebisingan saat *drop-in* bebas, dan P3 menawarkan penanda di grup *chat*, saya membaca bahwa solusi chat kurang efektif secara visual di lapangan. Saya segera beradaptasi dengan mengusulkan kartu status fisik *Do Not Disturb* di dekat pintu pada Giliran 8. |
+| Agreement/action | Tercapai paket aksi uji coba **2 minggu** mencakup: (1) akses *drop-in* <2 jam dan *booking* untuk rapat besar, (2) poster SOP + QR *logbook* beserta foto penutupan ruangan, (3) *lockbox* kode kunci, dan (4) kartu status fisik *Do Not Disturb* di pintu, dengan ukuran sukses **0 pintu tidak terkunci**, **≥90% foto penutupan terkirim**, dan **evaluasi hari ke-14**. |
+| Relationship outcome | Ketegangan antara anggota senior dan anggota baru mereda karena kedua pihak secara terbuka mengoreksi asumsi negatif masing-masing pada Giliran 5, sementara pengurus terhindar dari beban peran "polisi" yang merusak hubungan pertemanan. |
+
+## Penggunaan AI
+
+Menggunakan AI (Gemini).
+
+**Yang dikerjakan AI:** (1) bertindak sebagai lingkungan simulasi percakapan (*roleplay partner*) yang memerankan tiga persona anggota komunitas (P2, P3, dan P4) di bawah batasan karakter dan resistensi yang telah ditetapkan sebelumnya agar saya dapat berlatih memfasilitasi deliberasi; (2) membantu menyamarkan/menjaga konsistensi kode anonim dan memparafrasekan transkrip percakapan; serta (3) membantu menyusun struktur penulisan, tabel pemetaan, dan draf refleksi berdasarkan transkrip simulasi dan catatan nyata saya.
+
+**Yang bukan dari AI:** seluruh perancangan skenario dan batasan simulasi, tujuan komunikasi, strategi fasilitasi (pemisahan fakta–perasaan, uji asumsi, *reframing* edukasi SOP, dan eksperimen 2 minggu), keputusan komunikasi di setiap giliran (termasuk ide kartu status fisik *Do Not Disturb*), serta evaluasi refleksi pembelajaran berasal dari pemikiran dan tindakan langsung saya sebagai mahasiswa (P1).
+
+**Privasi dan perlindungan data:** nama dan pengenal pribadi telah disamarkan menjadi kode anonim (P1, P2, P3, P4) serta percakapan disajikan dalam bentuk parafrase untuk melindungi privasi dan menjaga kerahasiaan data latihan.
+
+**Yang saya pelajari sebagai manusia:** Saya mempelajari bahwa community terdiri dari persons, bukan factions, dan bahwa deliberasi memakai beberapa frames dan options serta pilot dengan safeguards ketika prediksi berbeda — khususnya dalam pengalaman simulasi ini, ketika P2 dan P3 awalnya tampak seperti dua kubu yang tidak bisa dipertemukan, memisahkan fakta dari perasaan dan membingkai aturan sebagai uji coba 2 minggu dengan pengaman nyata terbukti mampu meredakan defensivitas dan melahirkan solusi bersama.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Seluruh peserta simulasi memberikan persetujuan eksplisit (*"Seconded"*) pada Giliran 9: P2 menilai kartu status fisik di pintu jauh lebih jelas dan mengikat dibanding sekadar pesan di grup; P3 mengapresiasi kepraktisan sistem yang tetap ramah bagi mahasiswa komuter tanpa kerumitan *booking* kaku; dan P4 mengonfirmasi bahwa seluruh paket uji coba mencakup kebutuhan semua pihak tanpa membebani pengurus.
+
+**Adaptation/replay:** Penyesuaian paling krusial terjadi pada Giliran 8 ketika saya memodifikasi ide penanda status digital milik P3 menjadi kartu status fisik *Do Not Disturb* di dekat pintu masuk untuk menjawab keraguan terakhir P2 mengenai potensi kebisingan selama jam *drop-in* bebas.
+
+**Next practice:** Pada sesi fasilitasi berikutnya, saya ingin lebih proaktif mengusulkan indikator keberhasilan yang terukur (*success metrics*) dan jadwal peninjauan ulang secara eksplisit sejak pertama kali menawarkan masa uji coba, sehingga perumusan standar evaluasi tidak sepenuhnya menunggu inisiatif peserta seperti yang dilakukan P2 pada Giliran 9.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan P2, P3, dan P4 berdasarkan fakta, cerita, nilai, dan keterbatasan akses masing-masing tanpa melabeli mereka sebagai faksi yang bermusuhan (Giliran 2 & 3). |
+| Objective & State | 3 | Berhasil menggeser kebuntuan awal menuju *sufficient agreement* berupa uji coba 2 minggu dengan metrik jelas, meski penetapan angka indikator sukses (0 insiden & 90% foto) turut dirumuskan oleh P2 di akhir. |
+| Repertoire, Language & AI | 4 | Menggunakan bahasa fasilitasi yang netral dan terstruktur untuk memisahkan fakta–perasaan, serta mendokumentasikan penggunaan Gemini secara jujur baik sebagai mitra simulasi maupun asisten penyusunan draf. |
+| Response & Adaptation | 3 | Merespons cepat resistensi baru P2 terkait kebisingan pada Giliran 7 dengan mengadaptasi ide status P3 menjadi kartu fisik *Do Not Disturb* di pintu pada Giliran 8. |
+| Agreement, Action & Relationship | 3 | Menghasilkan kesepakatan paket uji coba 2 minggu lengkap dengan pengaman beban pengurus (*lockbox*, poster SOP), ukuran hasil, dan jadwal evaluasi hari ke-14 yang disetujui seluruh pihak (*"Seconded"*). |
+
+**Total:** 17 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
