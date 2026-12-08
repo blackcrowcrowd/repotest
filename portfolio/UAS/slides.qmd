@@ -1,0 +1,125 @@
+---
+
+### 2. `portfolio/UAS/slides.qmd` (5-Minute, 5-Slide Revealjs Deck)
+
+Save this file as `portfolio/UAS/slides.qmd`:
+
+```markdown
+---
+title: "Studi Kasus Analisis Data Akademik (C-C01)"
+subtitle: "Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End"
+author: "Muhammad Faisal Ramadhan (18225085) · Wakil Ketua Tim 08"
+date: "2026-12-08"
+lang: id
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    center: false
+    width: 1280
+    height: 720
+---
+
+## 1. Target & Audience: Masalah di Balik Kode AI {.smaller}
+
+::: {.columns}
+::: {.column width="52%"}
+### Target Artefak
+* **ID:** `C-C01` (`04.04.01`)
+* **Lokasi:** `topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd`
+* **Status:** **Merged** via [PR #21](https://github.com/azral1962/kipp-triune-academic-commons/pull/21)
+* **Peran:** Menyatukan alur `K-C02` → `S-C02` → `P-C02` milik Tim 08 di atas fondasi Tim 07.
+:::
+
+::: {.column width="48%"}
+### Audience (Temuan Wawancara `R01`–`R05`)
+Mahasiswa sains/teknik pengguna Python & Pandas di Google Colab yang sering terjebak:
+
+1. **Reaktif terhadap Error:** Langsung *copy-paste* error ke AI tanpa diagnosis.
+2. **Bias "Asal Tidak Merah":** Mengira kode `groupby` / grafik AI pasti benar selama *run* tanpa error.
+3. **Minim Audit Data:** Tidak mengecek jumlah baris sebelum & sesudah proses.
+:::
+:::
+
+::: {.notes}
+Slide 1 (1 menit): Perkenalkan identitas artefak C-C01 yang sudah merged di PR #21 dan soroti masalah nyata dari wawancara user R01-R05: kebiasaan menganggap kode AI benar selama tidak muncul pesan merah.
+:::
+
+---
+
+## 2. Intent: Mengubah Kebiasaan "Asal Run" Menjadi Terverifikasi {.smaller}
+
+> *"Kode AI yang berjalan mulus tanpa pesan merah belum tentu benar secara logika maupun statistik."*
+
+### Tujuan Utama (`C-C01`)
+* **Menutup Celah Modularitas:** Mencegah pengguna memakai *prompt* AI secara terpotong tanpa memahami prinsip pembersihan data dan audit hasil.
+* **Sinergi Triune (II – CI – AI):**
+  * **II (Intrapersonal):** Disiplin melakukan pengecekan mandiri sebelum percaya pada keluaran AI.
+  * **CI (Collective):** Kolaborasi Tim 08 di atas struktur Tim 07 + *peer review* lintas tim oleh Tim 09.
+  * **AI (Artificial):** Memanfaatkan AI sebagai akselerator analisis dengan pagar verifikasi eksplisit.
+
+::: {.notes}
+Slide 2 (1 menit): Jelaskan mengapa integrasi ini penting—menghubungkan II, CI, dan AI agar mahasiswa tidak terjebak silent logic errors saat mengolah data akademik.
+:::
+
+---
+
+## 3. Design: Arsitektur Integrasi Non-Destruktif {.smaller}
+
+Menyisipkan **Ruang Integrasi Kontribusi Tim 08** pada `04-04-01-c-c01.qmd` tanpa merusak struktur Tim 07:
+
+| Tahap Alur | Modul Terhubung | Peran dalam Studi Kasus `C-C01` |
+|---|---|---|
+| **1. Knowledge** | `K-C02` (`04.01.02`) | Memetakan titik rawan kesalahan analisis data & *silent data loss*. |
+| **2. Skill** | `S-C02` (`04.02.02`) | Panduan langkah-demi-langkah pembersihan data Pandas & visualisasi Matplotlib. |
+| **3. Prompt** | `P-C02` (`04.03.02`) | Template *prompt* yang memaksa AI menyertakan kode audit (`.shape`, `.isna()`). |
+| **4. Case Study** | `C-C01` (`04.04.01`) | Mengikat ketiga modul menjadi satu studi kasus *end-to-end* siap pakai. |
+
+* Teruji melalui **8 commits**, *peer review* **Tim 09**, dan di-*merge* ke `azral1962:main` (**PR #21**).
+
+::: {.notes}
+Slide 3 (1 menit): Tunjukkan arsitektur integrasi non-destruktif yang menyambungkan K-C02, S-C02, dan P-C02 menjadi alur kerja tunggal yang sudah lolos review Tim 09.
+:::
+
+---
+
+## 4. Action: Terapkan "Aturan 3 Cek Wajib" Hari Ini {.smaller}
+
+### Mulai Gunakan Artefak `C-C01` dalam 3 Langkah:
+
+1. **Akses Modul di Portal Triune:**
+   Buka `topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd` di [`azral1962/kipp-triune-academic-commons`](https://github.com/azral1962/kipp-triune-academic-commons/pull/21).
+2. **Gunakan Template Prompt Terverifikasi:**
+   Salin pola *prompt* dan langkah pembersihan Pandas ke notebook Google Colab / Jupyter Anda.
+3. **Jalankan "Aturan 3 Cek Wajib" Sebelum Mengambil Kesimpulan:**
+   * **Cek Dimensi:** Bandingkan `df.shape` sebelum dan sesudah `dropna()` / `groupby()`.
+   * **Cek Data Kosong:** Verifikasi `df.isna().sum()` dan tipe kolom (`df.dtypes`).
+   * **Cek Visual:** Audit label sumbu, skala, dan satuan grafik Matplotlib buatan AI.
+
+::: {.notes}
+Slide 4 (1 menit): Berikan ajakan bertindak (Action) yang konkret agar audiens langsung membuka 04-04-01-c-c01.qmd dan menerapkan Aturan 3 Cek Wajib di notebook mereka.
+:::
+
+---
+
+## 5. Ringkasan Dampak & Transparansi AI {.smaller}
+
+::: {.columns}
+::: {.column width="55%"}
+### Nilai Tambah Artefak `C-C01`
+* **Terintegrasi & Terverifikasi:** Resmi *merged* di repositori utama ([PR #21](https://github.com/azral1962/kipp-triune-academic-commons/pull/21)).
+* **Berbasis Kebutuhan Nyata:** Menjawab temuan wawancara pengguna (`R01`–`R05`) dengan format studi kasus praktis.
+* **Etis & Reproducible:** Anonimitas responden terjaga; alur kerja mudah direplikasi lintas mata kuliah.
+:::
+
+::: {.column width="45%"}
+### Deklarasi Penggunaan AI
+* **Peran AI:** Membantu penataan struktur Quarto Markdown, kerangka TAIDA, dan penyuntingan bahasa.
+* **Peran Manusia:** Desain integrasi Tim 08, wawancara (`R02`), penyusunan studi kasus, serta revisi PR #21 dikerjakan dan diverifikasi penuh oleh penulis & tim.
+:::
+:::
+
+::: {.notes}
+Slide 5 (1 menit): Tutup presentasi 5 menit dengan merangkum dampak artefak yang sudah merged serta deklarasi transparansi penggunaan AI.
+:::
