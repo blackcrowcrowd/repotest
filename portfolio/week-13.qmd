@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -22,4 +22,121 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Public Character, Target, Objective, dan TAIDA Map
+
+| Komponen | Pemetaan Publik (Konten Video Pendek Dongzhi) |
+|---|---|
+| **Target Utama** | Pengguna media sosial usia mahasiswa/dewasa muda di Indonesia (termasuk teman sebaya, anggota komunitas kampus/UKM, serta penonton umum yang tertarik pada trivia budaya dan kuliner). |
+| **Public Character** | Audiens beragam yang menginginkan informasi cepat, visual, dan relevan dengan keseharian di Indonesia, namun datang dari *context* yang berbeda: sebagian mengenal secara personal (lingkaran pertemanan kampus) dan sebagian lainnya audiens publik lintas budaya. |
+| **Objective** | Menyampaikan *core meaning* bahwa esensi perayaan Dongzhi bukan sekadar penanda astronomis puncak musim dingin, melainkan nilai pulang, berkumpul bersama keluarga, dan rasa syukur—yang secara budaya juga terhubung dengan tradisi kuliner lokal (wedang ronde). |
+| **Primary Action** | Menonton hingga selesai, menangkap keterkaitan nilai kekeluargaan lintas budaya tanpa salah kaprah, serta berinteraksi secara sehat di kolom komentar (tanpa ajakan yang manipulatif). |
+
+**TAIDA Map (Publik):**
+
+- **Target:** Penonton media sosial berbahasa Indonesia (lingkaran teman kampus/UKM dan publik umum lintas latar belakang budaya).
+- **Attention:** Dibangun di 8 detik pertama melalui pertanyaan retoris yang membandingkan kemeriahan perayaan bulan Desember dengan Tahun Baru Imlek.
+- **Interest:** Dipertahankan lewat penjelasan kontras geografis (solstis musim dingin di belahan bumi utara pada 21–22 Desember vs. solstis Juni di Indonesia) dan cerita asal-usul hidangan *tangyuan* yang dikaitkan dengan *wedang ronde*.
+- **Desire:** Membangun rasa kedekatan emosional dan apresiasi budaya bahwa nilai berkumpul bersama keluarga dapat dirayakan di mana saja terlepas dari perbedaan iklim.
+- **Action:** Audiens memberikan apresiasi berupa tanda suka (*like*), komentar dukungan, maupun interaksi bercanda yang mencairkan suasana di kolom komentar.
+
+## Konteks performance
+
+**Tanggal dan setting:** Minggu ke-13 perkuliahan (sekitar satu minggu sebelum dokumentasi portofolio dibuat), melalui kanal media sosial berbasis video pendek (Instagram Reels) dalam rangka publikasi konten edukasi budaya milik unit kegiatan mahasiswa (UKM).
+
+**Persons dan relationship:** Saya sebagai penyaji konten (*presenter* dalam format *talking head* berdurasi 90 detik) berhadapan dengan audiens publik dan sembilan komentator (Komentator 1 hingga Komentator 9) yang terdiri atas teman sebaya dari lingkaran pergaulan lokal maupun penonton umum. Dinamika hubungan awal bersifat santai dan akrab dengan sebagian audiens yang sudah mengenal saya secara personal, sekaligus terbuka terhadap audiens umum yang tidak memiliki kedekatan sebelumnya. Seluruh identitas, nama panggilan, handle akun, nama UKM, dan kutipan asli telah disamarkan dan diparafrasekan untuk melindungi privasi.
+
+**Objective dan initial state:** Tujuan komunikasi ini adalah menyederhanakan konsep sejarah, astronomi, dan filosofi perayaan Dongzhi menjadi narasi video 90 detik yang mudah dipahami publik Indonesia tanpa menghilangkan makna intinya (*core meaning*). Kondisi awal sebelum unggahan: publik umum di Indonesia cenderung lebih familier dengan Tahun Baru Imlek dibandingkan Dongzhi, serta berpotensi menganggap tradisi titik balik musim dingin tidak relevan dengan iklim tropis Indonesia. Dari sisi produksi, naskah awal disusun menggunakan materi riset yang disediakan oleh rekan satu tim UKM dalam pembagian tugas kelompok.
+
+## Evidence
+
+::: {.evidence-block}
+*(Catatan: seluruh transkrip video dan interaksi komentar di bawah ini disajikan dalam bentuk parafrase dengan data identitas dihapus untuk privasi.)*
+
+**1. Artefak Video (Konten Utama — Gaya Talking Head dengan Teks Layar, durasi 01:30):**
+
+- **Saya (Video - Hook, 0:00–0:08):** Menarik perhatian audiens dengan pertanyaan retoris mengenai perayaan tradisional pada bulan Desember yang secara historis setara kemeriahannya dengan Tahun Baru Imlek, yakni Dongzhi.
+- **Saya (Video - Penjelasan Konteks, 0:08–0:25):** Menjelaskan arti harfiah Dongzhi sebagai puncak musim dingin yang menandai siang terpendek dan malam terpanjang di belahan bumi utara (sekitar 21–22 Desember), sekaligus menjadi titik balik kembalinya durasi siang yang lebih panjang.
+- **Saya (Video - Asal-usul Hidangan, 0:25–0:50):** Memperkenalkan sajian khas berupa *tangyuan* (bola ketan kuah manis) beserta cerita sejarah perubahan namanya pada awal abad ke-20 oleh penguasa setempat dari *yuanxiao* menjadi *tangyuan* karena alasan pelafalan.
+- **Saya (Video - Makna Filosofis, 0:50–1:05):** Menjabarkan simbolisme bentuk bulat yang melambangkan keutuhan serta kesamaan bunyi dengan istilah berkumpul bersama, ditutup dengan kutipan pepatah tradisional tentang bertambahnya usia setelah menyantap *tangyuan*.
+- **Saya (Video - Adaptasi Lokal, 1:05–1:25):** Menghubungkan tradisi tersebut dengan konteks geografis Indonesia yang tidak memiliki musim dingin (titik balik matahari justru terjadi sekitar Juni), namun tetap mewarisi nilai kekeluargaan dan rasa syukur melalui adaptasi kuliner lokal berupa wedang ronde.
+- **Saya (Video - Penutup, 1:25–1:30):** Menyimpulkan pesan utama bahwa esensi Dongzhi terletak pada momen pulang dan berkumpul bersama keluarga, bukan sekadar fenomena musim.
+
+**2. Komentar & Balasan Audiens (Urutan Tampil):**
+
+1. **Komentator 1** *(1 minggu lalu, 1 suka)*: Memberikan pujian antusias (dengan emoji api) sambil menyebut nama panggilan Saya.
+2. **Komentator 2** *(1 minggu lalu, 1 suka)*: Menyatakan telah menekan tombol suka sebagai bentuk dukungan santai dengan emoji api.
+3. **Komentator 3** *(1 minggu lalu, 2 suka)*: Menuliskan ungkapan kasih sayang populer dalam bahasa Mandarin diikuti tiga emoji api.
+4. **Komentator 4** *(1 minggu lalu, 1 suka)*: Melontarkan gurauan dalam dialek daerah yang menanyakan mengapa Saya seolah "berpindah haluan" membahas topik budaya tersebut.
+5. **Komentator 5** *(1 minggu lalu, 1 suka)*: Memberikan reaksi nonverbal berupa stiker/emoji meme.
+6. **Komentator 6** *(1 minggu lalu, 1 suka)*: Bertanya dengan nada bercanda dalam dialek daerah untuk memastikan kebenaran informasi yang disampaikan.
+   - **Saya (Balasan untuk Komentator 6)** *(1 minggu lalu, 1 suka)*: Menjawab singkat dalam bahasa gaul daerah yang menegaskan bahwa informasi tersebut memang benar.
+   - **Komentator 7 (Balasan lanjutan)** *(1 minggu lalu, 1 suka)*: Menimpali utas tersebut dengan candaan berbahasa daerah yang menyuruh pembicara untuk berhenti bercanda/membual.
+7. **Komentator 8** *(1 minggu lalu, 1 suka)*: Memberikan reaksi nonverbal berupa stiker/emoji meme.
+8. **Komentator 9** *(1 minggu lalu, 0 suka)*: Memberikan reaksi nonverbal berupa dua emoji api sebagai bentuk apresiasi.
+
+**3. Sumber Evidence & Pemeriksaan Kualitas Informasi:**
+
+- **Sumber naskah:** Materi skrip diperoleh dari catatan riset rekan satu tim dalam pembagian tugas publikasi UKM.
+- **Pemeriksaan akurasi & batas informasi:** Fakta astronomis mengenai solstis musim dingin (21–22 Desember di belahan bumi utara dan Juni di belahan bumi selatan/Indonesia) serta filosofi simbolik *tangyuan* sebagai lambang keutuhan keluarga (*tuanyuan*) memiliki dasar historis-kultural yang akurat. Namun, bagian cerita perubahan nama dari *yuanxiao* menjadi *tangyuan* pada awal abad ke-20 merupakan anekdot folklor/cerita rakyat populer (sering dikaitkan dengan kisah Yuan Shikai) yang di dalam naskah belum disertai catatan batas bahwa kisah tersebut bersifat anekdot populer, bukan konsensus sejarah tunggal.
+
+---
+
+**Pemisahan Fakta Teramati dan Interpretasi:**
+
+- **(a) Fakta yang teramati:** Video berdurasi 90 detik dipublikasikan dengan struktur alur enam bagian (hook, konteks astronomis, asal-usul hidangan, makna filosofis, adaptasi lokal, penutup) disertai teks layar. Sembilan komentator merespons dalam kurun waktu publikasi: tiga komentar memberi dukungan eksplisit/emoji api (Komentator 1, 2, 9), satu komentar memakai frasa bahasa Mandarin (Komentator 3), dua komentar memakai stiker meme (Komentator 5, 8), dan dua komentar memakai candaan dialek daerah (Komentator 4, 6). Saya membalas Komentator 6 menggunakan bahasa gaul daerah yang senada untuk mengonfirmasi kebenaran materi, yang kemudian ditimpali candaan lanjutan oleh Komentator 7.
+- **(b) Interpretasi saya atas dinamika komunikasi:** Konten berhasil menjangkau dua lapisan audiens sekaligus (lingkaran teman dekat dan penonton umum). Candaan dialek daerah dari Komentator 4 dan 6 menunjukkan terjadinya *context collapse* ringan—teman-teman dari latar belakang daerah yang sama terkejut namun antusias melihat saya membawakan topik budaya Tionghoa-Indonesia. Dengan membalas Komentator 6 menggunakan register bahasa gaul daerah yang sama (alih-alih membalas dengan bahasa baku yang kaku), saya menjaga keakraban relasional sekaligus tetap mempertahankan kredibilitas pesan edukasi bahwa informasi di video tersebut valid.
+
+**Kontribusi saya:** Saya menyusun alur penyampaian visual-verbal (*hook* retoris hingga kesimpulan nilai keluarga), menjembatani konsep astronomis asing dengan pengalaman kuliner lokal Indonesia (wedang ronde) agar relevan bagi publik luas, serta merespons dinamika *context collapse* di kolom komentar secara adaptif menggunakan *code-switching* bahasa daerah sehingga suasana tetap cair tanpa merusak substansi edukasi.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Publik tidak diperlakukan sebagai massa homogen. Dalam video, saya memakai bahasa Indonesia populer yang netral bagi audiens lintas daerah, lalu saat berinteraksi di kolom komentar dengan Komentator 6, saya menyesuaikan *register* bahasa ke dialek gaul daerah yang akrab dengan karakter teman sebaya. |
+| Objective & state | *Initial state* audiens yang menganggap Dongzhi sebagai tradisi asing digeser secara bertahap melalui jembatan analogi *tangyuan*–wedang ronde hingga mencapai *core meaning* tentang pulang dan berkumpul bersama keluarga di detik 1:25–1:30. |
+| Repertoire & language | Penggunaan kalimat tanya retoris di awal (*0:00–0:08*), teks layar untuk memperjelas istilah asing (*Dongzhi*, *tangyuan*, *yuanxiao*), serta *code-switching* antara bahasa Indonesia edukatif di video dan dialek daerah santai di kolom komentar terbukti menjaga keterlibatan audiens tanpa membuat materi terasa menggurui. |
+| Response & adaptation | Respons audiens berupa pujian, frasa Mandarin (Komentator 3), hingga gurauan skeptis-lucu (Komentator 4 dan 6) dibaca sebagai indikator penerimaan positif yang disertai kejutan sosial. Saya beradaptasi dengan membalas Komentator 6 secara singkat dan santai untuk menegaskan validitas informasi tanpa bersikap defensif. |
+| Context-collapse & reputation check | **Uji Context Collapse:** Muncul secara nyata pada Komentator 4 ("berpindah haluan") dan Komentator 6/7 karena audiens lingkaran pertemanan daerah bertemu dengan persona edukator budaya lintas etnis dalam satu ruang publik. Tidak terjadi salah paham atau konflik reputasi karena *tone* video inklusif dan balasan saya merangkul identitas lokal secara humoris.<br>**Uji Akurasi & Koreksi:** Penyederhanaan materi berhasil menjaga *core meaning*, namun anekdot perubahan nama *yuanxiao* ke *tangyuan* teridentifikasi sebagai cerita rakyat populer hasil riset rekan tim. Koreksi ke depan dilakukan dengan menambahkan catatan keterangan (*caption* atau komentar sematan) mengenai batas antara fakta astronomis-budaya dan anekdot folklor agar akuntabilitas publik tetap terjaga. |
+| Agreement/action & Relationship outcome | Tercipta interaksi publik yang suportif (9 komentator terlibat aktif, tanpa komentar negatif/debat kusir). Secara relasional, konten ini memperkuat citra publik yang inklusif dan mempererat kohesi antara lingkaran pertemanan lama dengan komunitas UKM lintas budaya. |
+
+## Penggunaan AI
+
+Menggunakan AI (Gemini).
+
+**Yang dikerjakan AI:** (1) membantu menyamarkan identitas yang tersisa dan memparafrasekan transkrip video serta komentar audiens; (2) membantu menyusun struktur penulisan, tabel pemetaan TAIDA dan analisis, serta draf refleksi berdasarkan konteks nyata dan catatan yang saya berikan.
+
+**Yang bukan dari AI:** seluruh artefak video nyata, penyampaian pesan, dinamika komentar audiens, balasan langsung saya di kolom komentar, serta klarifikasi sumber riset tim berasal dari pengalaman langsung saya.
+
+**Privasi dan perlindungan data:** nama panggilan, identitas akun media sosial, dan nama organisasi telah disamarkan menjadi kode anonim (Komentator 1–9, Saya) serta seluruh kutipan disajikan dalam bentuk parafrase untuk melindungi privasi pihak yang terlibat.
+
+**Yang saya pelajari sebagai manusia:** Saya mempelajari cara mengomunikasikan *core meaning* kepada public secara bertanggung jawab: memilih *public character* dan *objective* yang inklusif, menyusun narasi berbasis jembatan budaya lokal (wedang ronde), serta menguji dampak *context collapse*, akurasi sumber riset tim, dan reputasi publik dari respons nyata audiens.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Sembilan komentator memberikan respons positif dalam berbagai bentuk: dukungan eksplisit dan emoji api (Komentator 1, 2, 9), ungkapan apresiasi dalam bahasa Mandarin (Komentator 3), stiker meme (Komentator 5, 8), serta gurauan akrab dalam dialek daerah (Komentator 4, 6, 7) yang menunjukkan video ditonton dengan penuh perhatian dan memicu percakapan hangat.
+
+**Adaptation/replay:** Saat melihat Komentator 6 mempertanyakan kebenaran isi video dengan nada bercanda dalam dialek daerah, saya tidak membalas dengan penjelasan panjang yang kaku, melainkan menyesuaikan gaya bahasa ke dialek gaul yang sama untuk menegaskan kebenaran informasi secara ringan. Untuk aspek akuntabilitas sumber, setelah mengevaluasi kembali naskah hasil riset rekan tim, saya menyadari perlunya membedakan fakta historis-astronomis dari cerita rakyat populer (*yuanxiao* ke *tangyuan*) dengan menambahkan keterangan konteks pada deskripsi/komentar sematan bila konten dipublikasikan ulang.
+
+**Next practice:** Sebelum memublikasikan konten edukasi publik berbasis riset kolaboratif tim, saya akan selalu melakukan verifikasi silang mandiri terhadap anekdot sejarah/budaya dan mencantumkan batas ketidakpastian secara singkat di teks layar atau *caption* agar penyederhanaan pesan tetap akurat dan bertanggung jawab.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Memetakan audiens beragam (teman sebaya daerah dan publik umum) serta menyesuaikan register bahasa secara alami antara video edukatif dan balasan komentar dialek daerah. |
+| Objective & State | 3 | Berhasil menggeser pemahaman publik dari fenomena musim dingin yang asing menuju *core meaning* kebersamaan keluarga melalui jembatan analogi wedang ronde (detik 1:05–1:30). |
+| Repertoire, Language & AI | 4 | Menggunakan *hook* retoris, teks layar, analogi kuliner lokal, dan *code-switching* dialek daerah secara efektif tanpa manipulasi, serta mendokumentasikan batas penggunaan AI dengan transparan. |
+| Response & Adaptation | 3 | Membaca fenomena *context collapse* pada komentar bernada bercanda (Komentator 4 dan 6) dan membalas dengan gaya bahasa akrab yang menjaga kredibilitas sekaligus mencairkan suasana. |
+| Agreement, Action & Relationship | 3 | Menghasilkan partisipasi komentar yang sehat dan suportif dari 9 komentator serta mengidentifikasi perbaikan konkret berupa klarifikasi batas cerita rakyat pada riset tim. |
+
+**Total:** 16 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
