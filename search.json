@@ -2484,6 +2484,62 @@
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen."
   },
   {
+    "objectID": "portfolio/UAS/paper.html",
+    "href": "portfolio/UAS/paper.html",
+    "title": "Ruang Integrasi Studi Kasus Analisis Data Akademik (C-C01): Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End",
+    "section": "",
+    "text": "Atribut\nKeterangan\n\n\n\n\nID & Path Artefak\nC-C01 (04.04.01 — topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd)\n\n\nRepositori Utama\nazral1962/kipp-triune-academic-commons\n\n\nPull Request (Merged)\nPR #21 — feat(coding-data): tambah 04-04-01-c-c01.qmd\n\n\nKontributor & Peran\nMuhammad Faisal Ramadhan (18225085) — Wakil Ketua Tim 08 (Integration Lead C-C01)\n\n\nKerangka Komunikasi\nTAIDA (Target, Audience, Intent, Design, Action) & Triune Academic Commons (II–CI–AI)"
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#abstrak-identitas-artefak",
+    "href": "portfolio/UAS/paper.html#abstrak-identitas-artefak",
+    "title": "Ruang Integrasi Studi Kasus Analisis Data Akademik (C-C01): Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End",
+    "section": "",
+    "text": "Atribut\nKeterangan\n\n\n\n\nID & Path Artefak\nC-C01 (04.04.01 — topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd)\n\n\nRepositori Utama\nazral1962/kipp-triune-academic-commons\n\n\nPull Request (Merged)\nPR #21 — feat(coding-data): tambah 04-04-01-c-c01.qmd\n\n\nKontributor & Peran\nMuhammad Faisal Ramadhan (18225085) — Wakil Ketua Tim 08 (Integration Lead C-C01)\n\n\nKerangka Komunikasi\nTAIDA (Target, Audience, Intent, Design, Action) & Triune Academic Commons (II–CI–AI)"
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#target-audience-siapa-yang-terjebak-ilusi-kode-ai",
+    "href": "portfolio/UAS/paper.html#target-audience-siapa-yang-terjebak-ilusi-kode-ai",
+    "title": "Ruang Integrasi Studi Kasus Analisis Data Akademik (C-C01): Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End",
+    "section": "2 1. Target & Audience: Siapa yang Terjebak Ilusi Kode AI?",
+    "text": "2 1. Target & Audience: Siapa yang Terjebak Ilusi Kode AI?\n\n2.1 Target (Sasaran Artefak)\nArtefak 04-04-01-c-c01.qmd (Ruang Integrasi Kontribusi Tim 08 pada Studi Kasus Analisis Data Akademik) dirancang sebagai modul studi kasus terpadu pada topik 04 — Coding & Data dalam portal KIPP Triune Academic Commons. Artefak ini menjembatani tiga komponen terpisah milik Tim 08—Knowledge (K-C02 / 04.01.02), Skill (S-C02 / 04.02.02), dan Prompt (P-C02 / 04.03.02)—ke dalam satu alur kerja analisis data akademik (end-to-end workflow) tanpa merusak struktur fondasi yang telah dibangun oleh Tim 07.\n\n\n2.2 Audience (Profil Pengguna Sasaran)\nBerdasarkan wawancara eksploratif Tim 08 terhadap calon pengguna di luar tim (kode responden R01–R05, mahasiswa rumpun sains dan teknik tingkat awal yang menggunakan Python, Pandas, dan Matplotlib di Google Colab), ditemukan pola masalah yang spesifik:\n\nKetergantungan Reaktif pada AI saat Error: Pengguna langsung menyalin pesan error Pandas (seperti KeyError atau ketidaksesuaian tipe data) ke ChatGPT/Claude untuk memperoleh perbaikan cepat.\nBias “Asal Tidak Merah” (No-Error Fallacy): Selama kode groupby atau visualisasi Matplotlib dari AI dapat dieksekusi (run) tanpa pesan kesalahan merah, pengguna menganggap hasil analisisnya pasti benar secara statistik dan logis.\nAbsennya Verifikasi Pasca-Proses: Pengguna jarang memeriksa perubahan jumlah baris (row count), nilai hilang (missing values), maupun konsistensi agregasi sebelum dan sesudah transformasi data.\nPreferensi Format Belajar: Pengguna jauh lebih terbantu oleh contoh studi kasus/notebook interaktif yang memuat langkah troubleshooting dan daftar periksa verifikasi dibandingkan paparan teori sintaks yang panjang."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#intent-mengapa-integrasi-end-to-end-ini-krusial",
+    "href": "portfolio/UAS/paper.html#intent-mengapa-integrasi-end-to-end-ini-krusial",
+    "title": "Ruang Integrasi Studi Kasus Analisis Data Akademik (C-C01): Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End",
+    "section": "3 2. Intent: Mengapa Integrasi End-to-End Ini Krusial?",
+    "text": "3 2. Intent: Mengapa Integrasi End-to-End Ini Krusial?\nDalam ekosistem Triune Academic Commons, pembelajaran efektif membutuhkan sinergi Intrapersonal Intelligence (II) (disiplin verifikasi diri), Collective Intelligence (CI) (kolaborasi lintas tim dan peer review), dan Artificial Intelligence (AI) (akselerasi teknis yang terkendali).\nJika modul Knowledge, Skill, dan Prompt berdiri sendiri-sendiri, mahasiswa cenderung menggunakan prompt AI secara terpotong tanpa memahami prinsip pembersihan data maupun protokol audit hasilnya. Intent utama dari pengayaan studi kasus C-C01 adalah mengubah kebiasaan mahasiswa dari sekadar “menyalin kode AI yang bisa jalan” menjadi “menjalankan alur analisis data yang terstruktur, teraudit, dan dapat direproduksi (reproducible)”."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#design-arsitektur-ruang-integrasi-pada-04-04-01-c-c01.qmd",
+    "href": "portfolio/UAS/paper.html#design-arsitektur-ruang-integrasi-pada-04-04-01-c-c01.qmd",
+    "title": "Ruang Integrasi Studi Kasus Analisis Data Akademik (C-C01): Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End",
+    "section": "4 3. Design: Arsitektur Ruang Integrasi pada 04-04-01-c-c01.qmd",
+    "text": "4 3. Design: Arsitektur Ruang Integrasi pada 04-04-01-c-c01.qmd\nSebagai Wakil Ketua Tim 08, keputusan desain utama saya adalah menerapkan integrasi non-destruktif: menyisipkan bagian Ruang Integrasi Kontribusi Tim 08 langsung di dalam berkas topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd sehingga struktur utama studi kasus Tim 07 tetap utuh, sementara pembaca memperoleh jalur praktik yang utuh:\n\nAlur Integrasi End-to-End: 1. Knowledge (K-C02 / 04.01.02) \\(\\rightarrow\\) 2. Skill (S-C02 / 04.02.02) \\(\\rightarrow\\) 3. Prompt (P-C02 / 04.03.02) \\(\\rightarrow\\) 4. Studi Kasus Terpadu (C-C01 / 04.04.01)\n\n\n4.1 Tiga Pilar Desain Artefak\n\n\n\n\n\n\n\n\nTahap Alur Kerja\nKomponen Terhubung\nMekanisme dalam Studi Kasus C-C01\n\n\n\n\nTahap 1 — Pemahaman & Audit\nK-C02 (04.01.02)\nMembekali pembaca dengan titik kritis kesalahan analisis data (perubahan jumlah baris pasca-groupby, bias skala grafik, dan silent data loss).\n\n\nTahap 2 — Eksekusi Terstruktur\nS-C02 (04.02.02)\nMenyediakan langkah pembersihan data kotor (missing values, normalisasi tipe kolom) menggunakan Pandas dan visualisasi Matplotlib yang dapat ditelusuri.\n\n\nTahap 3 — Kolaborasi AI Terverifikasi\nP-C02 (04.03.02)\nMenyematkan pola prompting yang memaksa AI menyertakan asersi verifikasi (misalnya pengecekan .shape, .isna().sum(), dan ringkasan deskriptif) di setiap blok kode.\n\n\n\n\n\n4.2 Jaminan Kualitas & Kolaborasi Lintas Tim\n\nIterasi & Peer Review: Dikembangkan melalui 8 commit terstruktur pada cabang lvdis29:tim-08/04-04-01-case-analisis-akademik, ditinjau melalui mekanisme peer review lintas tim oleh Tim 09, serta telah diverifikasi dan di-merge ke cabang utama azral1962:main melalui PR #21.\nKepatuhan Etika & Privasi: Data wawancara pengguna dianonimkan menggunakan kode responden (R01–R05) dengan pemisahan tegas antara fakta objektif, pendapat responden, dan catatan analisis tim."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#action-langkah-konkret-untuk-pembaca-pengguna-portal",
+    "href": "portfolio/UAS/paper.html#action-langkah-konkret-untuk-pembaca-pengguna-portal",
+    "title": "Ruang Integrasi Studi Kasus Analisis Data Akademik (C-C01): Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End",
+    "section": "5 4. Action: Langkah Konkret untuk Pembaca & Pengguna Portal",
+    "text": "5 4. Action: Langkah Konkret untuk Pembaca & Pengguna Portal\nArtefak ini dirancang untuk langsung dipraktikkan, bukan sekadar dibaca. Pembaca diajak melakukan tiga langkah berikut:\n\nBuka & Telusuri Studi Kasus: Akses berkas topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd di repositori KIPP Triune Academic Commons untuk melihat pemetaan alur kerja K-C02 → S-C02 → P-C02.\nJalankan pada Dataset Tugas/Praktikum Anda: Terapkan urutan pembersihan data dan prompt terverifikasi dari studi kasus C-C01 saat mengolah dataset CSV di Google Colab atau Jupyter Notebook.\nTerapkan “Aturan 3 Cek Wajib” Sebelum Menyimpulkan Hasil AI:\n\nCek dimensi baris dan kolom (df.shape) sebelum dan sesudah dropna(), merge(), atau groupby().\nCek distribusi nilai kosong dan tipe data (df.info() / df.isna().sum()).\nAudit label sumbu, rentang skala, dan satuan pada setiap grafik Matplotlib yang dihasilkan AI sebelum memasukkannya ke laporan akademik."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#deklarasi-penggunaan-ai-ai-disclosure",
+    "href": "portfolio/UAS/paper.html#deklarasi-penggunaan-ai-ai-disclosure",
+    "title": "Ruang Integrasi Studi Kasus Analisis Data Akademik (C-C01): Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End",
+    "section": "6 Deklarasi Penggunaan AI (AI Disclosure)",
+    "text": "6 Deklarasi Penggunaan AI (AI Disclosure)\nDalam penyusunan artefak C-C01 serta penulisan laporan TAIDA ini, perangkat AI generatif digunakan secara terbatas dan terawasi sebagai berikut:\n\nTujuan Penggunaan: Membantu merapikan struktur dokumentasi Quarto Markdown (.qmd), menyusun kerangka penulisan berbasis kerangka TAIDA, serta memeriksa konsistensi sintaks YAML dan alur penyajian.\nKontribusi Manusia & Verifikasi: Perancangan arsitektur integrasi Ruang Integrasi Kontribusi Tim 08, pelaksanaan wawancara pengguna (R02), penyusunan kode dan alur studi kasus pada 04-04-01-c-c01.qmd, pengajuan serta revisi PR #21 hingga di-merge ke repositori utama sepenuhnya dikerjakan dan diverifikasi oleh penulis bersama Tim 08.\nKeterbatasan: AI tidak digunakan untuk mengarang data wawancara, kutipan pustaka, maupun bukti commit/pull request."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#referensi",
+    "href": "portfolio/UAS/paper.html#referensi",
+    "title": "Ruang Integrasi Studi Kasus Analisis Data Akademik (C-C01): Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End",
+    "section": "7 Referensi",
+    "text": "7 Referensi\n\nLangi, A. Z. R. (2026). Buku Panduan Pengerjaan Proyek KIPP Triune Academic Commons: AI for Academic Work (UAS II2100 KIPP 2026). Institut Teknologi Bandung.\nRepositori Utama Proyek: azral1962/kipp-triune-academic-commons — Berkas topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd (PR #21).\nTim 08 II2100 KIPP. (2026). Pedoman & Koordinasi Tim 08 Proyek UAS KIPP: Panduan Wawancara Calon Pengguna dan Integrasi Artefak Topik 04 (Coding & Data)."
+  },
+  {
     "objectID": "portfolio/UAS/04-refleksi-individual.html",
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
@@ -2502,7 +2558,7 @@
     "href": "portfolio/UAS/02-review-dan-uji.html",
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "",
-    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Paper TAIDA · Slide 5 Menit\nID artefak, PR, dan hasil validasi: C-C01 (04.04.01 — topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd) · PR #21 (Merged).\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\nPeer review lintas tim oleh Tim 09 pada diskusi PR #21 terkait keterhubungan alur kerja Tim 08 dengan struktur studi kasus Tim 07.\nMenyelaraskan bagian Ruang Integrasi Kontribusi Tim 08 agar menyambungkan K-C02, S-C02, dan P-C02 tanpa mengubah struktur inti Tim 07; status meningkat dari draft hingga di-merge ke main.\nReviewer: Tim 09 · Kontributor: blackcrowcrowd (PR #21)\n\n\nUji pengguna di luar tim\nWawancara eksploratif terhadap calon pengguna (R01–R05, mahasiswa sains/teknik pengguna Python/Pandas di Google Colab): pengguna tidak mengecek ulang perubahan jumlah baris (groupby) maupun visualisasi Matplotlib selama tidak muncul pesan error merah, dan lebih terbantu dengan studi kasus/notebook interaktif yang memuat langkah troubleshooting.\nMenambahkan panduan langkah-demi-langkah pembersihan data dan daftar periksa verifikasi (checklist pengecekan dimensi baris, nilai kosong, dan audit visual) di dalam alur integrasi C-C01.\nTim 08 (Pewawancara R01–R05, termasuk M. Faisal Ramadhan untuk R02)\n\n\n\nSumber & Deklarasi AI: Sumber rujukan berasal dari Buku Panduan Proyek KIPP Triune Academic Commons (2026) dan Pedoman & Koordinasi Tim 08. Perangkat AI generatif digunakan secara terbatas untuk merapikan struktur Quarto Markdown (.qmd) dan kerangka TAIDA; seluruh desain integrasi, wawancara responden (dianonimkan dengan kode R01–R05), penyusunan kode studi kasus, dan pengajuan PR #21 dikerjakan serta diverifikasi oleh manusia.\n\n\n\n Kembali ke atas"
   },
   {
     "objectID": "lk/lk-UTS/soal-uts.html",
@@ -6491,7 +6547,7 @@
     "href": "portfolio/UAS/01-penugasan-kontribusi.html",
     "title": "Penugasan dan Kontribusi",
     "section": "",
-    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: [Isi].\n\n\n\n\n\n\n\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\n[Isi]\n[Ringkas temuan minimal 3 calon pengguna per tim]\n[Isi]\n[Tautkan]\n[Isi status dan kendala]\n\n\n\nCantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Paper TAIDA · Slide 5 Menit\nTim, tema, periode dan tautan repo resmi: Tim 08 · Topik 04 — Coding & Data (04-case-studies) · UAS II2100 KIPP 2026 · Repo resmi: azral1962/kipp-triune-academic-commons.\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\nC-C01 (04.04.01 — topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd)\nWawancara 5 responden di luar Tim 07–08 (R01–R05): mahasiswa kesulitan pembersihan data Pandas dan terjebak no-error fallacy (mengira kode groupby/Matplotlib dari AI pasti benar asal jalan tanpa pesan merah).\nMuhammad Faisal Ramadhan (18225085) — Wakil Ketua Tim 08 (Integration Lead C-C01, wawancara R02, penyusun Ruang Integrasi Kontribusi Tim 08 yang menyatukan K-C02, S-C02, dan P-C02).\nPR #21 (cabang lvdis29:tim-08/04-04-01-case-analisis-akademik, 8 commits)\nMerged ke azral1962:main dan telah ditinjau oleh Tim 09.\n\n\n\nKontribusi individual berfokus pada perancangan bagian Ruang Integrasi Kontribusi Tim 08 di dalam 04-04-01-c-c01.qmd secara non-destruktif sehingga struktur utama studi kasus Tim 07 tetap utuh sementara alur K-C02 → S-C02 → P-C02 terhubung secara end-to-end.\n\n\n\n Kembali ke atas"
   },
   {
     "objectID": "portfolio/UAS/03-showcase.html",
@@ -6505,7 +6561,29 @@
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: Tim 08 (Wakil Ketua: Muhammad Faisal Ramadhan — 18225085) · Tema: Topik 04 — Coding & Data (04-04-01-c-c01.qmd) · Repo resmi: azral1962/kipp-triune-academic-commons · Status: Merged (PR #21).",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#dokumen-utama-uas-kerangka-taida",
+    "href": "portfolio/UAS/index.html#dokumen-utama-uas-kerangka-taida",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Dokumen Utama UAS (Kerangka TAIDA)",
+    "text": "Dokumen Utama UAS (Kerangka TAIDA)\n\nPaper TAIDA (2 Halaman) — Studi Kasus C-C01\nSlide Presentasi 5 Menit (5 Slide) — Studi Kasus C-C01",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#bukti-proses-kolaborasi",
+    "href": "portfolio/UAS/index.html#bukti-proses-kolaborasi",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Bukti Proses & Kolaborasi",
+    "text": "Bukti Proses & Kolaborasi\n\nPenugasan dan Kontribusi\nReview, Uji Pengguna, dan Revisi\nShowcase dan Hasil\nRefleksi Individual",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -6516,11 +6594,46 @@
     "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "Pemeriksaan submisi",
-    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri (PR #21).\nReview tim lain (Tim 09), uji pengguna (R01–R05), perubahan dan validasi tercatat; status PR akurat (Merged).\nBukti showcase, Paper TAIDA (paper.qmd), Slide 5 Menit (slides.qmd), dan refleksi tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
     ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#target-audience-masalah-di-balik-kode-ai",
+    "href": "portfolio/UAS/slides.html#target-audience-masalah-di-balik-kode-ai",
+    "title": "Studi Kasus Analisis Data Akademik (C-C01)",
+    "section": "1. Target & Audience: Masalah di Balik Kode AI",
+    "text": "1. Target & Audience: Masalah di Balik Kode AI\n\n\nTarget Artefak\n\nID: C-C01 (04.04.01)\nLokasi: topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd\nStatus: Merged via PR #21\nPeran: Menyatukan alur K-C02 → S-C02 → P-C02 milik Tim 08 di atas fondasi Tim 07.\n\n\nAudience (Temuan Wawancara R01–R05)\nMahasiswa sains/teknik pengguna Python & Pandas di Google Colab yang sering terjebak:\n\nReaktif terhadap Error: Langsung copy-paste error ke AI tanpa diagnosis.\nBias “Asal Tidak Merah”: Mengira kode groupby / grafik AI pasti benar selama run tanpa error.\nMinim Audit Data: Tidak mengecek jumlah baris sebelum & sesudah proses.\n\n\n\nSlide 1 (1 menit): Perkenalkan identitas artefak C-C01 yang sudah merged di PR #21 dan soroti masalah nyata dari wawancara user R01-R05: kebiasaan menganggap kode AI benar selama tidak muncul pesan merah."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#intent-mengubah-kebiasaan-asal-run-menjadi-terverifikasi",
+    "href": "portfolio/UAS/slides.html#intent-mengubah-kebiasaan-asal-run-menjadi-terverifikasi",
+    "title": "Studi Kasus Analisis Data Akademik (C-C01)",
+    "section": "2. Intent: Mengubah Kebiasaan “Asal Run” Menjadi Terverifikasi",
+    "text": "2. Intent: Mengubah Kebiasaan “Asal Run” Menjadi Terverifikasi\n\n“Kode AI yang berjalan mulus tanpa pesan merah belum tentu benar secara logika maupun statistik.”\n\nTujuan Utama (C-C01)\n\nMenutup Celah Modularitas: Mencegah pengguna memakai prompt AI secara terpotong tanpa memahami prinsip pembersihan data dan audit hasil.\nSinergi Triune (II – CI – AI):\n\nII (Intrapersonal): Disiplin melakukan pengecekan mandiri sebelum percaya pada keluaran AI.\nCI (Collective): Kolaborasi Tim 08 di atas struktur Tim 07 + peer review lintas tim oleh Tim 09.\nAI (Artificial): Memanfaatkan AI sebagai akselerator analisis dengan pagar verifikasi eksplisit.\n\n\n\nSlide 2 (1 menit): Jelaskan mengapa integrasi ini penting—menghubungkan II, CI, dan AI agar mahasiswa tidak terjebak silent logic errors saat mengolah data akademik."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#design-arsitektur-integrasi-non-destruktif",
+    "href": "portfolio/UAS/slides.html#design-arsitektur-integrasi-non-destruktif",
+    "title": "Studi Kasus Analisis Data Akademik (C-C01)",
+    "section": "3. Design: Arsitektur Integrasi Non-Destruktif",
+    "text": "3. Design: Arsitektur Integrasi Non-Destruktif\nMenyisipkan Ruang Integrasi Kontribusi Tim 08 pada 04-04-01-c-c01.qmd tanpa merusak struktur Tim 07:\n\n\n\n\n\n\n\n\nTahap Alur\nModul Terhubung\nPeran dalam Studi Kasus C-C01\n\n\n\n\n1. Knowledge\nK-C02 (04.01.02)\nMemetakan titik rawan kesalahan analisis data & silent data loss.\n\n\n2. Skill\nS-C02 (04.02.02)\nPanduan langkah-demi-langkah pembersihan data Pandas & visualisasi Matplotlib.\n\n\n3. Prompt\nP-C02 (04.03.02)\nTemplate prompt yang memaksa AI menyertakan kode audit (.shape, .isna()).\n\n\n4. Case Study\nC-C01 (04.04.01)\nMengikat ketiga modul menjadi satu studi kasus end-to-end siap pakai.\n\n\n\n\nTeruji melalui 8 commits, peer review Tim 09, dan di-merge ke azral1962:main (PR #21).\n\n\nSlide 3 (1 menit): Tunjukkan arsitektur integrasi non-destruktif yang menyambungkan K-C02, S-C02, dan P-C02 menjadi alur kerja tunggal yang sudah lolos review Tim 09."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#action-terapkan-aturan-3-cek-wajib-hari-ini",
+    "href": "portfolio/UAS/slides.html#action-terapkan-aturan-3-cek-wajib-hari-ini",
+    "title": "Studi Kasus Analisis Data Akademik (C-C01)",
+    "section": "4. Action: Terapkan “Aturan 3 Cek Wajib” Hari Ini",
+    "text": "4. Action: Terapkan “Aturan 3 Cek Wajib” Hari Ini\nMulai Gunakan Artefak C-C01 dalam 3 Langkah:\n\nAkses Modul di Portal Triune: Buka topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd di azral1962/kipp-triune-academic-commons.\nGunakan Template Prompt Terverifikasi: Salin pola prompt dan langkah pembersihan Pandas ke notebook Google Colab / Jupyter Anda.\nJalankan “Aturan 3 Cek Wajib” Sebelum Mengambil Kesimpulan:\n\nCek Dimensi: Bandingkan df.shape sebelum dan sesudah dropna() / groupby().\nCek Data Kosong: Verifikasi df.isna().sum() dan tipe kolom (df.dtypes).\nCek Visual: Audit label sumbu, skala, dan satuan grafik Matplotlib buatan AI.\n\n\n\nSlide 4 (1 menit): Berikan ajakan bertindak (Action) yang konkret agar audiens langsung membuka 04-04-01-c-c01.qmd dan menerapkan Aturan 3 Cek Wajib di notebook mereka."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#ringkasan-dampak-transparansi-ai",
+    "href": "portfolio/UAS/slides.html#ringkasan-dampak-transparansi-ai",
+    "title": "Studi Kasus Analisis Data Akademik (C-C01)",
+    "section": "5. Ringkasan Dampak & Transparansi AI",
+    "text": "5. Ringkasan Dampak & Transparansi AI\n\n\nNilai Tambah Artefak C-C01\n\nTerintegrasi & Terverifikasi: Resmi merged di repositori utama (PR #21).\nBerbasis Kebutuhan Nyata: Menjawab temuan wawancara pengguna (R01–R05) dengan format studi kasus praktis.\nEtis & Reproducible: Anonimitas responden terjaga; alur kerja mudah direplikasi lintas mata kuliah.\n\n\nDeklarasi Penggunaan AI\n\nPeran AI: Membantu penataan struktur Quarto Markdown, kerangka TAIDA, dan penyuntingan bahasa.\nPeran Manusia: Desain integrasi Tim 08, wawancara (R02), penyusunan studi kasus, serta revisi PR #21 dikerjakan dan diverifikasi penuh oleh penulis & tim.\n\n\n\nSlide 5 (1 menit): Tutup presentasi 5 menit dengan merangkum dampak artefak yang sudah merged serta deklarasi transparansi penggunaan AI."
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225085.html",
