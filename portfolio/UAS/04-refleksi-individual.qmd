@@ -1,15 +1,13 @@
 ---
 title: "Refleksi Individual"
+status: "Siap dinilai"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
+[Indeks](index.qmd) · [Paper TAIDA](paper.qmd) · [Slide 5 Menit](slides.qmd)
 
+## Muhammad Faisal Ramadhan — 18225085
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
-
-## [Nama — NIM]
-
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Sebagai Wakil Ketua Tim 08, saya memimpin integrasi studi kasus `C-C01` (`04-04-01-c-c01.qmd`) dengan menambahkan bagian *Ruang Integrasi Kontribusi Tim 08* yang menghubungkan modul `K-C02`, `S-C02`, dan `P-C02` secara *end-to-end*, melaksanakan wawancara responden `R02`, serta mengelola 8 *commit* hingga [PR #21](https://github.com/azral1962/kipp-triune-academic-commons/pull/21) resmi di-*merge* ke repositori utama.
+- **Komunikasi dan kolaborasi:** Koordinasi dengan Tim 07 (pemilik struktur dasar `04-04-01-c-c01.qmd`) dan *peer review* lintas tim dari Tim 09 mengajarkan pentingnya komunikasi teknis yang menghormati struktur kerja tim lain—yakni menyisipkan ruang integrasi yang kompatibel tanpa merombak bagian inti yang sudah berjalan.
+- **Integritas AI:** AI digunakan untuk membantu merapikan format penulisan Quarto Markdown dan menyusun struktur penyajian TAIDA, sementara perancangan alur integrasi, analisis temuan wawancara, penyusunan materi studi kasus, dan verifikasi akhir PR #21 dilakukan secara mandiri serta diperiksa ulang sebelum *merge*.
+- **Pembelajaran:** Saya menyadari bahwa masalah terbesar mahasiswa saat memakai AI untuk analisis data bukanlah sekadar *syntax error*, melainkan kode yang tampak berjalan mulus tetapi keliru secara logika. Ke depan, saya membiasakan penerapan pemeriksaan asersi data (`.shape`, `.isna()`, dan validasi grafik) di setiap tahapan analisis.
