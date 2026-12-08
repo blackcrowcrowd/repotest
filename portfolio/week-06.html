@@ -279,6 +279,7 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
+  <li><a href="#target-map-dan-pemilihan-target" id="toc-target-map-dan-pemilihan-target" class="nav-link" data-scroll-target="#target-map-dan-pemilihan-target">Target map dan pemilihan target</a></li>
   <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
   <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
@@ -347,21 +348,94 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </section>
+<section id="target-map-dan-pemilihan-target" class="level2">
+<h2 class="anchored" data-anchor-id="target-map-dan-pemilihan-target">Target map dan pemilihan target</h2>
+<p>Sebelum mengirim pesan untuk mengecek kesesuaian desain tipe data pada proyek basis data tim (5 anggota: P1 [Saya], P2, P3, P4, dan P5), saya memetakan seluruh anggota tim berdasarkan posisi peran, pengaruh terhadap skema relasional dan <em>query</em> DDL, serta kondisi lapangan saat pengerjaan <em>milestone</em>:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Target</th>
+<th>Peran &amp; Character</th>
+<th>Situasi Saat Itu</th>
+<th>Pengaruh &amp; Kemampuan Bertindak</th>
+<th>Keputusan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>P2</strong></td>
+<td>Rekan pelaksana utama skema relasional &amp; eksekusi SQL DDL; responsif, berorientasi penyelesaian cepat, namun cenderung terburu-buru menyamakan semua tipe data (<code>INT</code>) agar praktis.</td>
+<td>Sedang menyusun serta menguji <em>query</em> pembuatan tabel dan skema relasional secara langsung di SQL.</td>
+<td><strong>Tinggi</strong> — memegang kendali langsung atas file DDL gabungan dan eksekusi tabel di basis data tim.</td>
+<td><strong>Dipilih sebagai target utama</strong></td>
+</tr>
+<tr class="even">
+<td><strong>P3</strong></td>
+<td>Anggota tim pada subbagian relasi terpisah; komunikatif namun pasif jika di luar bagiannya.</td>
+<td>Fokus pada bagian dokumentasi dan relasi yang ditugaskan kepadanya.</td>
+<td><strong>Rendah–Sedang</strong> — tidak memegang penyusunan skema inti maupun penulisan DDL utama.</td>
+<td>Tidak dipilih</td>
+</tr>
+<tr class="odd">
+<td><strong>P4</strong></td>
+<td>Anggota tim pada bagian deskripsi sistem dan sebagian relasi; sering terkendala ketersediaan waktu di luar jam kuliah.</td>
+<td>Sedang mengejar bagian deskripsi dan revisi dasar di luar lingkungan SQL.</td>
+<td><strong>Rendah</strong> — tidak memiliki otoritas maupun akses langsung untuk mengubah struktur DDL inti.</td>
+<td>Tidak dipilih</td>
+</tr>
+<tr class="even">
+<td><strong>P5</strong></td>
+<td>Anggota tim pada subbagian relasi tertentu; respons cenderung lambat.</td>
+<td>Belum aktif mengerjakan integrasi skema relasional secara menyeluruh.</td>
+<td><strong>Rendah</strong> — tidak terlibat dalam penetapan standar tipe data lintas tabel.</td>
+<td>Tidak dipilih</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Alasan memilih satu target (P2):</strong> Saya memilih P2 secara khusus karena P2 adalah pemegang kendali teknis langsung atas eksekusi DDL dan skema relasional (memiliki pengaruh dan kemampuan bertindak paling tinggi), sekaligus pihak yang sebelumnya menetapkan asumsi bahwa semua atribut <code>ID</code> bertipe <code>INT</code>. Menyampaikan isu ini ke grup umum akan tenggelam di antara koordinasi lain, sedangkan menyampaikannya langsung kepada P2 pada momen yang tepat membuat keputusan perubahan tipe data dapat langsung dieksekusi.</p>
+</section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> Minggu ke-6 perkuliahan, koordinasi proyek tugas besar mata kuliah berbasis tim melalui pesan instan pribadi (<em>one-to-one chat</em>).</p>
+<p><strong>Persons dan relationship:</strong> Melibatkan P1 (Saya) dan P2 (rekan satu tim proyek kelompok). Hubungan keduanya adalah rekan sebaya (<em>peer</em>) dengan gaya komunikasi santai, lugas, dan langsung pada inti teknis. Untuk menjaga privasi, seluruh identitas, nama kota, tautan, serta makian akrab/kasar disamarkan menjadi kode anonim dan percakapan disajikan dalam bentuk parafrase.</p>
+<p><strong>Objective dan initial state:</strong> - <strong>Objective:</strong> Membuat P2 menyadari bahwa penggunaan tipe data <code>INT</code> untuk seluruh atribut <code>ID</code> tidak tepat, sehingga P2 mengakui relevansi isu tersebut dan bersedia beralih ke <code>VARCHAR</code> sebelum skema dikunci ke dalam SQL. - <strong>Initial state:</strong> Pada sesi sebelumnya, P2 berpegang teguh bahwa semua <code>ID</code> menggunakan <code>INT</code> demi keseragaman cepat, sementara saya sempat menolak tanpa rincian argumen teknis yang cukup kuat. Sebelum percakapan ini dimulai, P2 berada pada <em>state</em> siap mengeksekusi DDL dengan struktur <code>INT</code> yang berisiko memicu revisi berulang di tahap <em>milestone</em> berikutnya.</p>
 </section>
 <section id="evidence" class="level2">
 <h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
 <div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+<p><strong>Catatan:</strong> Percakapan di bawah ini berasal dari komunikasi pribadi P1 (Saya) dan P2 pada fase penyelarasan akhir skema relasional dan <em>query</em> DDL (<em>parafrase, identitas dihapus</em>).</p>
+<ol type="1">
+<li><strong>P1 (Saya):</strong> Membuka kembali topik standar tipe data pengenal dengan bertanya secara langsung apakah atribut <code>ID</code> sebaiknya menggunakan tipe data <code>VARCHAR</code>.</li>
+<li><strong>P2:</strong> Mengirim media tanpa teks (belum langsung mengiyakan perubahan).</li>
+<li><strong>P1 (Saya):</strong> Menanyakan kesiapan P2 membahas hal itu saat itu juga sambil mencairkan suasana dengan candaan singkat agar tidak terkesan menggurui.</li>
+<li><strong>P2:</strong> Bertanya memastikan apakah topik yang dimaksud berkaitan dengan pembahasan tipe data dari hari sebelumnya.</li>
+<li><strong>P1 (Saya):</strong> Mengirim media pendukung yang merujuk pada catatan pembahasan sebelumnya.</li>
+<li><strong>P2:</strong> Mulai mengakui secara eksplisit bahwa penggunaan <code>VARCHAR</code> memang lebih masuk akal dibandingkan <code>INT</code>.</li>
+<li><strong>P1 (Saya):</strong> Memperkuat relevansi isu dengan menyajikan bukti konkret: mengarahkan P2 melihat pesan yang disematkan dari masukan asisten sebelumnya serta menjelaskan alasan logis bahwa atribut <code>ID</code> tidak akan pernah dikenai operasi matematika.</li>
+<li><strong>P2:</strong> Menyatakan akan mulai mengerjakan bagian tersebut pada pukul 12, menyetujui penggunaan <code>VARCHAR</code> secara penuh, lalu pada giliran berikutnya langsung menyelaraskan ukuran <code>VARCHAR</code> di seluruh skema relasional dan <em>query</em> SQL tim.</li>
+</ol>
+<p><strong>Pemisahan Fakta Teramati dan Interpretasi:</strong></p>
+<ul>
+<li><strong>(a) Fakta yang teramati:</strong> Pada giliran 1, P1 mengajukan pertanyaan terarah mengenai penggunaan <code>VARCHAR</code> untuk <code>ID</code>. Pada giliran 6, P2 secara verbal menyatakan bahwa <code>VARCHAR</code> memang lebih masuk akal. Pada giliran 7, P1 menyertakan rujukan pesan asisten yang disematkan dan argumen fungsional (tidak ada operasi matematika pada <code>ID</code>). Pada giliran 8 dan tindak lanjutnya, P2 menyetujui <code>VARCHAR</code> dan menerapkannya pada penyeragaman ukuran <code>VARCHAR</code> di skema relasional serta SQL tim.</li>
+<li><strong>(b) Interpretasi saya atas dinamika percakapan:</strong> P2 awalnya sempat bertahan pada <code>INT</code> karena mengutamakan kecepatan eksekusi. Ketika saya membuka kembali isu ini dengan pertanyaan singkat (bukan koreksi konfrontatif) lalu menguncinya dengan dua bukti objektif—masukan asisten dan sifat non-aritmetis <code>ID</code>—P2 tidak merasa disalahkan, melainkan melihat relevansi praktisnya terhadap kelancaran <em>query</em> dan penilaian asisten.</li>
+</ul>
+<p><strong>Kontribusi saya:</strong> Saya memilih momen intervensi tepat sebelum P2 mengunci DDL final, mengajukan <em>attention pitch</em> yang ringkas melalui pertanyaan langsung (giliran 1), lalu menopangnya dengan bukti proporsional berupa rujukan catatan asisten yang disematkan dan alasan fungsional ketiadaan operasi matematika (giliran 7) hingga target mengakui relevansi masalah dan mengeksekusi perbaikannya.</p>
 </div>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -371,51 +445,53 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Saya menyesuaikan pendekatan dengan karakter P2 yang praktis, cepat mengambil keputusan, dan tidak menyukai penjelasan bertele-tele. Alih-alih mengirim paragraf panjang, saya membuka isu dengan pertanyaan singkat satu baris dan langsung menunjuk bukti yang sudah tersedia di ruang obrolan.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Kondisi awal P2 adalah <em>unaware/resistant</em> terhadap risiko penggunaan <code>INT</code> pada <code>ID</code> (sempat bersikeras memakai <code>INT</code> sebelumnya). Melalui <em>pitch</em> bertahap pada giliran 1–7, <em>state</em> P2 bergeser dari sekadar merespons pertanyaan (giliran 4) menjadi mengakui relevansi isu (giliran 6) dan berkomitmen menerapkan <code>VARCHAR</code> (giliran 8).</td>
 </tr>
 <tr class="odd">
 <td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Saya menggunakan register santai setara rekan tim (<em>peer-to-peer</em>), menyisipkan humor ringan saat menanyakan kesiapan membaca (giliran 3), serta memakai istilah teknis yang presisi (<code>VARCHAR</code>, <code>ID</code>, operasi matematika) tanpa nada menggurui.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Ketika P2 merespons dengan media tanpa teks pada giliran 2 dan meminta konfirmasi konteks pada giliran 4, saya tidak mengulang argumen lama secara defensif. Saya beradaptasi dengan merujuk pesan yang disematkan dan menambahkan alasan logis baru pada giliran 7 agar P2 memiliki dasar kuat untuk berubah pikiran.</td>
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Tercapai kesepakatan eksplisit untuk mengganti tipe data <code>ID</code> menjadi <code>VARCHAR</code>, diikuti tindakan nyata oleh P2 yang menyeragamkan ukuran <code>VARCHAR</code> di seluruh skema relasional dan berkas SQL sebelum dibagikan ke grup.</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Perubahan keputusan teknis terjadi tanpa gesekan atau konflik ego; P2 justru proaktif merapikan skema relasional dan mengonfirmasinya kembali kepada saya sebelum dikirim ke grup tim.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
-<ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
-</ul>
+<p>Menggunakan AI (Gemini).</p>
+<p><strong>Yang dikerjakan AI:</strong> (1) membantu menyamarkan identitas yang tersisa dan memparafrasekan transkrip percakapan; (2) membantu menyusun struktur penulisan, tabel analisis, dan draf refleksi berdasarkan konteks nyata serta catatan yang saya berikan.</p>
+<p><strong>Yang bukan dari AI:</strong> seluruh kejadian nyata, konteks tujuan, keputusan komunikasi, respons lawan bicara, dan hasil interaksi berasal dari pengalaman langsung saya.</p>
+<p><strong>Privasi dan perlindungan data:</strong> nama dan pengenal pribadi telah disamarkan menjadi kode anonim (P1, P2, dst.) serta percakapan disajikan dalam bentuk parafrase untuk melindungi privasi pihak yang terlibat.</p>
+<p><strong>Yang saya pelajari sebagai manusia:</strong> Saya mempelajari cara memilih target berdasarkan person, character, dan situation—dalam hal ini memusatkan komunikasi kepada P2 sebagai pemegang kendali langsung skema relasional dan DDL—bahwa Attention tercapai ketika target mengakui secara eksplisit bahwa issue tipe data <code>ID</code> relevan baginya, dan bahwa response bertahap (dari sekadar bertanya balik hingga mengakui masuk akal) dapat dibaca sebagai indikator pergeseran state menuju tindakan nyata.</p>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<p><strong>Feedback yang diterima:</strong> P2 memberikan umpan balik verbal secara langsung dengan mengakui bahwa penggunaan <code>VARCHAR</code> memang lebih masuk akal (giliran 6), menyetujui penerapannya saat mulai bekerja (giliran 8), dan membuktikannya melalui pembaruan ukuran <code>VARCHAR</code> yang seragam pada skema relasional tim.</p>
+<p><strong>Adaptation/replay:</strong> Penyesuaian strategi dari sekadar menyatakan penolakan singkat pada hari sebelumnya menjadi penyampaian pertanyaan pembuka yang ringkas diikuti bukti konkret (rujukan saran asisten + argumen ketiadaan operasi matematika) terbukti efektif menggeser pendirian P2 tanpa memicu resistensi.</p>
+<p><strong>Next practice:</strong> Pada interaksi teknis berikutnya, saya akan langsung menyertakan bukti ringkas atau rujukan kesepakatan sejak pesan pembuka pertama agar target dapat menangkap relevansi isu dalam satu kali baca tanpa perlu klarifikasi ulang.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -426,38 +502,35 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Memetakan 4 rekan tim dan memilih P2 secara tepat sebagai pemegang kendali DDL serta menyesuaikan gaya bahasa ringkas sesuai karakternya.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Berhasil menggeser <em>state</em> P2 dari bertahan pada <code>INT</code> menjadi mengakui relevansi <code>VARCHAR</code> secara eksplisit (giliran 6 dan 8).</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Menggunakan bahasa rekan sebaya yang lugas, humor ringan pencair suasana (giliran 3), dan istilah teknis presisi tanpa nada konfrontatif.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Membaca sinyal keraguan P2 pada giliran 2 dan 4, lalu beradaptasi dengan merujuk pesan tersemat asisten dan alasan non-aritmetis pada giliran 7.</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Menghasilkan persetujuan eksplisit penggunaan <code>VARCHAR</code> yang langsung ditindaklanjuti P2 pada skema relasional sambil menjaga kerja sama tim tetap solid.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total:</strong> 16 / 20</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
-<p><strong>Skor:</strong> — / 20<br>
-<strong>Evidence yang mendukung:</strong> —<br>
-<strong>Prioritas perbaikan:</strong> —<br>
-<strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
+<p><strong>Skor:</strong> — / 20 <strong>Evidence yang mendukung:</strong> — <strong>Prioritas perbaikan:</strong> — <strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
 </section>
 
 
