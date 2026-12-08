@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -22,4 +22,147 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Stakeholder person map & multi-state TAIDA
+
+| Stakeholder | Character & Peran | Objective | Constraint | Authority | State TAIDA Awal |
+|---|---|---|---|---|---|
+| **P1 (Saya)** | Anggota teknis yang pragmatis, fokus pada keterbacaan struktur bagian sendiri dan efisiensi alur kerja. | Menyelesaikan bagian Bab 4 dan 5.1 secara rapi serta memperjelas jadwal asistensi dan pembagian tanggung jawab. | Terikat jadwal kuliah penuh pada hari Kamis dan hanya memegang sebagian kelompok relasi pada Bab 4. | Otoritas penuh atas bagian sendiri; posisi setara sebagai rekan tim. | **Interest → Action** (sudah menyelesaikan bagian Bab 4 dan 5.1, aktif menguji jadwal dan aturan urutan). |
+| **P2** | Koordinator de facto yang proaktif, terstruktur, berorientasi tenggat ketat, dan lugas. | Mengunci jadwal asistensi lebih awal, menjaga urutan Bab 4–5–6 tetap urut abjad, dan memastikan seluruh anggota mempresentasikan bagiannya. | Bergantung pada penyelesaian Bab 4 dari anggota lain sebelum dapat menuntaskan Bab 5 dan merangkum hasil asistensi. | Otoritas koordinasi informal (mengatur deskripsi grup, tenggat internal, dan distribusi tugas awal). | **Action** (mendorong eksekusi cepat dan kepatuhan format sebelum tenggat asisten). |
+| **P3** | Anggota kooperatif namun cenderung menghindari risiko (*risk-averse*) saat presentasi lisan dan sangat bergantung pada urutan kerja. | Menyelesaikan bagian Bab 4 dan Bab 6.1 tanpa hambatan teknis dan menghindari kesalahan saat ditanya asisten. | Terkendala cuaca (terjebak hujan menjelang sesi asistensi daring) dan menunggu bagian P2 selesai untuk melanjutkan Bab 6. | Otoritas atas kelompok relasi sendiri di Bab 4 serta sub-bagian Bab 6. | **Attention → Interest** (hadir memantau, namun ragu berbicara saat asistensi dan meminta diwakili). |
+| **P4** | Anggota yang responsif ketika arah tugas jelas, tetapi mudah kewalahan jika diminta menyelesaikan bagian mendadak di luar jam kerja. | Menyelesaikan bagian relasi Bab 4 serta sub-bagian analisis/kasus sesuai cakupan yang disepakati. | Jadwal aktivitas di luar kampus dan keterbatasan waktu pengerjaan mendadak. | Otoritas atas kelompok relasi sendiri dan sub-bagian kasus yang ditugaskan. | **Interest → Action** (menyetujui jadwal asistensi dan mengerjakan bagiannya sesuai alur). |
+| **P5** | Anggota yang cenderung lambat merespons dan baru bergerak ketika ditandai secara langsung menjelang tenggat. | Menyelesaikan bagian relasi Bab 4 dan sub-bagian kasus tanpa tertinggal dari anggota lain. | Manajemen waktu dan keterlambatan memulai pengerjaan bagian Bab 4. | Otoritas atas kelompok relasi sendiri dan sub-bagian kasus yang ditugaskan. | **Attention** (baru merespons dan mulai mengerjakan setelah ditagih berulang oleh tim). |
+
+## Position–interest analysis, common ground, dan options
+
+**Position vs. Underlying Interest:**
+
+* **P1 (Saya):** *Position* awal menolak pemaksaan urutan relasi pada Bab 4 karena merasa tidak ada aturan tertulis dan bagiannya menjadi terpisah-pisah. *Underlying interest:* menjaga koherensi logis bagian yang dikerjakan serta memastikan pembagian tugas terlihat jelas dan tidak tumpang tindih.
+* **P2:** *Position* menuntut urutan relasi sesuai abjad dan menuntut setiap anggota berbicara langsung saat sesi asistensi berlangsung. *Underlying interest:* memastikan dokumen sesuai dengan format ketentuan penilaian asisten dan mengurangi beban menjelaskan seluruh materi sendirian di hadapan penguji.
+* **P3:** *Position* meminta P2 menjadi juru bicara tunggal selama asistensi karena merasa tidak menguasai bagian lain dan terkendala hujan. *Underlying interest:* menghindari rasa canggung atau salah menjawab pertanyaan teknis dari asisten di luar cakupan tugasnya.
+* **P4 & P5:** *Position* bersikap pasif atau meminta waktu tambahan menjelang tenggat. *Underlying interest:* menjaga agar beban kerja tetap seimbang dengan jadwal akademik pribadi.
+
+**Common Ground & Power Imbalance:**
+
+* **Common ground:** Seluruh anggota memiliki kepentingan bersama agar dokumen Milestone 3 terkumpul tepat waktu sebelum tenggat hari Kamis, sesi asistensi berjalan lancar tanpa pengurangan nilai, dan setiap anggota siap menghadapi penilaian individu.
+* **Pengelolaan power imbalance:** P2 memegang kendali informasi dan koordinasi (mengatur deskripsi grup dan tenggat internal), yang berpotensi memicu kepatuhan semu (*false consensus*). Saya menguji konsensus tersebut secara terbuka dengan menanyakan kesiapan beban kerja sebelum mengunci jadwal asistensi (H+13), menyuarakan keberatan secara langsung saat aturan urutan dirasa tidak relevan (H+14), serta menolak pengalihan tanggung jawab presentasi satu arah agar akuntabilitas tetap merata (H+15).
+
+**Options & Trade-offs:**
+
+1. **Opsi 1 — Jadwal asistensi Rabu malam dengan tenggat draf Selasa:** Memungkinkan revisi sebelum kuliah penuh pada hari Kamis, tetapi menuntut percepatan pengerjaan Bab 4 oleh semua anggota.
+2. **Opsi 2 — Mengikuti urutan abjad pada Bab 4:** Menghilangkan koherensi per individu yang saya harapkan, tetapi menjamin kepatuhan terhadap format ketentuan dokumen dan mencegah perdebatan berlarut-larut.
+3. **Opsi 3 — Pembagian bicara per kepemilikan bagian saat asistensi:** Menghilangkan kenyamanan P3 untuk diwakili satu juru bicara, tetapi mencegah kelebihan beban pada P2 dan memastikan setiap anggota bertanggung jawab atas relasinya masing-masing (dengan pengecualian berbasis kondisi nyata bagi P3 yang terjebak hujan).
+
+## Konteks performance
+
+**Tanggal dan setting:** Rangkaian koordinasi dan negosiasi tim selama empat hari (H+13 hingga H+15) melalui grup percakapan daring tim tugas besar mata kuliah rekayasa basis data (5 anggota: P1–P5).
+
+**Persons dan relationship:** Percakapan melibatkan lima mahasiswa dalam satu kelompok tugas besar: **P1 (Saya)**, **P2** (koordinator informal), **P3**, **P4**, dan **P5**. Hubungan antaranggota bersifat informal dan akrab sebagai rekan satu angkatan, dengan dinamika yang terkadang tegang ketika tenggat pengumpulan dan sesi asistensi semakin dekat. Seluruh nama, lokasi, tautan, dan identitas spesifik telah disamarkan menjadi kode anonim, serta percakapan disajikan dalam bentuk parafrase untuk melindungi privasi.
+
+**Objective dan initial state:** Tujuan komunikasi saya adalah menyelaraskan jadwal asistensi dan pembagian tanggung jawab antaranggota dengan mempertimbangkan kendala jadwal masing-masing, sekaligus menjaga agar tidak terjadi ketimpangan beban kerja. Kondisi awal sebelum negosiasi adalah pengumuman jadwal asistensi sepihak oleh P2 pada Rabu malam yang berpotensi terbentur kesiapan anggota dan perbedaan pemahaman mengenai urutan penulisan Bab 4 serta peran bicara saat asistensi.
+
+## Evidence
+
+::: {.evidence-block}
+*(Parafrase percakapan grup tim, identitas dihapus. Giliran milik penulis ditandai sebagai "Saya".)*
+
+**Bagian A — Penyelarasan jadwal asistensi dan kendala beban kerja (H+13)**
+
+* **139. P1 (Saya), pagi:** Menanyakan kepastian jadwal asistensi dan mengingatkan P2 bahwa pada hari Kamis jadwal kuliah tim penuh.
+* **140. P2:** Menanyakan kembali apakah jadwal asistensi hari Rabu terlalu cepat, dengan catatan bahwa jika dipilih hari Rabu maka dokumen harus sudah selesai pada hari Selasa.
+* **141. P1 (Saya):** Menyatakan belum bisa memastikan karena belum mengecek detail tugas, lalu bertanya balik apakah P2 sudah membaca spesifikasi tugas dan seberapa berat bobot pengerjaannya.
+* **142. P2:** Menjawab sudah membaca spesifikasi tersebut dan melampirkan tangkapan layar/berkas acuan.
+* **143. P2:** Meminta tanggapan seluruh anggota dengan menandai semua orang berulang kali untuk mengonfirmasi jadwal Rabu pukul 7 malam.
+* **144. P1 (Saya):** Ikut menandai seluruh anggota tiga kali agar mereka segera merespons dan tidak terjadi keputusan sepihak.
+* **145–147. P2:** Memposting pembagian tugas rinci untuk Bab 1–6 (setiap anggota memegang kelompok relasi masing-masing di Bab 4 secara paralel), menjelaskan bahwa pembagian tersebut sudah ia sesuaikan agar adil, serta membuka ruang masukan bila ada yang kurang sesuai.
+* **149–157. P1 (Saya) & tim:** Saya menandai P3, P4, dan P5 secara spesifik agar memberikan konfirmasi. P4 menyatakan setuju ("ok"), saya mengonfirmasi jadwal Rabu malam aman, diikuti konfirmasi "aman" dari P5.
+
+**Bagian B — Negosiasi urutan penulisan Bab 4 dan kompromi format (H+14)**
+
+* **158. P2, pagi:** Mengingatkan tim agar segera mengerjakan bagian masing-masing sebelum penyerahan pukul 7 malam, menekankan bahwa pengerjaan harus berurutan dari Bab 4, 5, ke 6.
+* **159. P1 (Saya):** Melaporkan bahwa bagian saya (Bab 4 dan sub-bagian 5.1) sudah selesai dikerjakan.
+* **165. P2:** Meminta agar urutan relasi pada Bab 4 tidak diubah karena dinilai sudah mengikuti ketentuan dokumen tugas.
+* **166. P1 (Saya):** Menyampaikan keberatan karena menurut pemahaman saya tidak ada ketentuan tertulis mengenai urutan tersebut, pengurutan itu membuat bagian saya terpisah-pisah, dan saya menilai penempatan bagian P5 terlihat kurang rapi.
+* **167. P2:** Menjelaskan bahwa urutan harus disusun berdasarkan abjad sesuai ketentuan dokumen.
+* **168. P1 (Saya):** Memutuskan untuk menerima keputusan tersebut ("yauda gitulah pokoknya") agar tidak menghambat progres penyusunan dokumen.
+* **170–175. P2, P3, & P5:** P2 menagih P5 yang baru memulai pengerjaan Bab 4. P5 meminta maaf atas keterlambatannya dan segera mengerjakan bagiannya, sementara P3 mengingatkan P2 untuk juga menyelesaikan bagian yang menjadi prasyarat kelanjutan Bab 6 milik P3.
+
+**Bagian C — Pembagian peran bicara saat asistensi dan akuntabilitas anggota (H+15)**
+
+* **181. P3, sore:** Melaporkan sedang terjebak hujan dan meminta izin tidak ikut asistensi bila pukul 7 malam hujan belum reda.
+* **185–188. P2 & P1 (Saya), malam:** P2 mengabarkan sesi asistensi sudah dimulai dan asisten menunggu. Saya meminta tautan rapat, masuk ke ruang pertemuan, dan mengonfirmasi kesiapan memulai.
+* **189. P2:** Meminta saya menjelaskan bagian yang menjadi tanggung jawab saya.
+* **190. P1 (Saya):** Mengusulkan agar setiap pemilik bagian menjawab sendiri pertanyaan yang terkait dengan pekerjaannya.
+* **191. P3:** Bertanya apakah bagiannya bisa diwakili dan meminta P2 menjadi juru bicara tunggal.
+* **192. P2:** Menolak mewakili dan meminta P3 tetap berbicara sendiri untuk bagiannya.
+* **193. P3:** Menyatakan bersedia jika hanya menanggapi pertanyaan langsung dari asisten.
+* **194. P1 (Saya):** Sempat menyarankan P2 menjelaskan bagian tersebut karena saya sendiri tidak menguasai rincian bagian P3.
+* **195–198. P3 & P1 (Saya):** P3 meluruskan bahwa bagian yang dimaksud merupakan tanggung jawab P2 dan menempelkan kembali daftar pembagian tugas Bab 4 sebagai bukti rujukan.
+* **199–200. P2:** Mendorong seluruh anggota agar tetap menjawab pertanyaan sesuai relasi bagian masing-masing meskipun mengalami kesulitan.
+* **201–205. P1 (Saya), P2, & P3:** Saya mengingatkan tim bahwa P3 sedang terkendala hujan sambil mencairkan suasana dengan bercanda kepada P2. P3 tetap mengingatkan anggota yang belum menuntaskan Bab 4 agar segera menyelesaikannya, dan saya mengonfirmasi kembali bahwa bagian Bab 4 saya sudah rampung.
+
+**(a) Fakta yang teramati:**
+
+* Pada giliran 139–144, saya mempertanyakan dampak jadwal asistensi Rabu terhadap beban pengerjaan sebelum menyetujui jadwal tersebut, lalu ikut menandai P3, P4, dan P5 (giliran 149) hingga diperoleh konfirmasi eksplisit dari P4 dan P5 (giliran 150, 154, 157).
+* Pada giliran 166–168, saya menyampaikan keberatan terhadap aturan urutan abjad pada Bab 4, mendengarkan alasan rujukan ketentuan dari P2, lalu memilih mengalah secara sadar agar alur dokumen tidak tertahan.
+* Pada giliran 189–201, terjadi tarik-ulur peran bicara saat asistensi: saya mengusulkan prinsip tanggung jawab per pemilik bagian (giliran 190), sempat keliru mengira bagian yang dibahas adalah milik P3 sebelum diluruskan lewat daftar pembagian tugas (giliran 194–197), dan kemudian mengingatkan tim atas kendala hujan yang dialami P3 (giliran 201).
+
+**(b) Interpretasi dinamika percakapan:**
+
+* Dorongan cepat dari P2 untuk mengunci jadwal dan format berisiko menghasilkan *false consensus* jika anggota lain hanya diam atau mengiyakan tanpa mengecek kapasitas waktu mereka. Intervensi saya dengan bertanya bobot tugas dan menandai anggota yang pasif membuka ruang verifikasi nyata.
+* Keberatan saya pada giliran 166 muncul dari sudut pandang efisiensi pengerjaan individu, sedangkan P2 melihat dari sudut pandang kepatuhan format dokumen keseluruhan. Dengan menyudahi perdebatan di giliran 168, saya memprioritaskan penyelesaian tepat waktu dibandingkan mempertahankan preferensi tata letak pribadi.
+* Pada sesi asistensi, penolakan P3 untuk berbicara lahir dari kecemasan dan hambatan situasional (hujan). Mengingatkan tim tentang kondisi P3 (giliran 201) membantu menjaga empati kelompok tanpa membatalkan prinsip bahwa setiap anggota tetap bertanggung jawab atas bagiannya sendiri.
+
+**Kontribusi saya:** Saya secara aktif mencegah terjadinya *false consensus* dengan memverifikasi kesiapan beban kerja sebelum jadwal dikunci dan mengajak anggota pasif bersuara (giliran 139–149); menyampaikan perbedaan pendapat secara terbuka dan langsung menerima kompromi saat alasan kepatuhan format dijelaskan (giliran 166–168); serta menjaga keseimbangan antara akuntabilitas individu dan empati terhadap hambatan situasional rekan tim saat sesi asistensi berlangsung (giliran 190, 201).
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya menyesuaikan pendekatan dengan karakter tiap anggota: kepada P2 yang tegas dan berorientasi aturan, saya menggunakan argumen berbasis beban kerja dan menerima keputusannya setelah dasar ketentuannya jelas (giliran 141, 168); kepada P3, P4, dan P5 yang lebih pasif, saya menggunakan penyebutan langsung (*mention*) dan pengingat empatik terhadap kendala hujan (giliran 149, 201). |
+| Objective & state | Percakapan menggeser kondisi awal dari pengumuman jadwal sepihak oleh P2 menjadi kesepakatan bersama yang terverifikasi. Hambatan ketergantungan antarbab (Bab 4 ke Bab 5–6) dan kebingungan peran bicara saat asistensi berhasil diurai sehingga tim tetap dapat menjalani asistensi tepat waktu. |
+| Repertoire & language | Saya menggunakan register santai khas percakapan teman sebaya untuk menjaga kedekatan, namun tetap lugas dan langsung pada inti persoalan ketika mengajukan pertanyaan klarifikasi (giliran 139, 141) maupun saat menyampaikan ketidaksetujuan terhadap urutan penulisan (giliran 166). |
+| Response & adaptation | Ketika P2 menunjukkan bukti bahwa urutan abjad mengacu pada ketentuan dokumen (giliran 167), saya langsung beradaptasi dengan menarik keberatan agar pengerjaan tidak terhambat (giliran 168). Demikian pula saat P3 meluruskan pembagian tugas pada giliran 195–197, saya mengalihkan fokus untuk membela konteks kendala hujan P3 agar tekanan grup tidak menumpuk pada satu orang (giliran 201). |
+| Agreement/action | Tercapai tiga kesepakatan operasional: (1) jadwal asistensi dikunci pada Rabu malam pukul 7 dengan target penyelesaian draf sebelumnya; (2) urutan relasi Bab 4 mengikuti urutan abjad sesuai ketentuan dokumen; dan (3) setiap anggota bertanggung jawab menjelaskan relasi bagiannya masing-masing saat asistensi. |
+| Relationship outcome | Meskipun terdapat perdebatan singkat mengenai tata letak Bab 4 dan pembagian peran bicara, komunikasi yang terbuka serta dukungan empatik terhadap kendala cuaca rekan tim menjaga kerja sama tetap berjalan tanpa konflik personal yang berkepanjangan. |
+
+## Penggunaan AI
+
+Menggunakan AI (Gemini).
+
+**Yang dikerjakan AI:** (1) membantu menyamarkan identitas yang tersisa dan memparafrasekan transkrip percakapan; (2) membantu menyusun struktur penulisan, tabel analisis, dan draf refleksi berdasarkan konteks nyata serta catatan yang saya berikan.
+
+**Yang bukan dari AI:** seluruh kejadian nyata, konteks tujuan, keputusan komunikasi, respons lawan bicara, dan hasil interaksi berasal dari pengalaman langsung saya.
+
+**Privasi dan perlindungan data:** nama dan pengenal pribadi telah disamarkan menjadi kode anonim (P1, P2, dst.) serta percakapan disajikan dalam bentuk parafrase untuk melindungi privasi pihak yang terlibat.
+
+**Yang saya pelajari sebagai manusia:** Saya mempelajari bahwa negosiasi multi-person menuntut pemetaan setiap stakeholder sebagai person dengan constraint dan state yang berbeda—seperti membedakan antara posisi P3 yang enggan berbicara dengan kepentingan dasarnya untuk menghindari kesalahan teknis di tengah kendala hujan—serta mewaspadai false consensus dan power imbalance dengan tetap memberi ruang bagi suara anggota yang pasif maupun keberatan minoritas.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** P2 merespons pertanyaan saya mengenai bobot tugas dengan membagikan acuan spesifik dan membuka ruang masukan bagi seluruh anggota (giliran 142, 146). P4 dan P5 memberikan konfirmasi persetujuan setelah saya bantu menandai mereka (giliran 150, 157), sementara P3 mengklarifikasi pembagian tugas secara objektif melalui daftar rujukan tanpa defensif (giliran 195–197).
+
+**Adaptation/replay:** Selama interaksi, saya menyesuaikan dua langkah: pertama, mengubah sikap dari bertahan pada preferensi urutan per individu menjadi menerima urutan abjad demi kelancaran integrasi dokumen (giliran 168); kedua, melengkapi dorongan akuntabilitas per individu dengan pengingat mengenai kendala cuaca P3 agar dinamika kelompok tetap suportif (giliran 201).
+
+**Next practice:** Pada negosiasi kelompok berikutnya, saya perlu memverifikasi kembali daftar pembagian tugas tertulis sebelum menunjuk rekan yang bertanggung jawab atas suatu sub-bagian agar tidak terjadi salah rujuk seperti pada giliran 194, serta menjaga konsistensi nada agar tidak ikut terbawa ketegangan atau candaan kasar saat tenggat mendesak.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Memetakan perbedaan karakter, kendala waktu kuliah, serta hambatan hujan pada P1–P5 dan menyesuaikan pendekatan antara P2 yang dominan dengan anggota lain yang lebih pasif. |
+| Objective & State | 3 | Menguji kesiapan jadwal Rabu malam dan bobot tugas (giliran 139–141) sehingga menggeser situasi dari pengumuman sepihak menuju konfirmasi bersama. |
+| Repertoire, Language & AI | 3 | Menyampaikan keberatan dan klarifikasi secara langsung dan ringkas (giliran 166, 190), serta menggunakan AI secara transparan untuk parafrase dan struktur laporan tanpa mengubah fakta percakapan. |
+| Response & Adaptation | 3 | Beradaptasi cepat dengan menerima aturan urutan abjad setelah dijelaskan dasar ketentuannya (giliran 168) dan menyesuaikan dukungan saat P3 terkendala hujan (giliran 201). |
+| Agreement, Action & Relationship | 3 | Menghasilkan kesepakatan jadwal asistensi dan pembagian tanggung jawab presentasi per bagian sambil menjaga hubungan tim tetap kooperatif hingga asistensi berjalan. |
+
+**Total:** 15 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
