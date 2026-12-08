@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -22,4 +22,131 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Barrier dan authority map
+
+Sebelum dan selama koordinasi penyelesaian milestone tugas besar, saya memetakan hambatan nyata yang memisahkan keinginan tim (*desire*: menyerahkan dokumen laporan yang rapi dan lengkap sebelum asistensi) dengan tindakan eksekusi (*action*), beserta batas kewenangan masing-masing pihak:
+
+| Pihak / Peran | Hambatan Utama (Barrier) | Batas Kewenangan (Authority) | Implikasi pada Negosiasi |
+|---|---|---|---|
+| **P1 (Saya — anggota tim)** | **Effort & scope clarity:** Pembagian beban antara revisi milestone 1 dan tambahan sub-bab milestone 2 sempat membuat P4 bingung sehingga menunda pengerjaan. | Hanya berwenang atas bagian sendiri dan klarifikasi ruang lingkup teknis; tidak berwenang memaksa anggota lain atau mengubah jadwal asisten. | Perlu meluruskan ruang lingkup kerja P4 secara objektif tanpa menggurui, serta membantu menyepakati opsi pengerjaan bertahap agar tenggat tercapai. |
+| **P2 (Koordinator kelompok)** | **Time & dependency risk:** Harus menyetorkan dokumen ke asisten sebelum pukul 21.00 sebagai prasyarat asistensi keesokan harinya, namun bagian skema relasional belum terisi. | Berwenang mengatur pembagian tugas internal, tenggat pengumpulan tim, serta menjadi penghubung komunikasi dengan asisten. | Cenderung menekan tenggat ketat karena khawatir tim tidak siap saat asistensi, sehingga perlu opsi antara dokumen selesai penuh vs. draf minimum. |
+| **P4 (Anggota tim)** | **Location, time & capability:** Sedang berada di luar kampus saat sore/malam sehingga tidak memungkinkan menyelesaikan skema relasional secara utuh sebelum pukul 21.00, serta sempat bingung dengan istilah bagian yang diminta. | Berwenang atas ketersediaan waktu pribadinya di luar jam kuliah dan kapasitas pengerjaan saat sedang di luar. | Menolak target selesai penuh malam itu ("tidak bisa selesai sekarang"), sehingga membutuhkan kompromi bertahap yang realistis. |
+| **P3 & P5 (Anggota tim)** | **Time & schedule alignment:** P3 memiliki keterbatasan waktu di luar kampus dan memahami ekspektasi asisten terkait prasyarat pengiriman dokumen; P5 mengerjakan revisinya pada malam hari. | Berwenang atas jadwal masing-masing; memberikan masukan prosedural mengenai standar asistensi. | Membantu memperjelas aturan main asisten (dokumen dikirim sehari sebelumnya) sehingga tim menyepakati standar minimum draf awal. |
+| **Asisten (Pembimbing/Penguji)** | **Process requirement:** Mewajibkan dokumen dikirim sehari sebelum sesi asistensi sebagai bahan tinjauan awal. | Pemegang otoritas penuh atas jadwal asistensi, kelayakan dokumen, dan evaluasi tugas besar. | Batas eksternal yang tidak bisa ditawar tim, tetapi membuka ruang agar bagian pelengkap (seperti tangkapan layar SQL) disusulkan setelah asistensi. |
+
+## Konteks performance
+
+**Tanggal dan setting:** Minggu perkuliahan ke-10 (fase pengerjaan milestone 2 tugas besar mata kuliah basis data), berlangsung melalui percakapan grup daring tim beranggotakan lima mahasiswa (P1–P5) selama rentang H0 hingga H+4.
+
+**Persons dan relationship:** Percakapan melibatkan lima anggota tim tugas besar dengan kode anonim: **P1 (Saya)** sebagai anggota tim yang aktif menjembatani kejelasan tugas; **P2** sebagai koordinator kelompok yang mengatur alur pengiriman ke asisten; serta **P3, P4, dan P5** sebagai rekan satu tim. Hubungan awal bersifat akrab dan santai layaknya teman seangkatan, namun sempat muncul ketegangan ringan ketika tenggat pengiriman dokumen ke asisten semakin dekat sementara pembagian tugas belum tuntas. Seluruh nama dan identitas asli telah disamarkan menjadi kode anonim serta percakapan disajikan dalam bentuk parafrase untuk menjaga privasi.
+
+**Objective dan initial state:** Tujuan saya dalam momen ini adalah memastikan setiap anggota memahami batas ruang lingkup kerjanya secara jelas, menjembatani hambatan anggota yang tidak bisa menyelesaikan tugas secara penuh sebelum tenggat pukul 21.00, serta mendorong tercapainya kesepakatan kerja (*micro-agreement*) yang realistis dan eksplisit tanpa memaksa di luar kapasitas anggota. Kondisi awal sebelum percakapan menunjukkan adanya *desire–action gap*: tim ingin mengumpulkan dokumen milestone 2 tepat waktu, tetapi P3 masih menjawab singkat ("aman") tanpa rincian progres dan P4 tertahan karena salah paham mengenai ruang lingkup revisi serta berada di luar kampus menjelang tenggat.
+
+## Evidence
+
+::: {.evidence-block}
+*(Catatan: Kutipan di bawah merupakan parafrase percakapan grup daring dengan seluruh identitas dihapus dan diganti kode anonim P1–P5. Giliran milik saya ditandai dengan **P1 (Saya)**.)*
+
+**Bagian 1 — Klarifikasi progres awal (H0, pagi–sore)**
+
+* **1. P1 (Saya), pagi:** Meminta informasi progres revisi kepada tim dan menyapa P4, P3, serta P5 dengan nada akrab.
+* **6. P1 (Saya):** Mengirim lampiran visual dan bertanya secara spesifik kepada P3 dan P5 mengenai perkembangan bagian mereka.
+* **8. P3:** Menjawab singkat bahwa bagiannya "aman".
+* **10. P1 (Saya):** Meminta P3 menjelaskan secara konkret apa arti "aman" dengan nada akrab, disertai lampiran.
+* **11. P3:** Menjelaskan bahwa bagian miliknya sendiri sudah selesai dikerjakan.
+* **14. P4, sore:** Menyatakan bahwa suatu berkas/bagian tidak bisa disunting.
+* **17. P2:** Menandai P1, menyiratkan bahwa P1 perlu menanggapi kendala akses sunting tersebut.
+* **18. P1 (Saya):** Mengonfirmasi bahwa akses sunting sekarang sudah bisa digunakan dan masalah telah beres.
+
+**Bagian 2 — Memetakan hambatan ruang lingkup & menegosiasikan kesepakatan bertahap (H+1, malam)**
+
+* **24. P2, malam:** Menanyakan apakah dokumen sudah selesai karena asisten sudah memintanya.
+* **25. P4:** Bertanya bagian mana lagi yang harus dibantu, karena bagian deskripsi sistem miliknya sudah dibuat sesuai yang ada.
+* **26. P1 (Saya):** Menjelaskan kepada P4 bahwa yang dimaksud adalah bagian setelah deskripsi sistem, dan meluruskan bahwa dari milestone 1 ke milestone 2 beban bagian P4 tidak bertambah, melainkan hanya berupa revisi.
+* **27. P2:** Menyebut bagian tersebut adalah skema relasional.
+* **30. P2:** Memposting daftar *deliverables* milestone 2 (tautan dokumen, ERD, skema relasional, log aktivitas, notulen; sedangkan SQL *dump* masih berstatus "sedang proses") dan menyematkannya di grup.
+* **31. P2:** Bertanya siapa yang mengerjakan skema relasional, dan mengusulkan P4 mengerjakannya agar P4 mendapat bagian kerja di milestone 2.
+* **32. P4:** Merespons terkejut dan menyatakan tidak bisa menyelesaikannya sekarang.
+* **33. P2:** Meminta bagian itu dikerjakan dulu sampai pukul 21.00 malam karena dokumen harus dikumpulkan ke asisten pada pukul 21.00.
+* **34. P4:** Menyampaikan hambatan nyata bahwa dirinya sedang berada di luar.
+* **35. P2:** Menanyakan kelanjutannya dan mengingatkan bahwa jika bukan P4 yang mengerjakan sekarang, P4 tidak mendapatkan bagian di milestone 2.
+* **36. P4:** Mengingatkan bahwa sesi asistensi masih besok, lalu mengusulkan opsi pengerjaan bertahap seperti sebelumnya dengan berbagi layar saat sesi berlangsung.
+* **37. P2:** Menyetujui mekanisme tersebut, tetapi masih ragu apakah dokumen harus selesai penuh malam itu atau tidak.
+* **38. P3:** Memberikan informasi prosedural bahwa setahunya asisten ingin melihat dokumen sebelum asistensi sehingga dokumen final dikirim sehari sebelumnya.
+* **39. P4:** Menyetujui kompromi untuk mengerjakan draf awal seadanya terlebih dahulu malam itu.
+* **40. P2:** Menyetujui kompromi tersebut, meminta P4 mengerjakan cepat asal bagian tidak kosong, dan mengingatkan untuk menghapus penanda *to-do*.
+* **41. P4, malam:** Bertanya apakah berkas SQL *dump* sudah tersedia.
+* **42. P1 (Saya):** Menjawab jujur bahwa SQL *dump* belum selesai.
+* **43. P2:** Menetapkan bahwa bagian tangkapan layar (*screenshot*) dikerjakan setelah sesi asistensi selesai.
+* **44. P2:** Menginformasikan bahwa dokumen draf awal siap diserahkan ke asisten malam itu.
+
+**Bagian 3 — Tindak lanjut pasca-asistensi & penyelesaian aksi (H+3 – H+4)**
+
+* **90. P2, malam (H+3):** Membagikan daftar revisi hasil asistensi yang terstruktur (pembaruan ERD, penyesuaian skema relasional & SQL, perbaikan format dokumen milestone 2, serta kesepakatan bahwa data *dummy* dan tangkapan layar dikerjakan setelah skema final).
+* **92. P2:** Menetapkan pemilik tindakan bahwa bagian tangkapan layar SQL akan dimasukkan oleh dirinya bersama P1.
+* **94. P1 (Saya):** Mengklarifikasi kepada P4 terkait pendeskripsian atribut bahwa definisi per atribut sudah tercantum di skema relasional sehingga alurnya masuk akal dan tidak terjadi kerja ganda.
+* **117–119. P1 (Saya) (H+4, malam):** Meminta tim menunggu sebentar saat menyelesaikan bagian pengecekan akhir, lalu mengonfirmasi setelah bagian tersebut selesai.
+* **123–126. P2 & P1 (Saya):** P2 melakukan pemeriksaan akhir kesiapan dokumen bersama P4 dan P1 sebelum pengumpulan; saya mengonfirmasi kesiapan untuk mengumpulkan dan menindaklanjuti pengisian *peer review*.
+
+**Pemisahan Fakta Teramati dan Interpretasi:**
+
+* **(a) Fakta yang teramati:** Pada H0, P3 awalnya hanya menjawab "aman" (giliran 8) sebelum akhirnya menjelaskan status penyelesaian bagiannya setelah diminta klarifikasi oleh saya (giliran 10–11). Pada H+1 malam menjelang tenggat pukul 21.00, P4 menyatakan tidak bisa menyelesaikan skema relasional secara penuh karena sedang berada di luar (giliran 32, 34). Setelah saya meluruskan ruang lingkup tugas P4 (giliran 26) dan P3 menjelaskan aturan asisten (giliran 38), P4 dan P2 menyepakati opsi pengerjaan draf awal sebelum pukul 21.00 serta menunda tangkapan layar SQL hingga setelah asistensi (giliran 39–43). Pada H+3 hingga H+4, kesepakatan tersebut ditindaklanjuti dengan pembagian *owner* yang jelas (P1 dan P2 menangani SQL dan tangkapan layar, P4 merapikan dokumen) hingga seluruh dokumen final terkumpul.
+* **(b) Interpretasi saya atas dinamika percakapan:** Ketegangan pada giliran 31–35 bukan disebabkan oleh penolakan P4 untuk berkontribusi, melainkan kombinasi dari kebingungan ruang lingkup dan hambatan lokasi/waktu (*time & location barrier*). Jawaban "tidak bisa" dari P4 merupakan sinyal batas kapasitas nyata yang perlu dihormati. Ketika tekanan tenggat penuh diubah menjadi *trade-off* yang lebih realistis (draf awal terisi sebelum pukul 21.00 + penyempurnaan setelah asistensi), resistensi mereda dan tim kembali bergerak ke tahap eksekusi (*action*).
+
+**Kontribusi saya:**
+1. **Mengubah respons kabur menjadi status terverifikasi:** Pada giliran 10, saya tidak berhenti pada jawaban singkat "aman" dari P3, melainkan meminta kejelasan konkret agar status progres benar-benar dapat diandalkan.
+2. **Menurunkan hambatan kognitif dengan meluruskan ruang lingkup:** Pada giliran 26, saya secara langsung meluruskan asumsi P4 bahwa bebannya tidak bertambah dari milestone 1, sehingga P4 tidak lagi merasa terbebani oleh ekspektasi yang keliru.
+3. **Menjaga transparansi status dan efisiensi kerja:** Pada giliran 42 dan 94, saya menyampaikan status SQL *dump* apa adanya tanpa menutup-nutupi kekurangan, serta membantu mencegah kerja ganda pada pendeskripsian atribut agar tim fokus pada aksi yang bernilai.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya menyesuaikan gaya komunikasi dengan karakter tiap anggota: menyapa dengan akrab untuk menjaga suasana santai (giliran 1, 10), lugas dan informatif saat P4 membutuhkan kepastian ruang lingkup (giliran 26, 94), serta kooperatif mendukung peran P2 sebagai koordinator tenggat tanpa menambah tekanan emosional kepada P4. |
+| Objective & state | Percakapan berhasil menggeser kondisi awal yang penuh ketidakpastian ("aman" tanpa bukti, kebingungan ruang lingkup P4, dan ancaman bagian kosong menjelang pukul 21.00) menjadi pembagian kerja yang disepakati bersama, dikirimkan tepat waktu ke asisten pada H+1, dan dituntaskan menjadi dokumen final pada H+4. |
+| Repertoire & language | Penggunaan bahasa yang santai namun spesifik (meminta arti kata "aman", menjelaskan "dari milestone 1 ke 2 bagian P4 tidak bertambah, hanya revisi", serta menjawab jujur "belum" saat ditanya ketersediaan SQL *dump*) membantu menurunkan defensivitas dan mempercepat pengambilan keputusan bersama. |
+| Response & adaptation | Ketika P4 menyatakan hambatan berada di luar kampus dan tidak sanggup menyelesaikan penuh sebelum pukul 21.00 (giliran 32, 34), tim tidak memaksakan target awal. Respons diadaptasi dengan menerima opsi kompromi P4 (giliran 36, 39) berupa pengisian draf awal agar tidak kosong sambil menunda bagian tangkapan layar ke pasca-asistensi (giliran 43). |
+| Agreement/action | Tercapai serangkaian kesepakatan eksplisit dengan *owner*, tindakan, dan tenggat yang jelas: (1) P4 mengisi draf awal skema relasional sebelum pukul 21.00 pada H+1 (giliran 39–40); (2) P2 menyerahkan dokumen draf awal ke asisten pada pukul 21.00 (giliran 44); (3) P1 dan P2 menangani revisi SQL serta tangkapan layar setelah asistensi pada H+3 (giliran 92); dan (4) P4 merapikan penomoran serta *heading* gambar/tabel sebelum pengumpulan akhir H+4 (giliran 110–113). |
+| Relationship outcome | Menghormati batas kemampuan anggota saat berada di luar kampus menjaga hubungan kerja tim tetap solid dan bebas dari konflik personal. Semua anggota tetap terlibat aktif hingga tahap akhir pengumpulan milestone 2 dan saling mengonfirmasi kesiapan sebelum pengiriman final (giliran 120–126). |
+
+## Penggunaan AI
+
+Menggunakan AI (Gemini).
+
+**Yang dikerjakan AI:** (1) membantu menyamarkan identitas yang tersisa dan memparafrasekan transkrip percakapan; (2) membantu menyusun struktur penulisan, tabel analisis, dan draf refleksi berdasarkan konteks nyata serta catatan yang saya berikan.
+
+**Yang bukan dari AI:** seluruh kejadian nyata, konteks tujuan, keputusan komunikasi, respons lawan bicara, dan hasil interaksi berasal dari pengalaman langsung saya.
+
+**Privasi dan perlindungan data:** nama dan pengenal pribadi telah disamarkan menjadi kode anonim (P1, P2, dst.) serta percakapan disajikan dalam bentuk parafrase untuk melindungi privasi pihak yang terlibat.
+
+**Yang saya pelajari sebagai manusia:** Saya mempelajari bahwa *gap* antara *desire* dan *action* dalam kerja tim dapat dijembatani dengan memetakan *barrier* dan *authority* secara objektif, membedakan sekadar keinginan dari *commitment* dan *agreement* yang eksplisit (*owner*, tindakan, dan tenggat), serta menghormati batas kapasitas anggota ("tidak bisa sekarang") tanpa memaksakan di luar kewenangan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** P4 langsung merespons klarifikasi ruang lingkup saya dengan aktif bernegosiasi dan menyetujui pengerjaan draf awal sebelum tenggat pukul 21.00 (giliran 36, 39), serta menyelesaikan bagian perapian dokumen pada tahap akhir (giliran 104, 113). Selain itu, P2 mempercayai koordinasi teknis bersama saya untuk menyelesaikan bagian SQL dan tangkapan layar (giliran 92) serta meminta konfirmasi akhir dari saya sebelum dokumen resmi dikumpulkan (giliran 123).
+
+**Adaptation/replay:** Selama percakapan berlangsung, saya belajar bahwa mendorong rekan tim dengan tenggat kaku justru memicu kebuntuan ketika mereka memiliki hambatan lokasi dan waktu. Penyesuaian yang saya lakukan adalah fokus menurunkan hambatan informasi terlebih dahulu (meluruskan ruang lingkup kerja) dan mendukung kesepakatan bertahap (*draft* dulu, finalisasi setelah asistensi) sehingga eksekusi tetap berjalan.
+
+**Next practice:** Pada koordinasi tim berikutnya, saya ingin lebih proaktif memetakan pembagian tugas spesifik beserta definisi "selesai" sejak awal sebelum hari pengumpulan, sehingga kompromi darurat menjelang tenggat dapat diminimalkan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Menyesuaikan pendekatan komunikasi dengan karakter tiap anggota: akrab saat mencairkan suasana, lugas saat meluruskan kebingungan ruang lingkup P4, dan suportif menjaga ritme kerja tim. |
+| Objective & State | 3 | Berhasil menggeser kondisi awal yang kabur menjadi kesepakatan bertahap yang realistis hingga dokumen milestone 2 selesai dan terkumpul, meskipun inisiatif pemetaan awal sempat menunggu mendekati tenggat. |
+| Repertoire, Language & AI | 4 | Menggunakan klarifikasi spesifik terhadap respons kabur ("aman"), penyampaian status jujur tanpa defensif, serta memanfaatkan AI secara etis untuk anonimisasi dan struktur refleksi. |
+| Response & Adaptation | 4 | Menghormati batas hambatan lokasi/waktu P4 dan beradaptasi mendukung opsi kompromi draf awal sebelum pukul 21.00 serta penundaan tangkapan layar hingga pasca-asistensi. |
+| Agreement, Action & Relationship | 3 | Mendorong tercapainya kesepakatan dengan *owner*, tindakan, dan tenggat yang jelas hingga tahap eksekusi dan *review* akhir sambil menjaga kepercayaan antaranggotanya. |
+
+**Total:** 18 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
