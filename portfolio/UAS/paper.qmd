@@ -1,9 +1,7 @@
 ---
 title: "Ruang Integrasi Studi Kasus Analisis Data Akademik (C-C01): Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End"
 subtitle: "Paper TAIDA — UAS II2100 Komunikasi Interpersonal dan Publik (KIPP 2026)"
-author:
-  - name: "Muhammad Faisal Ramadhan"
-    affiliation: "Sistem dan Teknologi Informasi — STEI ITB (18225085)"
+author: "Muhammad Faisal Ramadhan (18225085)"
 date: "2026-12-08"
 status: "Siap dinilai"
 lang: id
@@ -12,10 +10,6 @@ format:
     toc: true
     toc-depth: 3
     number-sections: true
-  pdf:
-    documentclass: article
-    geometry: margin=2cm
-    fontsize: 10pt
 ---
 
 ## Abstrak & Identitas Artefak
@@ -55,11 +49,48 @@ Jika modul *Knowledge*, *Skill*, dan *Prompt* berdiri sendiri-sendiri, mahasiswa
 
 ## 3. Design: Arsitektur Ruang Integrasi pada `04-04-01-c-c01.qmd`
 
-Sebagai Wakil Ketua Tim 08, keputusan desain utama saya adalah menerapkan **integrasi non-destruktif**: menyisipkan bagian *Ruang Integrasi Kontribusi Tim 08* langsung di dalam berkas `topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd` sehingga struktur utama studi kasus Tim 07 tetap utuh, sementara pembaca memperoleh jalur praktik yang utuh.
+Sebagai Wakil Ketua Tim 08, keputusan desain utama saya adalah menerapkan **integrasi non-destruktif**: menyisipkan bagian *Ruang Integrasi Kontribusi Tim 08* langsung di dalam berkas `topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd` sehingga struktur utama studi kasus Tim 07 tetap utuh, sementara pembaca memperoleh jalur praktik yang utuh:
 
-```{mermaid}
-flowchart LR
-    A["1. Knowledge (K-C02 / 04.01.02)<br/>Prinsip Validasi & Audit Data"] --> B["2. Skill (S-C02 / 04.02.02)<br/>Pembersihan Pandas & Visualisasi"]
-    B --> C["3. Prompt (P-C02 / 04.03.02)<br/>Template Prompt Terkendali & Cek Logika"]
-    C --> D["4. Integrasi Studi Kasus (C-C01)<br/>Alur End-to-End & Checklist Verifikasi"]
-    style D fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
+> **Alur Integrasi End-to-End:**
+> `1. Knowledge (K-C02 / 04.01.02)` $\rightarrow$ `2. Skill (S-C02 / 04.02.02)` $\rightarrow$ `3. Prompt (P-C02 / 04.03.02)` $\rightarrow$ `4. Studi Kasus Terpadu (C-C01 / 04.04.01)`
+
+### Tiga Pilar Desain Artefak
+
+| Tahap Alur Kerja | Komponen Terhubung | Mekanisme dalam Studi Kasus `C-C01` |
+|---|---|---|
+| **Tahap 1 — Pemahaman & Audit** | `K-C02` (`04.01.02`) | Membekali pembaca dengan titik kritis kesalahan analisis data (perubahan jumlah baris pasca-`groupby`, bias skala grafik, dan *silent data loss*). |
+| **Tahap 2 — Eksekusi Terstruktur** | `S-C02` (`04.02.02`) | Menyediakan langkah pembersihan data kotor (*missing values*, normalisasi tipe kolom) menggunakan Pandas dan visualisasi Matplotlib yang dapat ditelusuri. |
+| **Tahap 3 — Kolaborasi AI Terverifikasi** | `P-C02` (`04.03.02`) | Menyematkan pola *prompting* yang memaksa AI menyertakan asersi verifikasi (misalnya pengecekan `.shape`, `.isna().sum()`, dan ringkasan deskriptif) di setiap blok kode. |
+
+### Jaminan Kualitas & Kolaborasi Lintas Tim
+* **Iterasi & Peer Review:** Dikembangkan melalui 8 *commit* terstruktur pada cabang `lvdis29:tim-08/04-04-01-case-analisis-akademik`, ditinjau melalui mekanisme *peer review* lintas tim oleh **Tim 09**, serta telah diverifikasi dan di-*merge* ke cabang utama `azral1962:main` melalui [**PR #21**](https://github.com/azral1962/kipp-triune-academic-commons/pull/21).
+* **Kepatuhan Etika & Privasi:** Data wawancara pengguna dianonimkan menggunakan kode responden (`R01`–`R05`) dengan pemisahan tegas antara fakta objektif, pendapat responden, dan catatan analisis tim.
+
+---
+
+## 4. Action: Langkah Konkret untuk Pembaca & Pengguna Portal
+
+Artefak ini dirancang untuk langsung dipraktikkan, bukan sekadar dibaca. Pembaca diajak melakukan tiga langkah berikut:
+
+1. **Buka & Telusuri Studi Kasus:** Akses berkas [`topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd`](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd) di repositori *KIPP Triune Academic Commons* untuk melihat pemetaan alur kerja `K-C02` → `S-C02` → `P-C02`.
+2. **Jalankan pada Dataset Tugas/Praktikum Anda:** Terapkan urutan pembersihan data dan *prompt* terverifikasi dari studi kasus `C-C01` saat mengolah dataset CSV di Google Colab atau Jupyter Notebook.
+3. **Terapkan "Aturan 3 Cek Wajib" Sebelum Menyimpulkan Hasil AI:**
+   * Cek dimensi baris dan kolom (`df.shape`) sebelum dan sesudah `dropna()`, `merge()`, atau `groupby()`.
+   * Cek distribusi nilai kosong dan tipe data (`df.info()` / `df.isna().sum()`).
+   * Audit label sumbu, rentang skala, dan satuan pada setiap grafik Matplotlib yang dihasilkan AI sebelum memasukkannya ke laporan akademik.
+
+---
+
+## Deklarasi Penggunaan AI (*AI Disclosure*)
+
+Dalam penyusunan artefak `C-C01` serta penulisan laporan TAIDA ini, perangkat AI generatif digunakan secara terbatas dan terawasi sebagai berikut:
+
+* **Tujuan Penggunaan:** Membantu merapikan struktur dokumentasi Quarto Markdown (`.qmd`), menyusun kerangka penulisan berbasis kerangka TAIDA, serta memeriksa konsistensi sintaks YAML dan alur penyajian.
+* **Kontribusi Manusia & Verifikasi:** Perancangan arsitektur integrasi *Ruang Integrasi Kontribusi Tim 08*, pelaksanaan wawancara pengguna (`R02`), penyusunan kode dan alur studi kasus pada `04-04-01-c-c01.qmd`, pengajuan serta revisi **PR #21** hingga di-*merge* ke repositori utama sepenuhnya dikerjakan dan diverifikasi oleh penulis bersama Tim 08.
+* **Keterbatasan:** AI tidak digunakan untuk mengarang data wawancara, kutipan pustaka, maupun bukti *commit*/*pull request*.
+
+## Referensi
+
+1. Langi, A. Z. R. (2026). *Buku Panduan Pengerjaan Proyek KIPP Triune Academic Commons: AI for Academic Work (UAS II2100 KIPP 2026)*. Institut Teknologi Bandung.
+2. Repositori Utama Proyek: [`azral1962/kipp-triune-academic-commons`](https://github.com/azral1962/kipp-triune-academic-commons) — Berkas `topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd` ([PR #21](https://github.com/azral1962/kipp-triune-academic-commons/pull/21)).
+3. Tim 08 II2100 KIPP. (2026). *Pedoman & Koordinasi Tim 08 Proyek UAS KIPP: Panduan Wawancara Calon Pengguna dan Integrasi Artefak Topik 04 (Coding & Data)*.
