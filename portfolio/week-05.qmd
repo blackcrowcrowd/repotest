@@ -1,8 +1,8 @@
 ---
 title: "Professional Discovery Interview"
 week: 5
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16"
 assessor_score: "—"
 description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
@@ -22,4 +22,108 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 [Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Peta Discovery: Request, Root Problem, Impact, dan Constraint
+
+| Komponen Discovery | Temuan dari Percakapan |
+|---|---|
+| **Surface Request** | Membuatkan form registrasi atau dashboard absensi otomatis yang cepat jadi karena peserta sering terlambat dan melewatkan pengumuman. |
+| **Root Problem** | Relawan menyalin data secara manual di antara 3 spreadsheet terpisah (registrasi, pembagian ruangan, dan presensi) sehingga pembaruan tidak sinkron. |
+| **Problem Impact** | Data ~80 peserta menjadi berantakan saat ada satu kesalahan salin, menyebabkan jadwal ruangan peserta tertukar dan pengumuman terkirim ganda. |
+| **Constraint & Authority** | Anggaran Rp0, waktu tersisa 5 hari menjelang hari-H, dan P2 (koordinator lapangan) tidak memiliki otoritas memaksa panitia memakai aplikasi baru; keputusan akhir ada pada Kepala Divisi (P3). |
+| **Shared Problem Statement** | Terdapat 3 spreadsheet dengan banyak data berulang yang harus disalin manual sehingga memicu jadwal ruangan tertukar dan pengumuman ganda bagi ~80 peserta, sementara solusi dibatasi oleh waktu 5 hari, anggaran nyaris nol, serta kewenangan persetujuan alur kerja baru yang berada di tangan P3. |
+
+## Konteks performance
+
+**Tanggal dan setting:** Minggu ke-5 perkuliahan, dilakukan melalui percakapan teks satu-lawan-satu (*chat*) dalam simulasi terstruktur untuk melatih wawancara penemuan masalah (*discovery interview*) secara profesional.
+
+**Persons dan relationship:** Melibatkan saya (P1, berperan sebagai pihak yang dimintai bantuan teknis) dan P2 (koordinator lapangan sebuah kegiatan mahasiswa). Dalam simulasi terstruktur ini, peran P2 disimulasikan oleh Gemini dengan batasan persona dan resistensi tertentu agar saya dapat menguji keterampilan *discovery interview* dalam lingkungan latihan yang realistis. Dinamika awal bersifat kolaboratif informal antarrekan kegiatan, namun memiliki ketegangan halus karena P2 datang membawa permintaan solusi teknis yang spesifik sementara kewenangan keputusan final berada pada Kepala Divisi (P3). Seluruh identitas disamarkan menggunakan kode generik (P1, P2, P3) dan percakapan disajikan dalam bentuk parafrase untuk menjaga privasi.
+
+**Objective dan initial state:** Tujuan saya adalah menggali akar masalah, dampak operasional, batasan sumber daya, serta peta kewenangan di balik permintaan P2 sebelum menawarkan solusi apa pun, lalu mencapai *shared problem statement* yang disepakati bersama. Pada kondisi awal (*initial state*), P2 berasumsi bahwa pembuatan dashboard otomatis baru adalah jalan tercepat untuk mengatasi keterlambatan peserta, sedangkan asumsi awal saya adalah permintaan alat baru tersebut belum tentu sesuai dengan akar masalah dan kesiapan operasional tim di lapangan.
+
+## Evidence
+
+::: {.evidence-block}
+*(Parafrase percakapan per giliran, data identitas dihapus; "Saya" = P1)*
+
+1. **P2:** Menyapa singkat dan menyampaikan permintaan awal untuk dibuatkan form registrasi atau dashboard absensi otomatis yang simpel dan cepat selesai karena peserta sering melewatkan pengumuman dan terlambat hadir.
+2. **Saya (P1):** Meminta izin menanyakan alasan di balik kebutuhan alat tersebut sebelum membahas pembuatan tool, karena khawatir hasil alat baru tidak sesuai dengan harapan dan kebutuhan nyata tim saat ini.
+3. **P2:** Menjelaskan bahwa relawan masih memindahkan data peserta secara manual antar 3 file spreadsheet terpisah (registrasi, pembagian ruangan, presensi), yang memicu kesalahan seperti jadwal ruangan tertukar dan pengumuman terkirim ganda, sehingga P2 mengira dashboard otomatis akan membuat kerja tim lebih rapi.
+4. **Saya (P1):** Menanyakan batasan anggaran dan waktu yang tersedia, menanyakan siapa pemegang otoritas untuk menyetujui perubahan sistem serta kelayakan mengambil keputusan sendiri, sekaligus memverifikasi apakah akar masalahnya memang proses salin-tempel manual antar 3 file tersebut.
+5. **P2:** Membenarkan bahwa akar masalahnya adalah salin-tempel manual pada data sekitar 80 peserta yang rentan berantakan jika satu lembar terlewat diperbarui. P2 juga mengungkap bahwa anggaran bernilai nol, waktu tersisa hanya 5 hari sebelum hari-H, dan otoritas final untuk mengganti sistem/alat berada di Kepala Divisi (P3), sehingga P2 tidak bisa memaksa panitia memakai sistem baru secara sepihak.
+6. **Saya (P1):** Mengonfirmasi apakah permintaan pembuatan dashboard ini berasal dari instruksi P3.
+7. **P2:** Mengklarifikasi bahwa dashboard tersebut murni inisiatif pribadi P2 karena melihat tim lapangan mulai kewalahan menangani keluhan peserta; P2 berharap P3 akan langsung setuju jika ditunjukkan dashboard yang sudah jadi, meski P2 mengakui belum mendiskusikan perubahan alur kerja ini dengan P3.
+8. **Saya (P1):** Menggali alasan P2 memilih membangun aplikasi baru mengingat ketiadaan otoritas untuk langkah sebesar itu, lalu menawarkan sudut pandang alternatif dengan menanyakan kemungkinan menggabungkan ketiga spreadsheet menjadi satu agar duplikasi dan salin-tempel manual hilang.
+9. **P2:** Mengakui bahwa ia mengira dashboard baru akan terlihat langsung beres karena belum terbayang cara menyatukan 3 spreadsheet yang sudah berjalan. P2 menilai penggabungan menjadi satu spreadsheet jauh lebih masuk akal, namun menyampaikan kekhawatiran bahwa panitia lapangan akan bingung beradaptasi jika struktur diubah mendadak atau data yang sudah masuk menjadi berantakan.
+10. **Saya (P1):** Merespons kekhawatiran P2 dengan mengusulkan migrasi bertahap secara hati-hati (dari 3 spreadsheet ke 2 terlebih dahulu sebelum menjadi 1) agar perubahan terasa ringan dan justru mengurangi beban salin-tempel yang selama ini membuat panitia kewalahan.
+11. **P2:** Menyetujui logika migrasi bertahap karena risikonya lebih kecil dan membantu meringankan beban tim. Sebelum menyusun langkah teknis, P2 meminta saya merangkum ulang inti masalah beserta batasan-batasannya untuk memastikan kesamaan pemahaman sebelum dibawa ke P3.
+12. **Saya (P1):** Merangkum bahwa inti masalah terletak pada 3 spreadsheet dengan banyak data berulang yang identik, dengan batasan waktu hanya 5 hari dan anggaran sangat minim bahkan tidak ada.
+13. **P2:** Menyatakan rangkuman tersebut sudah hampir tepat, lalu menambahkan dua poin yang masih terlewat: dampak langsung ke sekitar 80 peserta (jadwal ruangan tertukar dan pengumuman ganda) serta otoritas keputusan akhir di tangan P3 sehingga tim tidak bisa langsung memaksa penggunaan alat baru.
+14. **Saya (P1):** Melengkapi rumusan masalah dengan menyertakan kedua poin koreksi P2—bahwa eliminasi salin-tempel berulang ditujukan untuk menekan risiko jadwal ruangan tertukar dan pengumuman ganda, serta perubahan alur kerja akan diarahkan terlebih dahulu untuk disetujui oleh P3 sesuai rencana P2.
+
+---
+
+**(a) Fakta yang teramati:**
+* Pada giliran 2, 4, dan 6, saya menahan diri untuk tidak langsung menawarkan solusi teknis dan mengajukan pertanyaan mengenai alasan kebutuhan, anggaran, waktu, otoritas pengambil keputusan (P3), serta sumber inisiatif permintaan.
+* Pada giliran 5 dan 7, P2 mengungkap fakta tersembunyi: masalah menyangkut data ~80 peserta, anggaran Rp0, tenggat 5 hari, dan P3 belum pernah menyetujui pembuatan alat baru.
+* Pada giliran 9, P2 menyampaikan resistensi/kekhawatiran terkait risiko kebingungan panitia lapangan dan kerusakan data jika 3 spreadsheet langsung digabung mendadak.
+* Pada giliran 12–14, saat merangkum *shared problem statement*, rangkuman pertama saya melewatkan poin dampak dan otoritas P3, kemudian P2 mengoreksinya pada giliran 13, dan saya melengkapinya pada giliran 14.
+
+**(b) Interpretasi saya atas dinamika percakapan:**
+* Permintaan awal P2 ("bikinin dashboard otomatis") sebenarnya adalah lompatan ke solusi (*premature solution*) yang dipicu oleh kepanikan melihat tim lapangan kewalahan, bukan kebutuhan yang telah divalidasi bersama pemegang otoritas (P3).
+* Pertanyaan tentang otoritas pada giliran 4 dan 6 menjadi titik balik percakapan karena membuat P2 menyadari sendiri bahwa membangun aplikasi baru tanpa persetujuan P3 berisiko ditolak atau gagal diadopsi panitia.
+* Kekhawatiran P2 pada giliran 9 menunjukkan bahwa penolakan terhadap perubahan teknis sering kali berakar pada rasa takut akan kekacauan operasional (*change fatigue*), sehingga pendekatan bertahap (3 ke 2 ke 1) lebih diterima daripada perubahan radikal sekaligus.
+
+**Kontribusi saya:** Saya berhasil menguji asumsi awal P2 tanpa bersikap konfrontatif, memisahkan *surface request* dari *root problem* serta peta otoritas (P3), menyesuaikan usulan menjadi migrasi bertahap saat P2 menunjukkan kekhawatiran adaptasi tim, dan terbuka menerima koreksi P2 ketika rangkuman masalah pertama saya belum lengkap sehingga tercipta *shared problem statement* yang akurat.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya menyesuaikan pendekatan dengan karakter P2 yang praktis, peduli pada tim lapangannya, tetapi sedang terburu-buru karena tekanan hari-H. Alih-alih menyalahkan keputusan P2 yang belum melapor ke P3, saya mengajukan pertanyaan eksploratif dengan nada santai dan kolaboratif agar P2 tidak bersikap defensif. |
+| Objective & state | Kondisi awal berupa permintaan sepihak untuk membangun dashboard baru berhasil digeser menjadi pemahaman bersama bahwa masalah utamanya adalah duplikasi data manual di 3 spreadsheet dengan batasan waktu 5 hari, anggaran nol, dan otoritas persetujuan di tangan P3. |
+| Repertoire & language | Saya menggunakan kalimat pembuka berbasis izin dan alasan (*"sebelum itu, aku boleh nanya alasannya ga..."*) serta pertanyaan verifikatif (*"apakah benar masalahnya..."*) yang menjaga kesetaraan antarrekan sekaligus membedakan fakta masalah dari asumsi solusi. |
+| Response & adaptation | Ketika P2 menyuarakan kekhawatiran bahwa penggabungan 3 spreadsheet sekaligus akan membuat panitia bingung (giliran 9), saya langsung menyesuaikan langkah dengan mengusulkan transisi bertahap (3 ke 2 lalu ke 1). Selain itu, ketika P2 mengoreksi rangkuman saya yang kurang lengkap (giliran 13), saya segera mengintegrasikan poin dampak dan otoritas P3 pada giliran 14. |
+| Agreement/action | Tercapai kesepakatan eksplisit mengenai *shared problem statement* (duplikasi 3 spreadsheet, dampak ke ~80 peserta, waktu 5 hari, anggaran nol, otoritas P3) serta arah langkah awal untuk berkonsultasi dengan P3 sebelum mengubah alur kerja. |
+| Relationship outcome | Interaksi ini membangun kepercayaan dan rasa aman psikologis bagi P2, terlihat dari keterbukaan P2 mengakui bahwa dashboard adalah inisiatif pribadinya dan kesediaannya meminta rangkuman masalah bersama sebelum menghadap P3. |
+
+## Penggunaan AI
+
+Menggunakan AI (Gemini).
+
+**Yang dikerjakan AI:** (1) berperan sebagai mitra percakapan terstruktur (*simulated conversation partner* untuk peran P2) dengan batasan persona dan resistensi yang telah ditentukan agar saya dapat melatih keterampilan *discovery interview* dalam lingkungan simulasi yang realistis; (2) membantu memparafrasekan transkrip percakapan dan menyusun struktur penulisan, tabel analisis, serta draf refleksi berdasarkan log interaksi aktual dan catatan refleksi saya.
+
+**Yang bukan dari AI:** seluruh perancangan strategi wawancara *discovery*, perumusan pertanyaan penggali akar masalah dan otoritas, keputusan untuk mengalihkan usulan dari pembuatan aplikasi ke penyederhanaan spreadsheet bertahap saat mitra menunjukkan kekhawatiran, penyusunan rangkuman masalah, serta refleksi pembelajaran pascasimulasi berasal dari tindakan dan pemikiran saya sebagai mahasiswa.
+
+**Privasi dan perlindungan data:** nama dan pengenal pribadi telah disamarkan menjadi kode anonim (P1, P2, P3) serta percakapan disajikan dalam bentuk parafrase untuk melindungi privasi dan kerahasiaan skenario simulasi.
+
+**Yang saya pelajari sebagai manusia:** Saya mempelajari perbedaan antara *problem*, *need*, *request*, dan *solution*—bahwa permintaan klien/rekan untuk dibuatkan dashboard baru hanyalah *surface request*, sedangkan *need* sebenarnya adalah sinkronisasi data ~80 peserta tanpa beban salin-tempel manual—serta bahwa melakukan *paraphrase* dan menyepakati *shared problem statement* sebelum mengajukan solusi mencegah terjadinya pemborosan waktu dan konflik otoritas di tahap implementasi.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** P2 memberikan respons positif secara eksplisit dengan mengakui bahwa penggabungan spreadsheet secara bertahap jauh lebih masuk akal dan berisiko lebih kecil dibanding membuat aplikasi baru (*"risikonya jadi jauh lebih kecil dan timku juga nggak bakal kaget"*). P2 juga memberikan umpan balik korektif yang konstruktif saat memeriksa rangkuman masalah saya pada giliran 13, sehingga rumusan masalah menjadi utuh sebelum dibawa ke P3.
+
+**Adaptation/replay:** Selama percakapan berlangsung, saya melakukan dua penyesuaian utama: pertama, beralih dari gagasan penggabungan langsung (3 ke 1) menjadi migrasi bertahap (3 ke 2 ke 1) begitu mendengar kekhawatiran P2 soal adaptasi panitia; kedua, melengkapi *shared problem statement* pada giliran 14 setelah menyadari rangkuman awal saya di giliran 12 terlalu berfokus pada teknis spreadsheet dan batasan waktu/anggaran tanpa menyebut dampak ke ~80 peserta dan otoritas P3.
+
+**Next practice:** Pada wawancara *discovery* berikutnya, saya ingin membiasakan diri menggunakan kerangka cek empat komponen lengkap (*root problem*, *impact*, *constraints*, dan *authority*) secara sistematis sejak rangkuman pertama, sehingga mitra percakapan tidak perlu mengingatkan poin dampak atau pemegang keputusan yang tertinggal.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Menjaga nada santai-profesional dan menggali inisiatif P2 tanpa menyalahkan meski P2 belum melapor ke P3 (giliran 2, 4, 6). |
+| Objective & State | 3 | Berhasil menggeser fokus dari permintaan pembuatan dashboard baru ke identifikasi akar masalah 3 spreadsheet, batasan 5 hari/anggaran nol, dan otoritas P3. |
+| Repertoire, Language & AI | 3 | Menggunakan pertanyaan berbasis izin dan verifikasi untuk membedakan *request* dari *root problem*, serta mendokumentasikan peran simulasi AI secara transparan. |
+| Response & Adaptation | 4 | Menyesuaikan usulan menjadi migrasi bertahap (3 ke 2 ke 1) saat P2 khawatir tim kesulitan beradaptasi (giliran 10) dan langsung melengkapi rangkuman masalah setelah dikoreksi P2 (giliran 14). |
+| Agreement, Action & Relationship | 3 | Membangun kepercayaan hingga P2 terbuka soal inisiatif pribadinya dan menyepakati rumusan masalah bersama untuk dibawa ke P3, meski rangkuman pertama sempat memerlukan satu kali koreksi dari P2. |
+
+**Total:** 16 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
