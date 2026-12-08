@@ -1,12 +1,18 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 08 (Wakil Ketua: Muhammad Faisal Ramadhan — `18225085`) · Tema: Topik 04 — Coding & Data (`04-04-01-c-c01.qmd`) · Repo resmi: [`azral1962/kipp-triune-academic-commons`](https://github.com/azral1962/kipp-triune-academic-commons) · Status: **Merged** ([PR #21](https://github.com/azral1962/kipp-triune-academic-commons/pull/21)).
 
+## Dokumen Utama UAS (Kerangka TAIDA)
+
+- [Paper TAIDA (2 Halaman) — Studi Kasus C-C01](paper.qmd)
+- [Slide Presentasi 5 Menit (5 Slide) — Studi Kasus C-C01](slides.qmd)
+
+## Bukti Proses & Kolaborasi
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
@@ -15,10 +21,10 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri ([PR #21](https://github.com/azral1962/kipp-triune-academic-commons/pull/21)).
+- [x] Review tim lain (Tim 09), uji pengguna (`R01`–`R05`), perubahan dan validasi tercatat; status PR akurat (*Merged*).
+- [x] Bukti showcase, Paper TAIDA (`paper.qmd`), Slide 5 Menit (`slides.qmd`), dan refleksi tersedia.
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
