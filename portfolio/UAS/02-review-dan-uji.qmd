@@ -1,15 +1,15 @@
 ---
 title: "Review, Uji Pengguna, dan Revisi"
+status: "Siap dinilai"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
+[Indeks](index.qmd) · [Paper TAIDA](paper.qmd) · [Slide 5 Menit](slides.qmd)
 
-
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** `C-C01` (`04.04.01` — `topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd`) · [PR #21 (Merged)](https://github.com/azral1962/kipp-triune-academic-commons/pull/21).
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review lintas tim | *Peer review* lintas tim oleh **Tim 09** pada diskusi PR #21 terkait keterhubungan alur kerja Tim 08 dengan struktur studi kasus Tim 07. | Menyelaraskan bagian *Ruang Integrasi Kontribusi Tim 08* agar menyambungkan `K-C02`, `S-C02`, dan `P-C02` tanpa mengubah struktur inti Tim 07; status meningkat dari *draft* hingga di-*merge* ke `main`. | Reviewer: Tim 09 · Kontributor: `blackcrowcrowd` ([PR #21](https://github.com/azral1962/kipp-triune-academic-commons/pull/21)) |
+| Uji pengguna di luar tim | Wawancara eksploratif terhadap calon pengguna (`R01`–`R05`, mahasiswa sains/teknik pengguna Python/Pandas di Google Colab): pengguna tidak mengecek ulang perubahan jumlah baris (`groupby`) maupun visualisasi Matplotlib selama tidak muncul pesan *error* merah, dan lebih terbantu dengan studi kasus/notebook interaktif yang memuat langkah *troubleshooting*. | Menambahkan panduan langkah-demi-langkah pembersihan data dan daftar periksa verifikasi (*checklist* pengecekan dimensi baris, nilai kosong, dan audit visual) di dalam alur integrasi `C-C01`. | Tim 08 (Pewawancara `R01`–`R05`, termasuk M. Faisal Ramadhan untuk `R02`) |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+**Sumber & Deklarasi AI:** Sumber rujukan berasal dari *Buku Panduan Proyek KIPP Triune Academic Commons* (2026) dan *Pedoman & Koordinasi Tim 08*. Perangkat AI generatif digunakan secara terbatas untuk merapikan struktur Quarto Markdown (`.qmd`) dan kerangka TAIDA; seluruh desain integrasi, wawancara responden (dianonimkan dengan kode `R01`–`R05`), penyusunan kode studi kasus, dan pengajuan PR #21 dikerjakan serta diverifikasi oleh manusia.
