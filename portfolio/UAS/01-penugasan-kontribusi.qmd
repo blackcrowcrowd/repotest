@@ -1,14 +1,14 @@
 ---
 title: "Penugasan dan Kontribusi"
+status: "Siap dinilai"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
+[Indeks](index.qmd) · [Paper TAIDA](paper.qmd) · [Slide 5 Menit](slides.qmd)
 
-
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 08 · Topik 04 — Coding & Data (`04-case-studies`) · UAS II2100 KIPP 2026 · Repo resmi: [`azral1962/kipp-triune-academic-commons`](https://github.com/azral1962/kipp-triune-academic-commons).
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| `C-C01` (`04.04.01` — `topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd`) | Wawancara 5 responden di luar Tim 07–08 (`R01`–`R05`): mahasiswa kesulitan pembersihan data Pandas dan terjebak *no-error fallacy* (mengira kode `groupby`/Matplotlib dari AI pasti benar asal jalan tanpa pesan merah). | **Muhammad Faisal Ramadhan (18225085)** — Wakil Ketua Tim 08 (*Integration Lead* `C-C01`, wawancara `R02`, penyusun *Ruang Integrasi Kontribusi Tim 08* yang menyatukan `K-C02`, `S-C02`, dan `P-C02`). | [PR #21](https://github.com/azral1962/kipp-triune-academic-commons/pull/21) (cabang `lvdis29:tim-08/04-04-01-case-analisis-akademik`, 8 commits) | **Merged** ke `azral1962:main` dan telah ditinjau oleh Tim 09. |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+Kontribusi individual berfokus pada perancangan bagian *Ruang Integrasi Kontribusi Tim 08* di dalam `04-04-01-c-c01.qmd` secara non-destruktif sehingga struktur utama studi kasus Tim 07 tetap utuh sementara alur `K-C02` → `S-C02` → `P-C02` terhubung secara *end-to-end*.
