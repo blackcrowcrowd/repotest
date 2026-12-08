@@ -1,8 +1,8 @@
 ---
 title: "Relationship Conversation"
 week: 3
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Evidence listening, boundary, request, atau repair."
 categories: [Fondasi, Relationship]
@@ -22,4 +22,98 @@ Melakukan personal conversation dengan listening, clarity, boundary, dan relatio
 [Buka contoh fiktif Minggu 3](../examples/week-03.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Awal November 2026; chat teks pribadi satu-lawan-satu; dua episode terpisah sekitar lima hari. Episode A terjadi pada malam hari, Episode B pada malam hari dan lanjut keesokan paginya.
+
+**Persons dan relationship:** Saya (P1) dan P2, teman satu tim kerja kelompok di mata kuliah lain. Nama dan identitas diganti kode dan percakapan diparafrasekan. Nama mata kuliah, tim, dan pihak ketiga dihilangkan atau dibuat generik.
+
+**Objective dan initial state:** Objective saya pada kedua episode: memajukan tugas kelompok dengan benar, dengan cara kerja yang tidak memakai AI. State awal Episode A: lelah. State awal Episode B: kewalahan karena ada tugas lain yang juga menumpuk (keduanya laporan saya sendiri). Di teks, nada percakapan informal, bercanda, kadang kasar; P2 sering mendesak penyelesaian tugas.
+
+## Evidence
+
+::: {.evidence-block}
+*Parafrase, identitas dihapus. Nomor giliran mengikuti teks bersih. Giliran "Saya" = P1.*
+
+**Episode A: koreksi skema dan urutan kerja (giliran 86–94)**
+
+(a) Yang teramati:
+
+- 86. P2 bertanya apakah skema ada yang salah.
+- 87. **Saya** bertanya apa maksudnya, mengingatkan bahwa hal itu sudah diperbaiki sehari sebelumnya mengikuti saran asisten, lalu menyematkan satu pesan sebagai rujukan.
+- 88. P2 menjelaskan bahwa di diagram ada relasi biner yang perlu dibenahi dulu di skema dan diagram.
+- 89. **Saya** setuju dan menambahkan bahwa relasi itu juga menambah satu relasi baru.
+- 90. P2 menyatakan itu sudah dihapus/diperbaiki, dengan ejekan bercanda.
+- 91. **Saya** mengeluh mengantuk, menutup bahasan, dan berkata akan memasukkan pesan yang disematkan lebih dulu.
+- 92. P2 mendesak menyelesaikan dulu dan bertanya mana yang dibenahi lebih dulu, query atau skema.
+- 93. **Saya** menjelaskan urutan kerja (diagram, skema, lalu query) dan bahwa saran asisten tampaknya tidak mengubah skema.
+- 94. P2 setuju.
+
+(b) Interpretasi saya: Pada giliran 91 saya menutup bahasan dengan maksud "tidak sekarang". Saya melihat ini sebagai boundary sederhana (menunda), bukan penolakan. Setelah percakapan, saya masih sama lelahnya seperti sebelumnya.
+
+**Episode B: pembagian ulang revisi (giliran 171–181)**
+
+(a) Yang teramati:
+
+- 171–174. P2 mengajak mulai tugas berikutnya dan bagi tugas; saya setuju dan mengaku belum membuka spesifikasi.
+- 178. P2 menyatakan akan mengerjakan sendiri bagian revisi saya karena ternyata sedikit, supaya skema dan SQL cepat selesai.
+- 179. **Saya** menjawab dengan tanda ragu ("uh"), lalu setuju dan berkata akan langsung ke bagian normalisasi.
+- 180. P2 meminta saya bersabar dan menjelaskan revisi sebelumnya harus selesai dulu.
+- 181. **Saya** menyebut ada informasi template, lalu menjawab oke.
+
+(b) Interpretasi saya: Sebelum percakapan saya merasa kewalahan karena ada tugas lain. Setelah P2 mengambil alih bagian revisi saya, saya merasa lebih lega dan tugas tetap maju. Saya menilai hasilnya positif.
+
+**Kontribusi saya:** giliran bertanda "Saya" di atas (87, 89, 91, 93, 179, 181).
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Teramati: P2 mendesak dan menyelesaikan kerja cepat; saya lebih menunda dan mengurutkan langkah (91, 93, 179). Menurut saya, P2 adalah rekan yang mengambil inisiatif ketika saya kewalahan (178). |
+| Objective & state | Objective saya: memajukan tugas dengan benar tanpa AI. State awal: lelah (A) dan kewalahan (B); state akhir: tetap lelah (A) dan lebih lega (B), berdasarkan laporan saya sendiri. Indikator di teks: keluhan mengantuk (91), keraguan lalu persetujuan (179–181). |
+| Repertoire & language | Teramati: pertanyaan klarifikasi (87), merujuk kesepakatan sebelumnya (87), penjelasan alasan urutan kerja (93), register santai dan bercanda. Tidak ada paraphrase eksplisit atas perasaan atau kebutuhan P2. |
+| Response & adaptation | Teramati: setelah penjelasan P2, saya setuju dan menambah poin (88–89); pada 179–181 keraguan saya berubah menjadi persetujuan setelah P2 menjelaskan alasan. Apakah ini listening yang memahami meaning, bukan sekadar menurut, tidak dapat dibuktikan dari teks saja. |
+| Agreement/action | Teramati: kesepakatan urutan diagram–skema–query (93–94) dan P2 mengambil bagian revisi saya (178–181). Pemilik terlihat pada 178 (P2); tenggat dan review tidak disebut eksplisit. |
+| Relationship outcome | Kedua episode berakhir tanpa konflik terbuka. Menurut saya hubungan kerja tetap baik; pada Episode B saya merasa lebih lega. Boundary yang ada hanya "tidak sekarang" (91). Repair tidak dilakukan. |
+
+## Penggunaan AI
+
+Menggunakan AI (Claude, sesi incognito).
+
+**Yang dikerjakan AI:** (1) memeriksa ulang dan menghapus data identitas yang masih tersisa lalu memparafrasekan seluruh percakapan; (2) menyusun seluruh teks halaman ini (konteks, analisis, self-assessment, dan bagian ini) dari teks bersih dan catatan fakta yang saya berikan.
+
+**Yang bukan dari AI:** percakapan, respons, hasil, dan feedback berasal dari kejadian nyata saya; AI tidak diminta dan tidak boleh menambahkannya.
+
+**Privasi dan batas pemeriksaan:** nama diganti kode secara manual di perangkat saya (VS Code) sebelum teks diberikan ke AI, lalu AI memeriksa ulang dan menghapus pengenal yang tersisa (misalnya handle atau nama organisasi) pada sesi pembersihan. Tabel kode tidak pernah dibagikan, sehingga evidence berupa parafrase, bukan kutipan verbatim. Saya tidak membandingkan hasil parafrase kata demi kata dengan percakapan asli.
+
+**Yang saya pelajari sebagai manusia:** Saya mempelajari bahwa listening bergerak dari mendengar kata ke memahami meaning dan person, bahwa understanding tidak sama dengan agreement (begitu pula validation dengan approval), dan bahwa solusi yang terlalu cepat dapat menghentikan proses memahami.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada.
+
+**Adaptation/replay:** Tidak ada perubahan yang dilakukan setelah kedua episode; tugas dilanjutkan sesuai pembagian.
+
+**Next practice:** [ISI OLEH MAHASISWA: satu perilaku spesifik, misalnya memparafrasekan kebutuhan lawan bicara sebelum menjawab]
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | P2 mendorong penyelesaian cepat (86, 92, 178, 180) sementara saya menjaga urutan dan batas energi/beban kerja (91, 93, 179–181). |
+| Objective & State | 4 | Objective jelas; state sebelum/sesudah dilaporkan untuk kedua episode (91, 179–181). |
+| Repertoire, Language & AI | 4 | Klarifikasi dan alasan urutan kerja (87, 93); tanpa paraphrase eksplisit. |
+| Response & Adaptation | 4 | Persetujuan setelah penjelasan (89, 179–181); pemahaman meaning belum terbukti. |
+| Agreement, Action & Relationship | 4 | Ada urutan kerja (93–94) dan pengalihan revisi/normalisasi (178–181), serta batas "tidak sekarang" (91) dan keraguan (179) tanpa konflik terbuka. |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
