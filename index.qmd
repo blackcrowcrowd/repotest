@@ -17,6 +17,8 @@ Portfolio ini merekam perkembangan kompetensi pada mata kuliah **{{< var course.
 <div><strong>1 portfolio</strong>bukti perkembangan yang dapat ditinjau</div>
 :::
 
+![](assets/randomdrawing.jpg){fig-alt="Gambar buatan saya" width=60% fig-align="center"}
+
 ## Mulai dari sini
 
 1. Buka [Perkuliahan](course/index.qmd) untuk membaca pengantar, membuka slide, dan mengerjakan quiz.
