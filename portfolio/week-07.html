@@ -279,6 +279,7 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
+  <li><a href="#peta-problemsolution-fit-layered-value" id="toc-peta-problemsolution-fit-layered-value" class="nav-link" data-scroll-target="#peta-problemsolution-fit-layered-value">Peta Problem–Solution Fit &amp; Layered Value</a></li>
   <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
   <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
@@ -347,21 +348,100 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </section>
+<section id="peta-problemsolution-fit-layered-value" class="level2">
+<h2 class="anchored" data-anchor-id="peta-problemsolution-fit-layered-value">Peta Problem–Solution Fit &amp; Layered Value</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Elemen Pitch</th>
+<th>Momen 1: Alur Kerja <em>Query</em>-First (Giliran 9–18)</th>
+<th>Momen 2: Pemilihan Tipe Data <code>VARCHAR</code> untuk ID (Giliran 95–102)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Problem Target (P2)</strong></td>
+<td>Ingin membagi pembuatan tabel basis data secara paralel agar cepat selesai, namun berisiko menimbulkan inkonsistensi struktur dan harus mengulang pembuatan tabel saat ada revisi.</td>
+<td>Sempat menetapkan semua kolom <code>id</code> bertipe <code>INT</code> hanya demi kesepakatan cepat (giliran 29 &amp; 34), yang berpotensi bermasalah saat format identitas non-numerik dibutuhkan atau tidak ada operasi aritmetika.</td>
+</tr>
+<tr class="even">
+<td><strong>Attention Evidence</strong></td>
+<td>P2 bertanya langsung apakah basis data bisa dikerjakan sendiri-sendiri lalu digabung (giliran 9).</td>
+<td>P2 menanggapi pertanyaan soal tipe data ID dengan mengirimkan media skema/catatan dan menanyakan apakah yang dimaksud adalah pembahasan asistensi kemarin (giliran 96 &amp; 98).</td>
+</tr>
+<tr class="odd">
+<td><strong>Solution Mechanism</strong></td>
+<td>Menyusun daftar <em>query</em> (<code>CREATE TABLE</code>, dll.) terlebih dahulu di satu dokumen kolaboratif bersama sebelum mengeksekusi pembuatan tabel di SQL.</td>
+<td>Menggunakan tipe data <code>VARCHAR</code> untuk kolom <code>id</code> (dengan panjang disesuaikan per entitas) alih-alih <code>INT</code>.</td>
+</tr>
+<tr class="even">
+<td><strong>Benefit &amp; Value</strong></td>
+<td>Revisi skema cukup dilakukan dengan mengedit teks <em>query</em> di dokumen bersama sebelum diimpor, sehingga struktur basis data otomatis selaras tanpa bongkar-pasang tabel berulang kali.</td>
+<td>Tipe data lebih fleksibel menampung karakter alfanumerik dan sesuai dengan sifat data karena kolom <code>id</code> tidak pernah dikenai operasi matematika.</td>
+</tr>
+<tr class="odd">
+<td><strong>Signal Interest &amp; Hidden Concern</strong></td>
+<td>P2 menggali mekanisme (“bagaimana membuat basis datanya”) dan sempat menolak karena khawatir melambat/ribet sebelum akhirnya setuju setelah fungsi <em>query</em> diperjelas (giliran 13–18).</td>
+<td>P2 mengevaluasi kecocokan logisnya dan menyatakan bahwa <code>VARCHAR</code> memang lebih masuk akal, lalu menyetujui penerapannya setelah mengecek pesan yang disematkan (giliran 100 &amp; 102).</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> Minggu ke-7 perkuliahan (fase pengerjaan Milestone 2 tugas besar mata kuliah Basis Data, hari H1–H4 dalam log percakapan), melalui kanal pesan instan pribadi (1-on-1 chat).</p>
+<p><strong>Persons dan relationship:</strong> Percakapan berlangsung antara <strong>Saya (P1)</strong> dan <strong>P2</strong> (rekan satu tim tugas besar yang bertindak sebagai koordinator teknis sekaligus pengelola eksekusi SQL). Hubungan kami setara, informal, dan akrab (ditandai gaya bicara santai, humor, serta umpatan kasual khas teman sebaya), dengan dinamika kerja sama di bawah tekanan tenggat laporan. Seluruh nama, tautan dokumen, dan pengenal pribadi telah dihapus/disamarkan menjadi kode anonim serta teks percakapan disajikan dalam bentuk parafrase untuk menjaga privasi.</p>
+<p><strong>Objective dan initial state:</strong> Tujuan saya adalah meyakinkan P2 agar mengadopsi dua keputusan teknis yang lebih efisien dan aman—yakni menyusun <em>query</em> DDL secara terpusat sebelum membuat tabel fisik di DBMS, serta mengganti tipe data <code>id</code> dari <code>INT</code> menjadi <code>VARCHAR</code>. Pada kondisi awal (<em>initial state</em>), P2 berada dalam mode eksekusi cepat: ia sudah mulai menyusun tabel secara terpisah dan menetapkan semua <code>id</code> bertipe <code>INT</code> secara sepihak agar praktis, sehingga cenderung menolak perubahan alur yang dianggap memperlambat target selesainya malam itu.</p>
 </section>
 <section id="evidence" class="level2">
 <h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
 <div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+<p><em>(Catatan: Cuplikan berikut merupakan parafrase percakapan 1-on-1 antara Saya [P1] dan P2; seluruh data identitas telah dihapus dan umpatan/makian dicatat secara deskriptif tanpa mengulang kata kasar.)</em></p>
+<p><strong>Bagian A — Pitch Mekanisme Alur Kerja <em>Query</em>-First (H1)</strong></p>
+<ul>
+<li><strong>Giliran 9 (P2):</strong> Memanggil Saya, bertanya apakah database bisa dikerjakan sendiri-sendiri lalu digabung.</li>
+<li><strong>Giliran 10 (Saya):</strong> Mengaku tidak tahu. Mengusulkan menyusun daftar <em>query</em> dulu di dokumen bersama, nanti tinggal diinput. Mengeluh bahwa P4 baru meminta akses sore ini padahal sejak kemarin tidak berbuat apa-apa.</li>
+<li><strong>Giliran 11 (P2):</strong> Menyarankan bertanya ke AI.</li>
+<li><strong>Giliran 12 (Saya):</strong> Menolak, bertanya balik maksudnya, menegaskan <em>query</em> dulu.</li>
+<li><strong>Giliran 13 (P2):</strong> Bertanya bagaimana membuat basis datanya, mengirim media, menulis satu kata yang tidak jelas.</li>
+<li><strong>Giliran 14 (Saya):</strong> Menunda eksekusi tabel. Menjelaskan mekanismenya: bahwa kalau <em>query</em> sudah jadi, struktur basis data otomatis mengikuti dan revisi cukup lewat edit <em>query</em>. Baru sesudah itu membuat database, jadi tidak perlu ganti-ganti.</li>
+<li><strong>Giliran 15 (P2):</strong> Menolak dengan makian vulgar, mengirim media.</li>
+<li><strong>Giliran 16 (Saya):</strong> Bingung, mengulang alasan inti: <em>query</em> dulu, digabung, lalu buat tabel.</li>
+<li><strong>Giliran 17 (P2):</strong> Membalas dengan makian vulgar, mengirim media. Memperkirakan selesai sekitar malam hari tetapi tidak yakin, dan menyatakan sudah mulai.</li>
+<li><strong>Giliran 18 (Saya):</strong> Setuju dengan progresnya, memperjelas bahwa yang dimaksud sejak tadi adalah <em>query</em> (<code>CREATE TABLE</code> dll.).</li>
+<li><strong>Giliran 19 (Saya):</strong> Membagikan tautan dokumen bersama (tautan dihapus) dan menyematkan pesannya.</li>
+</ul>
+<p><strong>Bagian B — Pitch Pemilihan Tipe Data <code>VARCHAR</code> pada Kolom ID (H4)</strong></p>
+<ul>
+<li><strong>Giliran 95 (Saya):</strong> Teringat soal <code>id</code>, bertanya apakah <code>id</code> pakai <code>varchar</code>.</li>
+<li><strong>Giliran 96 (P2):</strong> Mengirim media.</li>
+<li><strong>Giliran 97 (Saya):</strong> Bertanya “sekarang?” dan menolak membaca teks panjang secara bercanda.</li>
+<li><strong>Giliran 98 (P2):</strong> Bertanya apakah yang dimaksud adalah pembahasan yang kemarin.</li>
+<li><strong>Giliran 99 (Saya):</strong> Mengirim media.</li>
+<li><strong>Giliran 100 (P2):</strong> Menyatakan <code>varchar</code> memang lebih masuk akal.</li>
+<li><strong>Giliran 101 (Saya):</strong> Menyuruh P2 melihat pesan yang disematkan dan ucapan asisten kemarin. Memberikan alasan teknis: kami tidak akan melakukan operasi matematika pada <code>id</code>.</li>
+<li><strong>Giliran 102 (P2):</strong> Berkata mulai pukul 12 dan mau menyelesaikan belanja dulu, mengirim media, menyetujui penggunaan <code>varchar</code>.</li>
+</ul>
+<p><strong>Pemisahan Fakta dan Interpretasi:</strong></p>
+<ul>
+<li><strong>(a) Fakta yang teramati:</strong> Pada giliran 9–19, P2 awalnya menanyakan cara penggabungan database paralel dan langsung menanyakan cara pembuatan basis datanya (giliran 13). Setelah Saya menjelaskan bahwa penyusunan <em>query</em> membuat struktur otomatis mengikuti dan mempermudah revisi tanpa bongkar-pasang tabel (giliran 14), P2 sempat menolak (giliran 15) dan menyebut sudah mulai mengerjakannya (giliran 17). Ketika Saya memperjelas bahwa yang dimaksud adalah <em>query</em> <code>CREATE TABLE</code> dan membagikan tautan dokumen bersama (giliran 18–19), diskusi beralih ke penyelarasan isi <em>query</em>. Pada giliran 95–102, setelah Saya menanyakan penggunaan <code>varchar</code> dan merujuk pada catatan asisten serta alasan tidak adanya operasi matematika pada <code>id</code>, P2 merespons bahwa <code>varchar</code> lebih masuk akal dan menyetujuinya.</li>
+<li><strong>(b) Interpretasi saya atas dinamika percakapan:</strong> Penolakan awal P2 pada giliran 15 bukan penolakan terhadap ide dokumen bersama, melainkan <em>hidden concern</em> karena ia mengira Saya memintanya mengulang pekerjaan yang sudah ia mulai dari nol. Begitu Saya menurunkan friksi dengan menyetujui progres awalnya dan memperjelas bahwa format yang dikumpulkan adalah teks <em>query</em> <code>CREATE TABLE</code> (giliran 18), P2 menyadari pekerjaannya tetap terpakai. Pada bagian B, mengaitkan pilihan <code>VARCHAR</code> dengan kebutuhan fungsional nyata (tidak ada operasi aritmetika) dan bukti eksternal (ucapan asisten) membuat P2 beralih dari sekadar “kesepakatan cepat pakai <code>INT</code>” menjadi persetujuan berbasis logika teknis.</li>
+</ul>
+<p><strong>Kontribusi saya:</strong> Saya tidak memaksakan perubahan dengan berdebat panjang atau melakukan <em>feature dumping</em> aturan basis data. Pada momen pertama, saya menerjemahkan metode <em>query</em>-first menjadi manfaat praktis bagi P2 (revisi cukup edit teks tanpa bongkar-pasang tabel) dan langsung menurunkan hambatan tindakan dengan menyediakan tautan dokumen bersama yang disematkan. Pada momen kedua, saya menguji <em>problem–solution fit</em> tipe data ID dengan argumen ringkas berbasis fungsi (tidak ada operasi matematika) dan rujukan saran asisten sehingga P2 sendiri yang menyimpulkan bahwa solusi tersebut masuk akal.</p>
 </div>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -371,51 +451,53 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>P2 adalah tipe eksekutor yang berorientasi cepat (<em>action-biased</em>), pragmatis, dan tidak suka proses birokratis yang terasa memperlambat tenggat. Karena itu, saya menghindari penjelasan teoretis yang panjang dan langsung menggunakan bahasa teknis yang praktis serta lugas.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><em>Initial state</em> P2 adalah fokus menyelesaikan pembuatan tabel sendiri malam itu juga (giliran 17) dan mempertahankan <code>INT</code> demi kesepakatan praktis (giliran 34). Melalui penjelasan mekanisme dan manfaat langsung, <em>state</em> P2 bergeser dari resisten menjadi sepakat menggunakan dokumen <em>query</em> bersama serta menyetujui perubahan tipe data ID ke <code>VARCHAR</code> (giliran 100 &amp; 102).</td>
 </tr>
 <tr class="odd">
 <td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Saya menggunakan register santai setara teman sebaya yang ringkas, disertai istilah teknis spesifik (<code>CREATE TABLE</code>, <code>varchar</code>, “operasi matematika pada id”) agar inti pesan langsung tertangkap tanpa terasa menggurui.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Ketika P2 menolak keras dan mengaku sudah mulai mengerjakan (giliran 15 &amp; 17), saya membaca adanya kekhawatiran pekerjaannya akan sia-sia. Saya beradaptasi pada giliran 18 dengan memvalidasi progresnya (“setuju”) dan memperjelas bahwa <em>query</em> <code>CREATE TABLE</code> itulah yang dikumpulkan, lalu langsung memberi tautan dokumen bersama (giliran 19).</td>
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Tercapai dua kesepakatan teknis konkret: (1) penggabungan rancangan basis data dilakukan melalui dokumen <em>query</em> bersama sebelum dieksekusi di SQL, dan (2) seluruh kolom <code>id</code> diubah menggunakan tipe data <code>VARCHAR</code> (yang kemudian diseragamkan ukurannya oleh P2 pada giliran 124).</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Meskipun diwarnai umpatan khas percakapan akrab di bawah tekanan tenggat, alur komunikasi tetap kolaboratif dan tidak merusak hubungan kerja. P2 bahkan menindaklanjuti kesepakatan tersebut dengan merapikan seluruh ukuran <code>VARCHAR</code> dan melaporkan hasilnya kembali kepada saya (giliran 124).</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
-<ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
-</ul>
+<p>Menggunakan AI (Gemini).</p>
+<p><strong>Yang dikerjakan AI:</strong> (1) membantu menyamarkan identitas yang tersisa dan memparafrasekan transkrip percakapan; (2) membantu menyusun struktur penulisan, tabel analisis, dan draf refleksi berdasarkan konteks nyata serta catatan yang saya berikan.</p>
+<p><strong>Yang bukan dari AI:</strong> seluruh kejadian nyata, konteks tujuan, keputusan komunikasi, respons lawan bicara, dan hasil interaksi berasal dari pengalaman langsung saya.</p>
+<p><strong>Privasi dan perlindungan data:</strong> nama dan pengenal pribadi telah disamarkan menjadi kode anonim (P1, P2, dst.) serta percakapan disajikan dalam bentuk parafrase untuk melindungi privasi pihak yang terlibat.</p>
+<p><strong>Yang saya pelajari sebagai manusia:</strong> Saya mempelajari bahwa <em>Interest</em> dibangun dengan menguji <em>problem–solution fit</em> dan menerjemahkan fitur teknis menjadi manfaat (<em>benefit</em>) serta nilai (<em>value</em>) yang relevan bagi lawan bicara, dan sinyal <em>Interest</em> terlihat ketika lawan bicara menggali cara kerja (<em>how</em>) atau mengevaluasi kecocokan logisnya terhadap situasinya sendiri.</p>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<p><strong>Feedback yang diterima:</strong> P2 menunjukkan sinyal <em>Interest</em> dan persetujuan melalui dua cara: secara verbal dengan mengakui secara eksplisit bahwa penggunaan <code>VARCHAR</code> “memang lebih masuk akal” dan menyetujuinya (giliran 100 &amp; 102), serta secara perilaku dengan menindaklanjuti kesepakatan tersebut hingga tuntas—menyamakan seluruh ukuran <code>VARCHAR</code> pada skema relasional dan SQL sebelum dibagikan ke grup (giliran 124).</p>
+<p><strong>Adaptation/replay:</strong> Saat melihat P2 bereaksi resisten karena merasa sudah terlanjur mulai membuat tabel (giliran 15 &amp; 17), saya tidak membalas dengan nada defensif. Saya menyesuaikan penyampaian dengan menegaskan bahwa hasil ketikannya (<code>CREATE TABLE</code>) tetap menjadi bahan utama yang tinggal ditempel ke dokumen bersama, sehingga transisi alur kerja berjalan mulus.</p>
+<p><strong>Next practice:</strong> Pada diskusi teknis berikutnya, saya ingin menyampaikan alasan manfaat (<em>why it saves time</em>) dan bukti pendukung sejak kalimat pertama sebelum meminta rekan mengubah kebiasaan kerjanya, agar resistensi awal dapat diminimalkan lebih cepat.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -426,38 +508,35 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Menyesuaikan gaya komunikasi ringkas dan praktis dengan karakter P2 yang berorientasi cepat tanpa menggurui (giliran 14, 18, 101).</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Berhasil menggeser <em>state</em> P2 dari eksekusi terpisah dan penggunaan <code>INT</code> menjadi sepakat memakai dokumen <em>query</em> bersama serta tipe data <code>VARCHAR</code> (giliran 19, 100, 102).</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Menggunakan istilah teknis yang tepat sasaran (<code>CREATE TABLE</code>, operasi matematika pada <code>id</code>) dengan bahasa kasual yang menjaga kelancaran diskusi, serta memanfaatkan AI hanya untuk anonimisasi dan struktur laporan.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Membaca <em>hidden concern</em> di balik penolakan awal P2 yang sudah mulai bekerja (giliran 15–17), lalu beradaptasi memvalidasi progresnya dan menyediakan tautan dokumen bersama (giliran 18–19).</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Menghasilkan kesepakatan teknis eksplisit yang langsung dieksekusi P2 pada revisi skema berikutnya (giliran 102 &amp; 124) sambil menjaga kepercayaan kerja sama tim.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total:</strong> 16 / 20</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
-<p><strong>Skor:</strong> — / 20<br>
-<strong>Evidence yang mendukung:</strong> —<br>
-<strong>Prioritas perbaikan:</strong> —<br>
-<strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
+<p><strong>Skor:</strong> — / 20 <strong>Evidence yang mendukung:</strong> — <strong>Prioritas perbaikan:</strong> — <strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
 </section>
 
 
