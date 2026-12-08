@@ -1,0 +1,65 @@
+---
+title: "Ruang Integrasi Studi Kasus Analisis Data Akademik (C-C01): Menyatukan Alur Kerja Knowledge, Skill, dan Prompt Secara End-to-End"
+subtitle: "Paper TAIDA — UAS II2100 Komunikasi Interpersonal dan Publik (KIPP 2026)"
+author:
+  - name: "Muhammad Faisal Ramadhan"
+    affiliation: "Sistem dan Teknologi Informasi — STEI ITB (18225085)"
+date: "2026-12-08"
+status: "Siap dinilai"
+lang: id
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+  pdf:
+    documentclass: article
+    geometry: margin=2cm
+    fontsize: 10pt
+---
+
+## Abstrak & Identitas Artefak
+
+| Atribut | Keterangan |
+|---|---|
+| **ID & Path Artefak** | `C-C01` (`04.04.01` — `topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd`) |
+| **Repositori Utama** | [`azral1962/kipp-triune-academic-commons`](https://github.com/azral1962/kipp-triune-academic-commons) |
+| **Pull Request (Merged)** | [PR #21 — `feat(coding-data): tambah 04-04-01-c-c01.qmd`](https://github.com/azral1962/kipp-triune-academic-commons/pull/21) |
+| **Kontributor & Peran** | Muhammad Faisal Ramadhan (18225085) — Wakil Ketua Tim 08 (*Integration Lead* C-C01) |
+| **Kerangka Komunikasi** | TAIDA (*Target, Audience, Intent, Design, Action*) & Triune Academic Commons (II–CI–AI) |
+
+---
+
+## 1. Target & Audience: Siapa yang Terjebak Ilusi Kode AI?
+
+### Target (Sasaran Artefak)
+Artefak **`04-04-01-c-c01.qmd`** (*Ruang Integrasi Kontribusi Tim 08 pada Studi Kasus Analisis Data Akademik*) dirancang sebagai modul studi kasus terpadu pada topik **04 — Coding & Data** dalam portal *KIPP Triune Academic Commons*. Artefak ini menjembatani tiga komponen terpisah milik Tim 08—**Knowledge (`K-C02` / `04.01.02`)**, **Skill (`S-C02` / `04.02.02`)**, dan **Prompt (`P-C02` / `04.03.02`)**—ke dalam satu alur kerja analisis data akademik (*end-to-end workflow*) tanpa merusak struktur fondasi yang telah dibangun oleh Tim 07.
+
+### Audience (Profil Pengguna Sasaran)
+Berdasarkan wawancara eksploratif Tim 08 terhadap calon pengguna di luar tim (kode responden `R01`–`R05`, mahasiswa rumpun sains dan teknik tingkat awal yang menggunakan Python, Pandas, dan Matplotlib di Google Colab), ditemukan pola masalah yang spesifik:
+
+1. **Ketergantungan Reaktif pada AI saat Error:** Pengguna langsung menyalin pesan *error* Pandas (seperti `KeyError` atau ketidaksesuaian tipe data) ke ChatGPT/Claude untuk memperoleh perbaikan cepat.
+2. **Bias "Asal Tidak Merah" (*No-Error Fallacy*):** Selama kode `groupby` atau visualisasi Matplotlib dari AI dapat dieksekusi (*run*) tanpa pesan kesalahan merah, pengguna menganggap hasil analisisnya pasti benar secara statistik dan logis.
+3. **Absennya Verifikasi Pasca-Proses:** Pengguna jarang memeriksa perubahan jumlah baris (*row count*), nilai hilang (*missing values*), maupun konsistensi agregasi sebelum dan sesudah transformasi data.
+4. **Preferensi Format Belajar:** Pengguna jauh lebih terbantu oleh contoh studi kasus/notebook interaktif yang memuat langkah *troubleshooting* dan daftar periksa verifikasi dibandingkan paparan teori sintaks yang panjang.
+
+---
+
+## 2. Intent: Mengapa Integrasi End-to-End Ini Krusial?
+
+Dalam ekosistem *Triune Academic Commons*, pembelajaran efektif membutuhkan sinergi **Intrapersonal Intelligence (II)** (disiplin verifikasi diri), **Collective Intelligence (CI)** (kolaborasi lintas tim dan *peer review*), dan **Artificial Intelligence (AI)** (akselerasi teknis yang terkendali).
+
+Jika modul *Knowledge*, *Skill*, dan *Prompt* berdiri sendiri-sendiri, mahasiswa cenderung menggunakan *prompt* AI secara terpotong tanpa memahami prinsip pembersihan data maupun protokol audit hasilnya. **Intent** utama dari pengayaan studi kasus `C-C01` adalah mengubah kebiasaan mahasiswa dari sekadar *"menyalin kode AI yang bisa jalan"* menjadi *"menjalankan alur analisis data yang terstruktur, teraudit, dan dapat direproduksi (reproducible)"*.
+
+---
+
+## 3. Design: Arsitektur Ruang Integrasi pada `04-04-01-c-c01.qmd`
+
+Sebagai Wakil Ketua Tim 08, keputusan desain utama saya adalah menerapkan **integrasi non-destruktif**: menyisipkan bagian *Ruang Integrasi Kontribusi Tim 08* langsung di dalam berkas `topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd` sehingga struktur utama studi kasus Tim 07 tetap utuh, sementara pembaca memperoleh jalur praktik yang utuh.
+
+```{mermaid}
+flowchart LR
+    A["1. Knowledge (K-C02 / 04.01.02)<br/>Prinsip Validasi & Audit Data"] --> B["2. Skill (S-C02 / 04.02.02)<br/>Pembersihan Pandas & Visualisasi"]
+    B --> C["3. Prompt (P-C02 / 04.03.02)<br/>Template Prompt Terkendali & Cek Logika"]
+    C --> D["4. Integrasi Studi Kasus (C-C01)<br/>Alur End-to-End & Checklist Verifikasi"]
+    style D fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
